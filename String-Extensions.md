@@ -292,7 +292,7 @@ isPalindrome equals True.
 ## WriteToConsoleExt
 
 ### Description
-Maps to [Console.Write](https://docs.microsoft.com/en-us/dotnet/api/system.console.write).\
+Maps to [Console.Write](https://docs.microsoft.com/en-us/dotnet/api/system.console.write).
 
 ### Parameters
 _None_
@@ -308,7 +308,7 @@ Will print **test** in the console.
 ## WriteLineToConsoleExt
 
 ### Description
-Maps to [Console.WriteLine](https://docs.microsoft.com/en-us/dotnet/api/system.console.writeline).\
+Maps to [Console.WriteLine](https://docs.microsoft.com/en-us/dotnet/api/system.console.writeline).
 
 ### Parameters
 _None_
