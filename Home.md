@@ -1,6 +1,4 @@
-Welcome to the ExtensionsDotNet wiki!
-
-Extenstions.net makes working in .NET more productive by providing simple extension methods to .NET types to perform common tasks. Often, then methods are mappings of existing .NET functionality to are available on other classes or namespaces. 
+ExtensionsDotNet makes working in .NET more productive by providing simple extension methods to perform common tasks. Often, these methods are mappings of existing .NET functionality to are available on other classes or namespaces. At other times they are new methods that will make coding more pleasant.
 
 Here is a simple ExtensionsDotNet string extension example:
 
