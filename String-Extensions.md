@@ -255,6 +255,8 @@ _None_
 
 str2 equals Fubar.
 
+***
+
 ## ReverseExt
 
 ### Description
@@ -268,3 +270,19 @@ _None_
 `string str2 = str1.ReverseExt();`
 
 str2 equals rabuf.
+
+***
+
+## IsPalindromeExt
+
+### Description
+Retruns a bool indicating if the text is a palindrome
+
+### Parameters
+_None_
+
+### Usage
+`string str1 = "mom";`\
+`bool isPalindrome = str1.IsPalindromeExt();`
+
+isPalindrome equals True.
