@@ -318,3 +318,51 @@ _None_
 `str1.WriteLineToConsoleExt();`
 
 Will print **test** in the console.
+
+***
+
+## WriteToDebugExt
+
+### Description
+Maps to [Debug.Write](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debug.write).
+
+### Parameters
+_None_
+
+### Usage
+`string str1 = "test";`\
+`str1.WriteToDebugExt();`
+
+Will print **test** in the debug window.
+
+***
+
+## WriteIfToDebugExt
+
+### Description
+Maps to [Debug.WriteIf](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debug.writeif).
+
+### Parameters
+_None_
+
+### Usage
+`string str1 = "test";`\
+`str1.WriteIfToDebugExt();`
+
+Will write **test** to the trace listeners in the Listeners collection if a condition is true.
+
+***
+
+## WriteIfLineToDebugExt
+
+### Description
+Maps to [Debug.WriteLineIf](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debug.writelineif).
+
+### Parameters
+_None_
+
+### Usage
+`string str1 = "test";`\
+`str1.WriteIfLineToDebugExt();`
+
+Will write **test** to the trace listeners in the Listeners collection if a condition is true.
