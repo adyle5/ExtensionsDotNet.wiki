@@ -276,7 +276,7 @@ str2 equals rabuf.
 ## IsPalindromeExt
 
 ### Description
-Retruns a bool indicating if the text is a palindrome
+Returns a bool indicating if the text is a palindrome
 
 ### Parameters
 _None_
@@ -286,3 +286,35 @@ _None_
 `bool isPalindrome = str1.IsPalindromeExt();`
 
 isPalindrome equals True.
+
+***
+
+## WriteToConsoleExt
+
+### Description
+Maps to [Console.Write](https://docs.microsoft.com/en-us/dotnet/api/system.console.write).\
+
+### Parameters
+_None_
+
+### Usage
+`string str1 = "test";`\
+`str1.WriteToConsoleExt();`
+
+Will print **test** in the console.
+
+***
+
+## WriteLineToConsoleExt
+
+### Description
+Maps to [Console.WriteLine](https://docs.microsoft.com/en-us/dotnet/api/system.console.writeline).\
+
+### Parameters
+_None_
+
+### Usage
+`string str1 = "test";`\
+`str1.WriteLineToConsoleExt();`
+
+Will print **test** in the console.
