@@ -22,10 +22,10 @@ The problem is you have to remember that the helper method exists and that it is
 
 Using the ExtensionsDoNet IsNullOrEmptyExt extension method, you could rewrite the code above as follows:
 
-if (someString.IsNullOrEmptyExt())
-{
-    // do something
-}
+`if (someString.IsNullOrEmptyExt())`
+`{`
+    `// do something`
+`}`
 
 No longer do you need to remember what helper methods are available and where they are located. Just hit the dot after your object instance and see a list of extensions available to you. Not all extension methods are maps to existing .NET helpers. Some are original extensions that will make you more productive and your code cleaner.
 
