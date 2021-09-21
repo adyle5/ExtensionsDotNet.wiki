@@ -1,4 +1,4 @@
-ExtensionsDotNet makes working in .NET more productive by providing simple extension methods to perform common tasks. Often, these methods are mappings of existing .NET functionality to are available on other classes or namespaces. At other times they are new methods that will make coding more pleasant.
+ExtensionsDotNet makes working in .NET more productive by providing simple extension methods to perform common tasks. Often, these methods are mappings of existing .NET functionality to are available on other classes or namespaces.
 
 Here is a simple ExtensionsDotNet string extension example:
 
@@ -25,7 +25,7 @@ Using the ExtensionsDoNet **IsNullOrEmptyExt** extension method, you could rewri
     `// do something`
 `}`
 
-No longer do you need to remember what helper methods are available and where they are located. Just hit the dot after your object instance and see a list of extensions available to you. Not all extension methods are maps to existing .NET helpers. Some are original extensions that will make you more productive and your code cleaner.
+No longer do you need to remember what helper methods are available and where they are located. Just hit the dot after your object instance and see a list of extensions available to you. Not all extension methods are maps to existing .NET helpers. All ExtensionsDotNet methods end in EXT. Some are original extensions that will make you more productive and your code cleaner.
 
 
 
