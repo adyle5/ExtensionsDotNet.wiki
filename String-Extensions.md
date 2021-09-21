@@ -59,6 +59,8 @@ _compareTo (string)_ - The string to compare
 `str1.CompareFirstExt(str2)`\
 Returns Apples.
 
+***
+
 ## CompareOrdinalExt
 
 ### Description
@@ -76,6 +78,8 @@ _compareTo (string)_ - The string to compare
 `str1.CompareOrdinalExt(str2)`
 
 Returns -1.
+
+***
 
 ## ConcatExt
 
@@ -95,6 +99,8 @@ _toAdd (params string[])_ - one or more strings
 
 str4 equals fubar star.
 
+***
+
 ## CopyExt
 
 ### Description
@@ -109,6 +115,8 @@ _None_
 `string str2 = str1.CopyExt();`
 
 str2 equals fubar.
+
+***
 
 ## FormatExt
 
@@ -127,6 +135,8 @@ _values (params object[])_
 
 str4 equal fubar star.
 
+***
+
 ## InternExt
 
 ### Description
@@ -139,3 +149,59 @@ _None_
 ### Usage
 `string str1 = "test";`\
 `string str2 = str1.InternExt();`
+
+***
+
+## IsInternExt
+
+### Description
+Maps to [string.IsInterned](https://docs.microsoft.com/en-us/dotnet/api/system.string.isinterned).\
+Returns the Intern
+
+### Parameters
+_None_
+
+### Usage
+`string str1 = "test";`\
+`string str2 = str1.IsInternExt();`
+
+***
+
+## JoinExt
+
+### Description
+Maps to [string.Join](https://docs.microsoft.com/en-us/dotnet/api/system.string.join).\
+Returns the Intern
+
+### Parameters
+_separator (string)_\
+_value (string[])_\
+
+Overload:\
+_startIndex (int)_\
+_length (int)_\
+
+### Usage
+`string str1 = "fu";`\
+`string str2 = "bar";`\
+`string separator = " ";`\
+`string newString = str1.JoinExt(separator, str2);`\
+newString equals fu bar
+
+***
+
+## ReferenceEqualsExt
+
+### Description
+Maps to [string.ReferenceEquals](https://docs.microsoft.com/en-us/dotnet/api/system.object.referenceequals).\
+Returns the Intern
+
+### Parameters
+_compareTo (string)_
+
+### Usage
+`string str1 = "test";`\
+`string str2 = str1;`\
+`bool sameRef = str1.ReferenceEqualsExt(str2);`\
+
+sameRef equals True.
