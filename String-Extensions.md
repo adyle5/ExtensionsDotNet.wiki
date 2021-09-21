@@ -194,7 +194,7 @@ newString equals fu bar
 
 ### Description
 Maps to [string.ReferenceEquals](https://docs.microsoft.com/en-us/dotnet/api/system.object.referenceequals).\
-Returns the Intern
+Determines if two strings are the same instance.
 
 ### Parameters
 _compareTo (string)_
