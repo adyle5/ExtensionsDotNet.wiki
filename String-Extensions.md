@@ -202,6 +202,69 @@ _compareTo (string)_
 ### Usage
 `string str1 = "test";`\
 `string str2 = str1;`\
-`bool sameRef = str1.ReferenceEqualsExt(str2);`\
+`bool sameRef = str1.ReferenceEqualsExt(str2);`
 
 sameRef equals True.
+
+***
+
+## ToDateTimeExt
+
+### Description
+Maps to [Convert.ToDateTime](https://docs.microsoft.com/en-us/dotnet/api/system.convert.todatetime).\
+Converts a string to a DateTime.
+
+### Parameters
+_None_
+
+### Usage
+`string dateString = "01/01/2018";`\
+`DateTime date = dateString.ToDateTimeExt();`
+
+***
+
+## FromBase64StringExt
+
+### Description
+Maps to [Convert.FromBase64StringExt](https://docs.microsoft.com/en-us/dotnet/api/system.convert.frombase64string).\
+Converts a base64 string to a byte array.
+
+### Parameters
+_None_
+
+### Usage
+`string str1 = "AAEPISo=";`\
+`byte[] b64 = Convert.FromBase64String(str1);`
+
+***
+
+## ToTitleCaseExt
+
+### Description
+Maps to [TitleInfo.ToTitleCase](https://docs.microsoft.com/en-us/dotnet/api/system.globalization.textinfo.totitlecase).\
+Converts string to title cased string.
+
+### Parameters
+_None_
+
+### Usage
+`string str1 = "AAEPISo=";`\
+`byte[] b64 = Convert.FromBase64String(str1);`
+`string str1 = "fubar";`\
+`string str2 = str1.ToTitleCaseExt();`
+
+str2 equals Fubar.
+
+## ReverseExt
+
+### Description
+Reverses a string
+
+### Parameters
+_None_
+
+### Usage
+`string str1 = "fubar";`\
+`string str2 = str1.ReverseExt();`
+
+str2 equals rabuf.
