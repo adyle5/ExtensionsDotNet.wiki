@@ -130,7 +130,7 @@ str4 equal fubar star.
 ## InternExt
 
 ### Description
-Maps to [string.IsInterned](https://docs.microsoft.com/en-us/dotnet/api/system.string.isinterned).\
+Maps to [string.Intern](https://docs.microsoft.com/en-us/dotnet/api/system.string.intern).\
 Returns the Intern
 
 ### Parameters
