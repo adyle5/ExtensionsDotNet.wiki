@@ -1,7 +1,7 @@
 ## IsNullOrWhiteSpaceExt
 
 ### Description
-Maps to string.IsNullOrWhiteSpace
+Maps to [string.IsNullOrWhiteSpace](https://docs.microsoft.com/en-us/dotnet/api/system.string.isnullorwhitespace)
 returns true if string null or white space, false otherwise.
 
 ### Parameters
@@ -16,7 +16,7 @@ _None_
 ## IsNullOrEmptyExt
 
 ### Description
-maps to string.IsNullOrEmpty
+maps to [string.IsNullOrEmpty](https://docs.microsoft.com/en-us/dotnet/api/system.string.isnullorempty)
 returns true if string null or white space, false otherwise.
 
 ### Parameters
@@ -31,7 +31,8 @@ _None_
 ## CompareExt
 
 ### Description
-maps to Maps to string.compareTo, sets the String comparison to Invariant Culture Ignore Case.
+maps to Maps to [string.compareTo](https://docs.microsoft.com/en-us/dotnet/api/system.string.compareto).\
+In addition, sets the String comparison to Invariant Culture Ignore Case.
 returns 0 if the values are the same (ignoring case) and -1 if they are different.
 
 ### Parameters
@@ -57,3 +58,84 @@ _compareTo (string)_ - The string to compare
 `string str2 = "Bananas";`\
 `str1.CompareFirstExt(str2)`\
 Returns Apples.
+
+## CompareOrdinalExt
+
+### Description
+Maps to [string.CompareOrdinal](https://docs.microsoft.com/en-us/dotnet/api/system.string.compareordinal)
+Returns integer indicating which comes first in the sort order. If the compareTo value comes first, returns 1. If the compareToValue doesn't come first returns -1. If they are equal, returns 0.
+
+There is also a version where you can pass in an index for each string and a length. For more information see Microsoft's documentation for string.CompareOrdinal.
+
+### Parameters
+_compareTo (string)_ - The string to compare
+
+### Usage
+`string str1 = "Apples";`\
+`string str2 = "Bananas";`\
+`str1.CompareOrdinalExt(str2)`
+
+Returns -1.
+
+## ConcatExt
+
+### Description
+Concatenate the specified text and n number of strings. Can be a list of strings or an array
+Similar to [string.Concat](https://docs.microsoft.com/en-us/dotnet/api/system.string.concat).
+Returns a concatenated string which includes the target and any additional strings.
+
+### Parameters
+_toAdd (params string[])_ - one or more strings
+
+### Usage
+`string str1 = "fu";`\
+`string str2 = "bar";`\
+`string str3 = " star";`\
+`string str4 = str1.ConcatExt(str2, str3);`
+
+str4 equals fubar star.
+
+## CopyExt
+
+### Description
+Maps to string.Copy.\
+Deep copy.
+
+### Parameters
+_None_
+
+### Usage
+`string str1 = "fubar";`\
+`string str2 = str1.CopyExt();`
+
+str2 equals fubar.
+
+## FormatExt
+
+### Description
+Maps to [string.Format](https://docs.microsoft.com/en-us/dotnet/api/system.string.format).\
+Checks that paramaters not null. If null, returns original value.
+
+### Parameters
+_values (params object[])_
+
+### Usage
+`string str1 = "fu{0}{1}";`\
+`string str2 = "bar";`\
+`string str3 = " star";`\
+`string str4 = str1.FormatExt(str2, str3);`
+
+str4 equal fubar star.
+
+## InternExt
+
+### Description
+Maps to [string.IsInterned](https://docs.microsoft.com/en-us/dotnet/api/system.string.isinterned).\
+Returns the Intern
+
+### Parameters
+_None_
+
+### Usage
+`string str1 = "test";`\
+`string str2 = str1.InternExt();`
