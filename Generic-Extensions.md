@@ -205,3 +205,48 @@ _None_
 **Usage**\
 `string t = "1.5";`\
 `float f = t.ToSingleExt();`
+
+***
+
+## ToUInt16Ext
+
+**Description**\
+Maps to [Convert.ToUInt16]https://docs.microsoft.com/en-us/dotnet/api/system.convert.touint16)
+Converts value and returns a new 16-bit unsigned integer
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string t = "1";`\
+`ushort s = t.ToUInt16Ext();`
+
+***
+
+## ToUInt32Ext
+
+**Description**\
+Maps to [Convert.ToUInt32]https://docs.microsoft.com/en-us/dotnet/api/system.convert.touint32)
+Converts value and returns a new 32-bit unsigned integer
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string t = "1";`\
+`uint i = t.ToUInt32Ext();`
+
+***
+
+## ToUInt64Ext
+
+**Description**\
+Maps to [Convert.ToUInt64]https://docs.microsoft.com/en-us/dotnet/api/system.convert.touint64)
+Converts value and returns a new 64-bit unsigned integer
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string t = "1";`\
+`ulong l = t.ToUInt64Ext();`
