@@ -117,3 +117,18 @@ _None_
 ### Usage
 `string t = "1";`\
 `short s = t.ToInt16Ext();`
+
+***
+
+## ToInt32Ext
+
+### Description
+Maps to [Convert.ToInt32](https://docs.microsoft.com/en-us/dotnet/api/system.convert.toint32)
+Converts value and returns a new 32-bit signed integer
+
+### Parameters
+_None_
+
+### Usage
+`string t = "1";`\
+`int s = t.ToInt32Ext();`
