@@ -1,6 +1,6 @@
 ## DeepCopyExt
 
-### Description
+**Description**
 Performs a deep copy of an object.\
 Object must be a class and must be serializable.
 
