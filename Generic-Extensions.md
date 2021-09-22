@@ -176,3 +176,32 @@ _None_
 **Usage**\
 `string t = "100";`\
 `sbyte sb = t.ToSByteExt();`
+
+***
+
+## ToShortExt
+
+**Description**\
+Converts a string to a short or throws a format exception
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string t = "100";`\
+`short s = t.ToShortExt();`
+
+***
+
+## ToSingleExt
+
+**Description**\
+Maps to [Convert.ToSingle](https://docs.microsoft.com/en-us/dotnet/api/system.convert.tosingle)
+Converts value and returns a new single-precision floating-point number
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string t = "1.5";`\
+`float f = t.ToSingleExt();`
