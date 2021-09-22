@@ -1,13 +1,13 @@
 ## IsNullOrWhiteSpaceExt
 
-### Description
+**Description**\
 Maps to [string.IsNullOrWhiteSpace](https://docs.microsoft.com/en-us/dotnet/api/system.string.isnullorwhitespace)
 returns true if string null or white space, false otherwise.
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string someString = "this is a string";`\
 `if (someString.IsNullOrWhiteSpaceExt()) { // do something }`
 
@@ -15,14 +15,14 @@ _None_
 
 ## IsNullOrEmptyExt
 
-### Description
+**Description**\
 maps to [string.IsNullOrEmpty](https://docs.microsoft.com/en-us/dotnet/api/system.string.isnullorempty)
 returns true if string null or white space, false otherwise.
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string someString = "this is a string";`\
 `if (someString.IsNullOrEmptyExt()) { // do something }`
 
@@ -30,15 +30,15 @@ _None_
 
 ## CompareExt
 
-### Description
+****Description\
 maps to Maps to [string.compareTo](https://docs.microsoft.com/en-us/dotnet/api/system.string.compareto).\
 In addition, sets the String comparison to Invariant Culture Ignore Case.
 returns 0 if the values are the same (ignoring case) and -1 if they are different.
 
-### Parameters
+**Parameters**\
 _compareTo (string)_ - The string to compare
 
-### Usage
+**Usage**\
 `string str1 = "Apples";`\
 `string str2 = "apples";`\
 `if (str1.CompareExt(str2) == 0) { ... }`
@@ -47,13 +47,13 @@ _compareTo (string)_ - The string to compare
 
 ## CompareFirstExt
 
-### Description
+**Description**\
 Returns the first element alphabetically. Of they are the same, returns an empty string.
 
-### Parameters
+**Parameters**\
 _compareTo (string)_ - The string to compare
 
-### Usage
+**Usage**\
 `string str1 = "Apples";`\
 `string str2 = "Bananas";`\
 `str1.CompareFirstExt(str2)`\
@@ -63,16 +63,16 @@ Returns Apples.
 
 ## CompareOrdinalExt
 
-### Description
+**Description**\
 Maps to [string.CompareOrdinal](https://docs.microsoft.com/en-us/dotnet/api/system.string.compareordinal)
 Returns integer indicating which comes first in the sort order. If the compareTo value comes first, returns 1. If the compareToValue doesn't come first returns -1. If they are equal, returns 0.
 
 There is also a version where you can pass in an index for each string and a length. For more information see Microsoft's documentation for string.CompareOrdinal.
 
-### Parameters
+**Parameters**\
 _compareTo (string)_ - The string to compare
 
-### Usage
+**Usage**\
 `string str1 = "Apples";`\
 `string str2 = "Bananas";`\
 `str1.CompareOrdinalExt(str2)`
@@ -83,15 +83,15 @@ Returns -1.
 
 ## ConcatExt
 
-### Description
+**Description**\
 Concatenate the specified text and n number of strings. Can be a list of strings or an array
 Similar to [string.Concat](https://docs.microsoft.com/en-us/dotnet/api/system.string.concat).
 Returns a concatenated string which includes the target and any additional strings.
 
-### Parameters
+**Parameters**\
 _toAdd (params string[])_ - one or more strings
 
-### Usage
+**Usage**\
 `string str1 = "fu";`\
 `string str2 = "bar";`\
 `string str3 = " star";`\
@@ -103,14 +103,14 @@ str4 equals fubar star.
 
 ## CopyExt
 
-### Description
+**Description**\
 Maps to string.Copy.\
 Deep copy.
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string str1 = "fubar";`\
 `string str2 = str1.CopyExt();`
 
@@ -120,14 +120,14 @@ str2 equals fubar.
 
 ## FormatExt
 
-### Description
+**Description**\
 Maps to [string.Format](https://docs.microsoft.com/en-us/dotnet/api/system.string.format).\
 Checks that paramaters not null. If null, returns original value.
 
-### Parameters
+**Parameters**\
 _values (params object[])_
 
-### Usage
+**Usage**\
 `string str1 = "fu{0}{1}";`\
 `string str2 = "bar";`\
 `string str3 = " star";`\
@@ -139,14 +139,14 @@ str4 equal fubar star.
 
 ## InternExt
 
-### Description
+**Description**\
 Maps to [string.Intern](https://docs.microsoft.com/en-us/dotnet/api/system.string.intern).\
 Returns the Intern
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string str1 = "test";`\
 `string str2 = str1.InternExt();`
 
@@ -154,14 +154,14 @@ _None_
 
 ## IsInternExt
 
-### Description
+**Description**\
 Maps to [string.IsInterned](https://docs.microsoft.com/en-us/dotnet/api/system.string.isinterned).\
 Returns the Intern
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string str1 = "test";`\
 `string str2 = str1.IsInternExt();`
 
@@ -169,11 +169,11 @@ _None_
 
 ## JoinExt
 
-### Description
+**Description**\
 Maps to [string.Join](https://docs.microsoft.com/en-us/dotnet/api/system.string.join).\
 Returns the Intern
 
-### Parameters
+**Parameters**\
 _separator (string)_\
 _value (string[])_\
 
@@ -181,7 +181,7 @@ Overload:\
 _startIndex (int)_\
 _length (int)_\
 
-### Usage
+**Usage**\
 `string str1 = "fu";`\
 `string str2 = "bar";`\
 `string separator = " ";`\
@@ -192,14 +192,14 @@ newString equals fu bar
 
 ## ReferenceEqualsExt
 
-### Description
+**Description**\
 Maps to [string.ReferenceEquals](https://docs.microsoft.com/en-us/dotnet/api/system.object.referenceequals).\
 Determines if two strings are the same instance.
 
-### Parameters
+**Parameters**\
 _compareTo (string)_
 
-### Usage
+**Usage**\
 `string str1 = "test";`\
 `string str2 = str1;`\
 `bool sameRef = str1.ReferenceEqualsExt(str2);`
@@ -210,14 +210,14 @@ sameRef equals True.
 
 ## ToDateTimeExt
 
-### Description
+**Description**\
 Maps to [Convert.ToDateTime](https://docs.microsoft.com/en-us/dotnet/api/system.convert.todatetime).\
 Converts a string to a DateTime.
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string dateString = "01/01/2018";`\
 `DateTime date = dateString.ToDateTimeExt();`
 
@@ -225,14 +225,14 @@ _None_
 
 ## FromBase64StringExt
 
-### Description
+**Description**\
 Maps to [Convert.FromBase64StringExt](https://docs.microsoft.com/en-us/dotnet/api/system.convert.frombase64string).\
 Converts a base64 string to a byte array.
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string str1 = "AAEPISo=";`\
 `byte[] b64 = Convert.FromBase64String(str1);`
 
@@ -240,14 +240,14 @@ _None_
 
 ## ToTitleCaseExt
 
-### Description
+**Description**\
 Maps to [TitleInfo.ToTitleCase](https://docs.microsoft.com/en-us/dotnet/api/system.globalization.textinfo.totitlecase).\
 Converts string to title cased string.
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string str1 = "AAEPISo=";`\
 `byte[] b64 = Convert.FromBase64String(str1);`
 `string str1 = "fubar";`\
@@ -259,13 +259,13 @@ str2 equals Fubar.
 
 ## ReverseExt
 
-### Description
+**Description**\
 Reverses a string
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string str1 = "fubar";`\
 `string str2 = str1.ReverseExt();`
 
@@ -275,13 +275,13 @@ str2 equals rabuf.
 
 ## IsPalindromeExt
 
-### Description
+**Description**\
 Returns a bool indicating if the text is a palindrome
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string str1 = "mom";`\
 `bool isPalindrome = str1.IsPalindromeExt();`
 
@@ -291,13 +291,13 @@ isPalindrome equals True.
 
 ## WriteToConsoleExt
 
-### Description
+**Description**\
 Maps to [Console.Write](https://docs.microsoft.com/en-us/dotnet/api/system.console.write).
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string str1 = "test";`\
 `str1.WriteToConsoleExt();`
 
@@ -307,13 +307,13 @@ Will print **test** in the console.
 
 ## WriteLineToConsoleExt
 
-### Description
+**Description**\
 Maps to [Console.WriteLine](https://docs.microsoft.com/en-us/dotnet/api/system.console.writeline).
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string str1 = "test";`\
 `str1.WriteLineToConsoleExt();`
 
@@ -323,13 +323,13 @@ Will print **test** in the console.
 
 ## WriteToDebugExt
 
-### Description
+**Description**\
 Maps to [Debug.Write](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debug.write).
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string str1 = "test";`\
 `str1.WriteToDebugExt();`
 
@@ -339,13 +339,13 @@ Will print **test** in the debug window.
 
 ## WriteIfToDebugExt
 
-### Description
+**Description**\
 Maps to [Debug.WriteIf](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debug.writeif).
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string str1 = "test";`\
 `str1.WriteIfToDebugExt();`
 
@@ -355,13 +355,13 @@ Will write **test** to the trace listeners in the Listeners collection if a cond
 
 ## WriteIfLineToDebugExt
 
-### Description
+**Description**\
 Maps to [Debug.WriteLineIf](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debug.writelineif).
 
-### Parameters
+**Parameters**\
 _None_
 
-### Usage
+**Usage**\
 `string str1 = "test";`\
 `str1.WriteIfLineToDebugExt();`
 
