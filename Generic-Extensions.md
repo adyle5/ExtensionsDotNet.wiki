@@ -4,10 +4,10 @@
 Performs a deep copy of an object.\
 Object must be a class and must be serializable.
 
-### Parameters
+**Parameters**
 _None_
 
-### Usage
+**Usage**
 `string str1 = "test";`\
 `string str2 = str1.DeepCopyExt();`\
 
@@ -18,14 +18,14 @@ Will str2 will be a deep copy of str1 that do not reference the same location in
 
 ## ToBooleanExt
 
-### Description
+**Description**
 Maps to [Convert.ToBoolean](https://docs.microsoft.com/en-us/dotnet/api/system.convert.toboolean)
 Converts value and returns new boolean.
 
-### Parameters
+**Parameters**
 _None_
 
-### Usage
+**Usage**
 `string t = "true";`\
 `bool b = t.ToBooleanExt();`
 
@@ -33,14 +33,14 @@ _None_
 
 ## ToByteExt
 
-### Description
+**Description**
 Maps to [Convert.ToByte](https://docs.microsoft.com/en-us/dotnet/api/system.convert.tobyte)
 Converts value and returns a new 8-bit unsigned integer.
 
-### Parameters
+**Parameters**
 _None_
 
-### Usage
+**Usage**
 `string t = "1";`\
 `byte b = t.ToByteExt();`
 
@@ -48,14 +48,14 @@ _None_
 
 ## ToCharExt
 
-### Description
+**Description**
 Maps to [Convert.ToChar](https://docs.microsoft.com/en-us/dotnet/api/system.convert.tochar)
 Converts value and returns a new unicode character.
 
-### Parameters
+**Parameters**
 _None_
 
-### Usage
+**Usage**
 `string t = "c";`\
 `char c = t.ToCharExt();`
 
@@ -63,14 +63,14 @@ _None_
 
 ## ToDecimalExt
 
-### Description
+**Description**
 Maps to [Convert.ToDecimal](https://docs.microsoft.com/en-us/dotnet/api/system.convert.todecimal)
 Converts value and returns a new decimal number.
 
-### Parameters
+**Parameters**
 _None_
 
-### Usage
+**Usage**
 `string t = "1.25";`\
 `decimal d = t.ToDecimalExt();`
 
@@ -78,14 +78,14 @@ _None_
 
 ## ToDoubleExt
 
-### Description
+**Description**
 Maps to [Convert.ToDouble](https://docs.microsoft.com/en-us/dotnet/api/system.convert.todouble)
 Converts value and returns a new double-precision floating-point number.
 
-### Parameters
+**Parameters**
 _None_
 
-### Usage
+**Usage**
 `string t = "1.25";`\
 `double d = t.ToDoubleExt();`
 
@@ -93,13 +93,13 @@ _None_
 
 ## ToFloatExt
 
-### Description
+**Description**
 Converts a string to a float or throws a format exception.
 
-### Parameters
+**Parameters**
 _None_
 
-### Usage
+**Usage**
 `string t = "1.25";`\
 `float f = t.ToFloatExt();`
 
@@ -107,11 +107,11 @@ _None_
 
 ## ToInt16Ext
 
-### Description
+**Description**
 Maps to [Convert.ToInt16](https://docs.microsoft.com/en-us/dotnet/api/system.convert.toint16)
 Converts value and returns a new 16-bit signed integer
 
-### Parameters
+**Parameters**
 _None_
 
 ### Usage
