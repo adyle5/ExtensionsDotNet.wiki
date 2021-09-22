@@ -35,7 +35,7 @@ _None_
 
 ### Description
 Maps to [Convert.ToByte](https://docs.microsoft.com/en-us/dotnet/api/system.convert.tobyte)
-Converts value and returns new 8-bit unsigned integer.
+Converts value and returns a new 8-bit unsigned integer.
 
 ### Parameters
 _None_
@@ -49,8 +49,8 @@ _None_
 ## ToCharExt
 
 ### Description
-Maps to [ Convert.ToChar](https://docs.microsoft.com/en-us/dotnet/api/system.convert.tochar)
-Converts value and returns new a unicode character.
+Maps to [Convert.ToChar](https://docs.microsoft.com/en-us/dotnet/api/system.convert.tochar)
+Converts value and returns a new unicode character.
 
 ### Parameters
 _None_
@@ -58,3 +58,36 @@ _None_
 ### Usage
 `string t = "c";`\
 `char c = t.ToCharExt();`
+
+***
+
+## ToDecimalExt
+
+### Description
+Maps to [Convert.ToDecimal](https://docs.microsoft.com/en-us/dotnet/api/system.convert.todecimal)
+Converts value and returns a new decimal number.
+
+### Parameters
+_None_
+
+### Usage
+`string t = "1.25";`\
+`decimal d = t.ToDecimalExt();`
+
+***
+
+## ToDoubleExt
+
+### Description
+Maps to [Convert.ToDouble](https://docs.microsoft.com/en-us/dotnet/api/system.convert.todouble)
+Converts value and returns a new double-precision floating-point number.
+
+### Parameters
+_None_
+
+### Usage
+`string t = "1.25";`\
+`double d = t.ToDoubleExt();`
+
+***
+
