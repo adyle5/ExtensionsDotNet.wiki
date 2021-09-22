@@ -132,3 +132,32 @@ _None_
 ### Usage
 `string t = "1";`\
 `int s = t.ToInt32Ext();`
+
+***
+
+## ToInt64Ext
+
+### Description
+Maps to [Convert.ToInt64](https://docs.microsoft.com/en-us/dotnet/api/system.convert.toint64)
+Converts value and returns a new 64-bit signed integer
+
+### Parameters
+_None_
+
+### Usage
+`string t = "1";`\
+`long l = t.ToInt64Ext();`
+
+***
+
+## ToLongExt
+
+### Description
+Converts a string to a long or throws a Format Exception
+
+### Parameters
+_None_
+
+### Usage
+`string t = "100";`\
+`long l = t.ToLongExt();`
