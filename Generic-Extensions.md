@@ -161,3 +161,18 @@ _None_
 **Usage**\
 `string t = "100";`\
 `long l = t.ToLongExt();`
+
+***
+
+## ToSByteExt
+
+**Description**\
+Maps to [Convert.ToSByte](https://docs.microsoft.com/en-us/dotnet/api/system.convert.tosbyte)
+Converts value and returns a new 8-bit signed integer
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string t = "100";`\
+`sbyte sb = t.ToSByteExt();`
