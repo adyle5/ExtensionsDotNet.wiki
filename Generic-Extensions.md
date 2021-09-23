@@ -263,7 +263,7 @@ Generated stream needs to be disposed or wrapped in using statement.
 _None_
 
 **Usage**\
-`int[] arr = { 1, 2, 3, 4, 5 };`\
+`int[] arr = { 1, 2, 3, 4, 5 };`
 
 `using (Stream stream = arr.ToStreamExt())`\
 `{`\
