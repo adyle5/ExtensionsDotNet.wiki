@@ -250,3 +250,26 @@ _None_
 **Usage**\
 `string t = "1";`\
 `ulong l = t.ToUInt64Ext();`
+
+***
+
+## ToStreamExt
+
+**Description**\
+Converts a stream.
+Generated stream needs to be disposed or wrapped in using statement.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`using (Stream stream = arr.ToStreamExt())`\
+`{`\
+    `...`\
+`}`
+
+or
+
+`Stream stream = arr.ToStreamExt();`\
+`...`\
+`stream.Dispose();`
