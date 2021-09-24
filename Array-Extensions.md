@@ -37,8 +37,8 @@ Maps to Maps to [Array.BinarySearch](https://docs.microsoft.com/en-us/dotnet/api
 Uses binary search algorithm to search for value.
 
 **Parameters**\
-_index (int)_
-_length (int)_
+_index (int)_\
+_length (int)_\
 _value (object)_
 
 **Usage**\
