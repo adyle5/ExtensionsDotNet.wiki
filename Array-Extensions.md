@@ -88,3 +88,19 @@ _None_
 `double avg = arr.AverageExt();`
 
 ***
+
+## ClearExt
+
+**Description**\
+Maps to [Array.Clear](https://docs.microsoft.com/en-us/dotnet/api/system.array.clear)
+Set a range of elements in an array to the default value of each element type.
+
+**Parameters**\
+_index (int)_
+_length (int)_
+
+**Usage**\
+`double[] arr = { 1, 2, 3, 4, 5 };`\
+`arr.ClearExt();`
+
+***
