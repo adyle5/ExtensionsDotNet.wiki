@@ -1,7 +1,7 @@
 ## SortExt
 
 **Description**\
-Maps to [Array.Sort](https://docs.microsoft.com/en-us/dotnet/api/system.array.sort).\
+Maps to [Array.Sort](https://docs.microsoft.com/en-us/dotnet/api/system.array.sort)\
 Array can be of any type.
 
 **Parameters**\
@@ -18,7 +18,7 @@ Will result in arr1 equal {1, 2, 3, 4, 5 }
 ## BinarySearchExt
 
 **Description**\
-Maps to Maps to [Array.BinarySearch](https://docs.microsoft.com/en-us/dotnet/api/system.array.binarysearch).\
+Maps to Maps to [Array.BinarySearch](https://docs.microsoft.com/en-us/dotnet/api/system.array.binarysearch)\
 Uses binary search algorithm to search for value.
 
 **Parameters**\
