@@ -104,3 +104,38 @@ _length (int)_
 `arr.ClearExt();`
 
 ***
+
+## CopyDeepExt
+
+**Description**\
+Performs a deep copy of an array containing reference types.\
+O(n) time complexity.
+
+**Parameters**\
+_index (int)_ - Optional
+_length (int)_ - Optional
+
+**Usage**\
+`string[] arr1 = { "one", "two", "three", "four", "five" };`\
+`string[] arr2 = arr1.CopyDeepExt();`
+
+***
+
+## InsertDeepExt
+
+**Description**\
+Copies an array of type T into a new array of type T and inserts a value into the position specified.\
+This performs a deep copy of the first of array and of the value being inserted.\
+This extension method may have time complexities that make it costly to run on a large array.
+
+**Parameters**\
+_value (T)_
+_position (int)_
+
+**Usage**\
+`string[] arr1 = { "one", "two", "four", "five" };`\
+`string valToInsert = "three";`\
+`int position = 2;`\
+`string[] arr2 = arr1.InsertDeepExt(valToInsert, position);`
+
+***
