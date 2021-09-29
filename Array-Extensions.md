@@ -223,8 +223,7 @@ _separator (string)_
 ## AverageExt
 
 **Description**\
-Returns a double representing the average of an integer array.\
-Can be used with arrays that hold int, double or decimal.
+Returns a double representing the average of an integer, double or decimal array.
 
 **Parameters**\
 _None_
@@ -232,5 +231,85 @@ _None_
 **Usage**\
 `int[] arr = { 1, 2, 3, 4, 5, 6 };`\
 `doubel avg = arr.AverageExt();`
+
+***
+
+## MedianExt
+
+**Description**\
+Returns a double representing the median of an integer, double or decimal array.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`int[] arr = { -6, 2, -3, 14, 5, 26 };`\
+`doubel median = arr.MedianExt();`
+
+***
+
+## ExistsExt
+
+**Description**\
+Maps to[Array.Exists](https://docs.microsoft.com/en-us/dotnet/api/system.array.exists)\
+Takes an arrow function as a parameter.
+
+**Parameters**\
+_match (Predicate<T>)_
+
+**Usage**\
+`string[] arr1 = { "yellow", "green", "blue", "orange", "pink", "purple", "brown", "black", "white", "red", "mauve", "polka dot" };`\
+`bool exists = arr1.ExistsExt(x => x == "purple");`
+
+***
+
+## ContainsExt
+
+**Description**\
+Checks if a string array contains a specific string.\
+Is case sensitive.\
+Uses Linq which may affect time complexity.
+
+**Parameters**\
+_match (string)_
+
+**Usage**\
+`string[] arr1 = { "yellow", "green", "blue", "orange", "pink", "purple", "brown", "black", "white", "red", "mauve", "polka dot" };`\
+`bool contains = arr1.ContainsExt("purple");`
+
+***
+
+## StartsWithExt
+
+**Description**\
+Checks if an element in a string array starts with one or more letters (case sensitive).\
+Is case sensitive.\
+Uses Linq which may affect time complexity.
+
+**Parameters**\
+_match (string)_
+
+**Usage**\
+`string[] arr1 = { "yellow", "green", "blue", "orange", "pink", "purple", "brown", "black", "white", "red", "mauve", "polka dot" };`\
+`bool startsWith = arr1.StartsWithExt("ora");`
+
+_Will returns true since orange starts with ora._
+
+***
+
+## EndsWithExt
+
+**Description**\
+Checks if an element in a string array ends with a one or more letters (case sensitive).\
+Uses Linq which may affect time complexity.
+
+**Parameters**\
+_match (string)_
+
+**Usage**\
+`string[] arr1 = { "yellow", "green", "blue", "orange", "pink", "purple", "brown", "black", "white", "red", "mauve", "polka dot" };`\
+`bool endsWith = arr1.EndsWithExt("nge"));`
+
+_Will returns true since orange ends with ngw._
 
 ***
