@@ -158,3 +158,79 @@ _position (int)_
 `string[] arr2 = arr1.InsertExt(valToInsert, position);`
 
 ***
+
+## ConcatenateExt
+
+**Description**\
+Concatenate two arrays. Shallow copy only. For deep copy (ref types) use ConcatenateDeepExt.\
+
+**Parameters**\
+_arr2 (T[])_
+
+**Usage**\
+`int[] arr1 = { 1, 2, 3 };`\
+`int[] arr2 = { 4, 5, 6 };`\
+`int[] newArr = arr1.ConcatenateExt(arr2);`
+
+***
+
+## ConcatenateDeepExt
+
+**Description**\
+Concatenate two arrays. Deep copy. For shallow copy use ConcatenateExt.\
+Type must implement ISerializable.\
+Not recommended for large arrays.
+
+**Parameters**\
+_arr2 (T[])_
+
+**Usage**\
+`string[] arr1 = { "one", "two", "three" };`\
+`string[] arr2 = { "four", "five" };`\
+`string[] newArr = arr1.ConcatenateDeepExt(arr2);`
+
+***
+
+## NewNullArrayExt
+
+**Description**\
+Returns a new array with the same size as source array
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string[] arr1 = { "one", "two", "three", "four", "five" };`\
+`string[] arr2 = arr1.NewNullArrayExt();`
+
+***
+
+## JoinExt
+
+**Description**\
+Maps to [string.Join](https://docs.microsoft.com/en-us/dotnet/api/system.string.join)\
+Joins the values in an IConvertible array into a string separated by the separator parameter.
+
+**Parameters**\
+_separator (string)_
+
+**Usage**\
+`string[] arr1 = { "one", "two", "three", "four", "five" };`\
+`string str1 = arr1.JoinExt(" ");`
+
+***
+
+## AverageExt
+
+**Description**\
+Returns a double representing the average of an integer array.\
+Can be used with arrays that hold int, double or decimal.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`int[] arr = { 1, 2, 3, 4, 5, 6 };`\
+`doubel avg = arr.AverageExt();`
+
+***
