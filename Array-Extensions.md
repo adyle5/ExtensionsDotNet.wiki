@@ -139,3 +139,22 @@ _position (int)_
 `string[] arr2 = arr1.InsertDeepExt(valToInsert, position);`
 
 ***
+
+## InsertExt
+
+**Description**\
+Copies an array of type T into a new array of type T and inserts a value into the position specified.\
+This performs a shallow copy, so the generated array items will share the same memory location as the items in the first array and as the inserted value, if those values are reference types.\
+This extension method may have time complexities that make it costly to run on a large array.
+
+**Parameters**\
+_value (T)_
+_position (int)_
+
+**Usage**\
+`string[] arr1 = { "one", "two", "four", "five" };`\
+`string valToInsert = "three";`\
+`int position = 2;`\
+`string[] arr2 = arr1.InsertExt(valToInsert, position);`
+
+***
