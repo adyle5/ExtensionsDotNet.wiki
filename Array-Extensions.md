@@ -313,3 +313,20 @@ _match (string)_
 _Will returns true since orange ends with ngw._
 
 ***
+
+## FindExt
+
+**Description**\
+Maps to [Array.Find](https://docs.microsoft.com/en-us/dotnet/api/system.array.find)\
+Returns the first occurrence of an element in an array that matches the arrow function parameter.\
+Takes an arrow function as a parameter.\
+Uses Linq which may affect time complexity.
+
+**Parameters**\
+_value (Predicate<T>)_
+
+**Usage**\
+`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10 };`\
+`int match = arr1.FindExt(x => x > 100);`
+
+***
