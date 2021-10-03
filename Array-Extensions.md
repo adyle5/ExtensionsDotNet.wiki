@@ -528,3 +528,48 @@ _None_
 _arr will equal { 7, 6, 5, 4, 3, 2, 1 }._
 
 ***
+
+## ToStringExt
+
+**Description**\
+Returns a string representation of the values in an array separated by a comma.\
+Optional string parameter to set separator, otherwise a comma is used.
+
+**Parameters**\
+_separator (string) - Optional_
+
+**Usage**\
+`int[] arr = { 1, 2, 3, 4, 5, 6, 7 };`\
+`string arrString = arr.ToStringExt();`
+
+_arrString  will equal "1,2,3,4,5,6,7"._
+
+***
+
+## ToArraySegmentExt
+
+**Description**\
+Returns an ArraySegment from an Array.
+
+**Parameters**\
+_offset (int)_\
+_length (int)_
+
+**Usage**\
+`int[] arr = { 1, 2, 3, 4, 5, 6, 7 };`\
+`ArraySegment<int> arrSegment = arr.ToArraySegmentExt(1, 3);`
+
+***
+
+## SpliceExt
+
+**Description**\
+Returns a splice of an array into a new array.
+
+**Parameters**\
+_offset (int)_\
+_length (int)_
+
+**Usage**\
+`int[] arr = { 1, 2, 3, 4, 5, 6, 7 };`\
+`int[] arr2 = arr.SpliceExt(1, 3);`
