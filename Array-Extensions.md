@@ -496,3 +496,35 @@ _target (int)_
 `int[] arr2 =  arr1.FindLessThanInclusiveExt(30);`
 
 ***
+
+## ForEachExt
+
+**Description**\
+Maps to [Array.ForEach](https://docs.microsoft.com/en-us/dotnet/api/system.array.foreach)\
+Iterates through an array and performs the specified action.
+
+**Parameters**\
+_action (Action<T>)_
+
+**Usage**\
+`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
+`Action<int> action = new Action<int>((val) => Console.WriteLine("{0:d} squared = {1:d}", val, val * val));`\
+`arr1.ForEachExt(action);`
+***
+
+## ReverseExt
+
+**Description**\
+Maps to [Array.Reverse](https://docs.microsoft.com/en-us/dotnet/api/system.array.reverse)\
+Reverses the order on the array.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`int[] arr = { 1, 2, 3, 4, 5, 6, 7 };`\
+`arr.ReverseExt(action);`
+
+_arr will equal { 7, 6, 5, 4, 3, 2, 1 }._
+
+***
