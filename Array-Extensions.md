@@ -330,3 +330,169 @@ _value (Predicate<T>)_
 `int match = arr1.FindExt(x => x > 100);`
 
 ***
+
+## FindAllExt
+
+**Description**\
+Maps to [Array.FindAll](https://docs.microsoft.com/en-us/dotnet/api/system.array.findall)\
+Returns an array of all the matching elements in an array that match the arrow function parameter.\
+Takes an arrow function as a parameter.\
+Uses Linq which may affect time complexity.
+
+**Parameters**\
+_match (Predicate<T>)_
+
+**Usage**\
+`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
+`int[] matches = arr1.FindAllExt(x => x > 30 && x <= 40);`
+
+***
+
+## FindIndexExt
+
+**Description**\
+Maps to [Array.FindIndex](https://docs.microsoft.com/en-us/dotnet/api/system.array.findindex)\
+Returns the zero-based index of the first element that matches the arrow function parameter.\
+Takes an arrow function as a parameter.\
+Uses Linq which may affect time complexity.
+
+**Parameters**\
+_match (Predicate<T>)_
+
+**Usage**\
+`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
+`int match =  arr1.FindIndexExt(x => x == 45);`
+
+***
+
+## FindLastExt
+
+**Description**\
+Maps to [Array.FindLast](https://docs.microsoft.com/en-us/dotnet/api/system.array.findlast)\
+Returns the last occurrence of an element in an array that matches the arrow function parameter.\
+Takes an arrow function as a parameter.\
+Uses Linq which may affect time complexity.
+
+**Parameters**\
+_match (Predicate<T>)_
+
+**Usage**\
+`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
+`int match =  arr1.FindLastExt(x => x == 45);`
+
+***
+
+## FindLastIndexExt
+
+**Description**\
+Maps to [Array.FindLastIndex](https://docs.microsoft.com/en-us/dotnet/api/system.array.findlastindex)\
+Returns the zero-based index of the last element that matches the arrow function parameter.\
+Takes an arrow function as a parameter.\
+Uses Linq which may affect time complexity.
+
+**Parameters**\
+_match (Predicate<T>)_
+
+**Usage**\
+`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
+`int match =  arr1.FindLastIndexExt(x => x == 45);`
+
+***
+
+## FindBetweenExt
+
+**Description**\
+Returns an array of all the values that are between an lower bound and an upper bound, not inclusive.\
+Uses Linq which may affect time complexity.\
+Array can be int, double or decimal.
+
+**Parameters**\
+_lower (int)_
+_upper (int)_
+
+**Usage**\
+`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
+`int[] arr2 =  arr1.FindBetweenExt(30, 40);`
+
+***
+
+## FindBetweenInclusiveExt
+
+**Description**\
+Returns an array of all the values that are between an lower bound and an upper bound, inclusive.\
+Uses Linq which may affect time complexity.\
+Array can be int, double or decimal.
+
+**Parameters**\
+_lower (int)_
+_upper (int)_
+
+**Usage**\
+`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
+`int[] arr2 =  arr1.FindBetweenInclusiveExt(30, 40);`
+
+***
+
+## FindGreaterThanExt
+
+**Description**\
+Returns an array of all the values that are greater than a target number, not inclusive.\
+Uses Linq which may affect time complexity.\
+Array can be int, double or decimal.
+
+**Parameters**\
+_target (int)_
+
+**Usage**\
+`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
+`int[] arr2 =  arr1.FindGreaterThanExt(30);`
+
+***
+
+## FindGreaterThanInclusiveExt
+
+**Description**\
+Returns an array of all the values that are greater than a target number, inclusive.\
+Uses Linq which may affect time complexity.\
+Array can be int, double or decimal.
+
+**Parameters**\
+_target (int)_
+
+**Usage**\
+`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
+`int[] arr2 =  arr1.FindGreaterThanInclusiveExt(30);`
+
+***
+
+## FindLessThanExt
+
+**Description**\
+Returns an array of all the values that are less than a target number, not inclusive.\
+Uses Linq which may affect time complexity.\
+Array can be int, double or decimal.
+
+**Parameters**\
+_target (int)_
+
+**Usage**\
+`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
+`int[] arr2 =  arr1.FindLessThanExt(30);`
+
+***
+
+## FindLessThanInclusiveExt
+
+**Description**\
+Returns an array of all the values that are less than a target number, inclusive.\
+Uses Linq which may affect time complexity.\
+Array can be int, double or decimal.
+
+**Parameters**\
+_target (int)_
+
+**Usage**\
+`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
+`int[] arr2 =  arr1.FindLessThanInclusiveExt(30);`
+
+***
