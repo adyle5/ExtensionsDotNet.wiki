@@ -29,3 +29,29 @@ _input (string)_
 `output.ParseExt(input);`
 
 ***
+
+## ToDateTimeExt
+
+**Description**\
+Returns a DateTime object from ticks.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`long ticks = 123456789;`\
+`DateTime d = ticks.ToDateTimeExt();`
+
+***
+
+## IsNullOrLessThanOneExt
+
+**Description**\
+Checks if a nullable integer is null or is less than one.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`int? i = null;`\
+`bool b = i.IsNullOrLessThanOneExt();`
