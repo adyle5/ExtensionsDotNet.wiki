@@ -23,7 +23,7 @@ To update the package follow the same steps but click on _Update_ on the right.
 
 ## Using the CLI
 
-If you are using Visual Studio Code or another text editor and would like to use ExtensionsDotNet, you cna do so using the NUGET CLI. Open up PowerShell, cmd, or your favorite shell and type in the following:
+If you are using Visual Studio Code or another text editor and would like to use ExtensionsDotNet, you can do so using the NUGET CLI. Open up PowerShell, cmd, or your favorite shell and type in the following:
 
 To Install:
 `dotnet add package ExtensionsDotNet`
