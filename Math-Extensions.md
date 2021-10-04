@@ -309,3 +309,19 @@ _val2 (see available types)_
 `double val1 = 100.1;`\
 `double val2 = 50.2;`\
 `double minOfl1Orl2 = val1.MinExt(val2);'
+
+***
+
+## PowExt
+
+**Description**\
+Maps to [Math.Pow](https://docs.microsoft.com/en-us/dotnet/api/system.math.pow)\
+Raises the source double to the power of the parameter double.
+
+**Parameters**\
+_y (double)_
+
+**Usage**\
+`double x = 9;`\
+`double y = 7;`\
+`double powxy = x.PowExt(y);'
