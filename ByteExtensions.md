@@ -28,3 +28,103 @@ _count (int)_ - Optional
 `byte[] bytes = arr.GetBytesExt();`
 
 ***
+
+## GetBytesUtf8Ext
+
+**Description**\
+Maps to [Encoding.UTF8.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf8encoding.getbytes)\
+Converts a char array to a byte array.\
+Optional index and count parameters
+
+**Parameters**\
+_index (int)_ - Optional\
+_count (int)_ - Optional
+
+**Usage**\
+`char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
+`byte[] bytes = arr.GetBytesUtf8Ext();`
+
+***
+
+## GetBytesUtf7Ext
+
+**Description**\
+Maps to [Encoding.UTF7.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf7encoding.getbytes)\
+Converts a char array to a byte array.\
+Optional index and count parameters
+
+**Parameters**\
+_index (int)_ - Optional\
+_count (int)_ - Optional
+
+**Usage**\
+`char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
+`byte[] bytes = arr.GetBytesUtf7Ext();`
+
+***
+
+## GetBytesUtf32Ext
+
+**Description**\
+Maps to [Encoding.UTF32.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf32encoding.getbytes)\
+Converts a char array to a byte array.\
+Optional index and count parameters
+
+**Parameters**\
+_index (int)_ - Optional\
+_count (int)_ - Optional
+
+**Usage**\
+`char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
+`byte[] bytes = arr.GetBytesUtf32Ext();`
+
+***
+
+## GetBytesUnicodeExt
+
+**Description**\
+Maps to [Encoding.Unicode.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.unicodeencoding.getbytes)\
+Converts a char array to a byte array.\
+Optional index and count parameters
+
+**Parameters**\
+_index (int)_ - Optional\
+_count (int)_ - Optional
+
+**Usage**\
+`char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
+`byte[] bytes = arr.GetBytesUnicodeExt();`
+
+***
+
+## GetBytesASCIIExt
+
+**Description**\
+Maps to [Encoding.ASCII.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.asciiencoding.getbytes)\
+Converts a char array to a byte array.\
+Optional index and count parameters
+
+**Parameters**\
+_index (int)_ - Optional\
+_count (int)_ - Optional
+
+**Usage**\
+`char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
+`byte[] bytes = arr.GetBytesASCIIExt();`
+
+***
+
+## GetBytesBigEndianUnicodeExt
+
+**Description**\
+Maps to [Encoding.BigEndianUnicode.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.encoding.bigendianunicode)\
+Converts a char array to a byte array.\
+Optional index and count parameters
+
+**Parameters**\
+_index (int)_ - Optional\
+_count (int)_ - Optional
+
+**Usage**\
+`char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
+`byte[] bytes = arr.GetBytesBigEndianUnicodeExt();`
