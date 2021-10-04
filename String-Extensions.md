@@ -578,3 +578,19 @@ _None_
 `string encodedAttrString = s.HtmlAttributeEncodeExt();`
 
 Result: **This \&amp; That**
+
+***
+
+## JavaScriptStringEncodeExt
+
+**Description**\
+Maps to [System.Web.HttpUtility.JavaScriptStringEncode](https://docs.microsoft.com/en-us/dotnet/api/system.web.httputility.javascriptstringencode)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "<script>function {};</script>";`\
+`string jsEncoded = s.JavaScriptStringEncodeExt();`
+
+Result: **\u003cscript\u003efunction {};\u003c/script\u003e**
