@@ -544,7 +544,7 @@ _None_
 `string s = "This & That";`\
 `string htmlString = s.HtmlEncodeExt();`
 
-Result: **This &amp; That**
+Result: **This \&amp; That**
 
 ***
 
@@ -577,4 +577,4 @@ _None_
 `string s = "This & That";`\
 `string encodedAttrString = s.HtmlAttributeEncodeExt();`
 
-Result: **This &amp; That**
+Result: **This \&amp; That**
