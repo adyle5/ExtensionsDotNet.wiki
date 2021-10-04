@@ -496,3 +496,37 @@ _None_
 **Usage**\
 `string s = "test";`\
 `byte[] bytes = s.GetBytesBigEndianUnicodeExt();`
+
+***
+
+## UrlEncodeExt
+
+**Description**\
+Maps to [System.Web.HttpUtility.UrlEncode](https://docs.microsoft.com/en-us/dotnet/api/system.web.httputility.urlencode)\
+Encodes a URL string.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "This & That";`\
+`string encodedString = s.UrlEncodeExt();`
+
+Result: **This+%26+That**
+
+***
+
+## UrlDecodeExt
+
+**Description**\
+Maps to [System.Web.HttpUtility.UrlEncode](https://docs.microsoft.com/en-us/dotnet/api/system.web.httputility.urlencode)\
+Encodes a URL string.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "This+%26+That";`\
+`string decodedString = s.UrlDecodeExt();`
+
+Result: **This & That**
