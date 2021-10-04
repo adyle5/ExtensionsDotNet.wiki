@@ -289,9 +289,9 @@ Types available: int, double, decimal, byte, sbyte, uint, ushort, float, long, u
 _val2 (see available types)_
 
 **Usage**\
-`long l1 = 100;`\
-`long l2 = 101;`\
-`long maxOfl1Orl2 = l1.MaxExt(l2);'
+`long val1 = 100;`\
+`long val2 = 101;`\
+`long maxOfl1Orl2 = val1.MaxExt(val2);'
 
 ***
 
@@ -306,6 +306,6 @@ Types available: int, double, decimal, byte, sbyte, uint, ushort, float, long, u
 _val2 (see available types)_
 
 **Usage**\
-`double d1 = 100.1;`\
-`double d2 = 50.2;`\
-`double minOfl1Orl2 = l1.MinExt(l2);'
+`double val1 = 100.1;`\
+`double val2 = 50.2;`\
+`double minOfl1Orl2 = val1.MinExt(val2);'
