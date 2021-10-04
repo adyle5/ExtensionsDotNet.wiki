@@ -275,3 +275,37 @@ _none_
 **Usage**\
 `double dou = 123.456;`\
 `double log10 = dou.Log10Ext();`
+
+***
+
+## MaxExt
+
+**Description**\
+Maps to [Math.Max](https://docs.microsoft.com/en-us/dotnet/api/system.math.max)\
+Returns the larger of the source number and the parameter number.\
+Types available: int, double, decimal, byte, sbyte, uint, ushort, float, long, ulong, short
+
+**Parameters**\
+_val2 (see available types)_
+
+**Usage**\
+`long l1 = 100;`\
+`long l2 = 101;`\
+`long maxOfl1Orl2 = l1.MaxExt(l2);'
+
+***
+
+## MinExt
+
+**Description**\
+Maps to [Math.Min](https://docs.microsoft.com/en-us/dotnet/api/system.math.min)\
+Returns the smaller of the source number and the parameter number.\
+Types available: int, double, decimal, byte, sbyte, uint, ushort, float, long, ulong, short
+
+**Parameters**\
+_val2 (see available types)_
+
+**Usage**\
+`double d1 = 100.1;`\
+`double d2 = 50.2;`\
+`double minOfl1Orl2 = l1.MinExt(l2);'
