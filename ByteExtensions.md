@@ -156,3 +156,73 @@ _None_
 **Usage**\
 `byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
 `string s = bytes.GetStringUTF8Ext();`
+
+***
+
+## GetStringUTF7Ext
+
+**Description**\
+Maps to [System.Text.Encoding.UTF7.GetString](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf7encoding.getstring)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
+`string s = bytes.GetStringUTF7Ext();`
+
+***
+
+## GetStringUTF32Ext
+
+**Description**\
+Maps to [System.Text.Encoding.UTF32.GetString](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf32encoding.getstring)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
+`string s = bytes.GetStringUTF32Ext();`
+
+***
+
+## GetStringUnicodeExt
+
+**Description**\
+Maps to [System.Text.Encoding.Unicode.GetString](https://docs.microsoft.com/en-us/dotnet/api/system.text.unicodeencoding.getstring)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
+`string s = bytes.GetStringUnicodeExt();`
+
+***
+
+## GetStringASCIIExt
+
+**Description**\
+Maps to [System.Text.Encoding.ASCII.GetString](https://docs.microsoft.com/en-us/dotnet/api/system.text.asciiencoding.getstring)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
+`string s = bytes.GetStringASCIIExt();`
+
+***
+
+## GetStringBigEndianUnicodeExt
+
+**Description**\
+Maps to [System.Text.Encoding.BigEndianUnicode.GetString](https://docs.microsoft.com/en-us/dotnet/api/system.text.encoding.bigendianunicode)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
+`string s = bytes.GetStringBigEndianUnicodeExt();`
