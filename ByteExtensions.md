@@ -142,3 +142,17 @@ _None_
 **Usage**\
 `byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
 `string s = bytes.GetStringExt();`
+
+***
+
+## GetStringUTF8Ext
+
+**Description**\
+Maps to [System.Text.Encoding.UTF8.GetString](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf8encoding.getstring)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
+`string s = bytes.GetStringUTF8Ext();`
