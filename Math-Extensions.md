@@ -259,3 +259,19 @@ _newBase (double)_
 `double dou = 123.456;`\
 double newBase = 5;
 `double log = dou.LogExt(newBase);`
+
+***
+
+## Log10Ext
+
+**Description**\
+Maps to [Math.Log10](https://docs.microsoft.com/en-us/dotnet/api/system.math.log10) \
+Returns base 10 logarith of the source number.
+
+
+**Parameters**\
+_none_
+
+**Usage**\
+`double dou = 123.456;`\
+`double log10 = dou.Log10Ext();`
