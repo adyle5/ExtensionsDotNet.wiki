@@ -209,3 +209,53 @@ _None_
 **Usage**\
 `decimal dec = 123.456M;`
 `decimal flr = dec.FloorExt();`
+
+***
+
+## IEEERemainderExt
+
+**Description**\
+Maps to [Math.IEEERemainder](https://docs.microsoft.com/en-us/dotnet/api/system.math.ieeeremainder) \
+Returns the remainder resulting from the division of x/y.
+
+
+**Parameters**\
+_y (double)_
+
+**Usage**\
+`double x = 9;`\
+`double y = 7;`\
+`double z ieeeRemainder = x.IEEERemainderExt(y);`
+
+***
+
+## LogExt
+
+**Description**\
+Maps to [Math.Log](https://docs.microsoft.com/en-us/dotnet/api/system.math.log) \
+Returns the natural logarithm of the source number.
+
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double dou = 123.456;`\
+`double log = dou.LogExt();`
+
+***
+
+## LogExt
+
+**Description**\
+Maps to [Math.Log](https://docs.microsoft.com/en-us/dotnet/api/system.math.log?System_Math_Log_System_Double_System_Double_) \
+Returns the logarithm of the source number in a new base.
+
+
+**Parameters**\
+_newBase (double)_
+
+**Usage**\
+`double dou = 123.456;`\
+double newBase = 5;
+`double log = dou.LogExt(newBase);`
