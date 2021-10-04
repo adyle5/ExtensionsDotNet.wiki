@@ -366,3 +366,35 @@ _None_
 `str1.WriteIfLineToDebugExt();`
 
 Will write **test** to the trace listeners in the Listeners collection if a condition is true.
+
+***
+
+## WriteToFileExt
+
+**Description**\
+Write text to a file. If file exists it will overwrite.
+
+**Parameters**\
+_path (string)_
+
+**Usage**\
+`string lorem = "Lorem ipsum dolor sit amet, consectetur adipiscing elit.";`\
+`lorem.WriteToFileExt("c:\\temp\\lorem.txt");`
+
+Will write **Lorem ipsum dolor sit amet, consectetur adipiscing elit.** to a file located at **c:\temp\lorem.txt**. If the file already exists, it will overwrite the existing content.
+
+***
+
+## AppendToFileExt
+
+**Description**\
+Append Text to a file or creates new file.
+
+**Parameters**\
+_path (string)_
+
+**Usage**\
+`string lorem = "Lorem ipsum dolor sit amet, consectetur adipiscing elit.";`\
+`lorem.AppendToFileExt("c:\\temp\\lorem.txt");`
+
+Will write **Lorem ipsum dolor sit amet, consectetur adipiscing elit.** to a file located at **c:\temp\lorem.txt**. If the file already exists, it will add the new text to whatever is already in the file. If the file doesn't exist, it will create it and add the new text.
