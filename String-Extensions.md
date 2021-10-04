@@ -594,3 +594,45 @@ _None_
 `string jsEncoded = s.JavaScriptStringEncodeExt();`
 
 Result: **\u003cscript\u003efunction {};\u003c/script\u003e**
+
+***
+
+## UrlEncodeToBytesExt
+
+**Description**\
+Maps to [System.Web.HttpUtility.UrlEncodeToBytes](https://docs.microsoft.com/en-us/dotnet/api/system.web.httputility.urlencodetobytes)
+
+**Parameters**\
+_e (Encoding)_ - Optional
+
+**Usage**\
+`string s = "This & That";`\
+`byte[] bytes = s.UrlEncodeToBytesExt();`
+
+***
+
+## UrlDecodeToBytesExt
+
+**Description**\
+Maps to [System.Web.HttpUtility.UrlDecodeToBytes](https://docs.microsoft.com/en-us/dotnet/api/system.web.httputility.urldecodetobytes)
+
+**Parameters**\
+_e (Encoding)_ - Optional
+
+**Usage**\
+`string s = "This+%26+That";`\
+`byte[] bytes = s.UrlDecodeToBytesExt();`
+
+***
+
+## GetStringExt
+
+**Description**\
+Maps to [System.Text.Encoding.GetString](https://docs.microsoft.com/en-us/dotnet/api/system.text.encoding.getstring)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
+`string s = bytes.GetStringExt();`
