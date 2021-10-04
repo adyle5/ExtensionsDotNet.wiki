@@ -245,7 +245,7 @@ _None_
 
 ***
 
-## LogExt
+## LogExt (New Base)
 
 **Description**\
 Maps to [Math.Log](https://docs.microsoft.com/en-us/dotnet/api/system.math.log?System_Math_Log_System_Double_System_Double_) \
