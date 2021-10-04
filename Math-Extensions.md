@@ -118,3 +118,34 @@ _None_
 **Usage**\
 `double dou = double.MaxValue;`\
 `double angleTan = dou.AtanExt();`
+
+***
+
+## Atan2Ext
+
+**Description**\
+Maps to [Math.Atan2](https://docs.microsoft.com/en-us/dotnet/api/system.math.atan2) \
+MSDN: "Returns the angle whose tangent is the quotient of two specified numbers."
+
+**Parameters**\
+_x (double)_
+
+**Usage**\
+`double x = double.MaxValue;`\
+`double y = double.MinValue;`\
+`double angleTan2 = x.Atan2Ext(y);
+
+***
+
+## CeilingExt
+
+**Description**\
+Maps to [Math.Ceiling](https://docs.microsoft.com/en-us/dotnet/api/system.math.ceiling) \
+Returns a double or decimal that is the smallest integral value larger than the source double or decimal.
+
+**Parameters**\
+_x (double)_
+
+**Usage**\
+`double dou = 123.456;`
+`double ceiling = dou.CeilingExt();`
