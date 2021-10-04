@@ -356,7 +356,7 @@ Will write **test** to the trace listeners in the Listeners collection if a cond
 ## WriteIfLineToDebugExt
 
 **Description**\
-Maps to [Debug.WriteLineIf](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debug.writelineif).
+Maps to [Debug.WriteLineIf](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debug.writelineif)
 
 **Parameters**\
 _None_
@@ -398,3 +398,101 @@ _path (string)_
 `lorem.AppendToFileExt("c:\\temp\\lorem.txt");`
 
 Will write **Lorem ipsum dolor sit amet, consectetur adipiscing elit.** to a file located at **c:\temp\lorem.txt**. If the file already exists, it will add the new text to whatever is already in the file. If the file doesn't exist, it will create it and add the new text.
+
+***
+
+## GetBytesExt
+
+**Description**\
+Maps to [Encoding.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.encoding.getbytes?System_Text_Encoding_GetBytes_System_String)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "test";`\
+`byte[] bytes = s.GetBytesExt();`
+
+***
+
+## GetBytesUtf8Ext
+
+**Description**\
+Maps to [Encoding.UTF8.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf8encoding.getbytes)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "test";`\
+`byte[] bytes = s.GetBytesUtf8Ext();`
+
+***
+
+## GetBytesUtf7Ext
+
+**Description**\
+Maps to [Encoding.UTF7.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf7encoding.getbytes)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "test";`\
+`byte[] bytes = s.GetBytesUtf7Ext();`
+
+***
+
+## GetBytesUtf32Ext
+
+**Description**\
+Maps to [Encoding.UTF32.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf32encoding.getbytes)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "test";`\
+`byte[] bytes = s.GetBytesUtf32Ext();`
+
+***
+
+## GetBytesUnicodeExt
+
+**Description**\
+Maps to [Encoding.Unicode.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.unicodeencoding.getbytes)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "test";`\
+`byte[] bytes = s.GetBytesUnicodeExt();`
+
+***
+
+## GetBytesASCIIExt
+
+**Description**\
+Maps to [Encoding.ASCII.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.asciiencoding.getbytes)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "test";`\
+`byte[] bytes = s.GetBytesASCIIExt();`
+
+***
+
+## GetBytesBigEndianUnicodeExt
+
+**Description**\
+Maps to [Encoding.BigEndianUnicode.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.encoding.bigendianunicode)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "test";`\
+`byte[] bytes = s.GetBytesBigEndianUnicodeExt();`
