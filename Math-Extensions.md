@@ -63,7 +63,7 @@ _add (params int[])_
 ## AbsExt
 
 **Description**\
-Maps to Math.Abs (https://docs.microsoft.com/en-us/dotnet/api/system.math.abs) \
+Maps to [Math.Abs](https://docs.microsoft.com/en-us/dotnet/api/system.math.abs)\
 Absolute Value.\
 Types available: decimal, double, short, int, long, sbyte, float
 
@@ -73,3 +73,48 @@ _None_
 **Usage**\
 `float f = float.MinValue;`\
 `float absVal = f.AbsExt();`
+
+***
+
+## AcosExt
+
+**Description**\
+Maps to [Math.Acos](https://docs.microsoft.com/en-us/dotnet/api/system.math.acos) \
+MSDN: "Returns the angle whose cosine is the specified number."
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double dou = double.MaxValue;`\
+`double angleCos = dou.AcosExt();`
+
+***
+
+## AsinExt
+
+**Description**\
+Maps to [Math.Asin](https://docs.microsoft.com/en-us/dotnet/api/system.math.asin) \
+MSDN: "Returns the angle whose sine is the specified number."
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double dou = double.MaxValue;`\
+`double angleSine = dou.AsinExt();`
+
+***
+
+## AtanExt
+
+**Description**\
+Maps to [Math.Atan](https://docs.microsoft.com/en-us/dotnet/api/system.math.atan) \
+MSDN: "Returns the angle whose tangent is the specified number."
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double dou = double.MaxValue;`\
+`double angleTan = dou.AtanExt();`
