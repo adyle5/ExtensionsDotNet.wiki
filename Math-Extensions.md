@@ -144,8 +144,68 @@ Maps to [Math.Ceiling](https://docs.microsoft.com/en-us/dotnet/api/system.math.c
 Returns a double or decimal that is the smallest integral value larger than the source double or decimal.
 
 **Parameters**\
-_x (double)_
+_None_
 
 **Usage**\
 `double dou = 123.456;`
 `double ceiling = dou.CeilingExt();`
+
+***
+
+## CosExt
+
+**Description**\
+Maps to [Math.Cos](https://docs.microsoft.com/en-us/dotnet/api/system.math.cos) \
+Returns the cosine of the source angle.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double dou = 123.456;`
+`double cosine = dou.CosExt();`
+
+***
+
+## CoshExt
+
+**Description**\
+Maps to [Math.Cosh](https://docs.microsoft.com/en-us/dotnet/api/system.math.cosh) \
+Returns the hyperbolic cosine of the source angle.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double dou = 123.456;`
+`double hyperbolicCosine = dou.CoshExt();`
+
+***
+
+## ExpExt
+
+**Description**\
+Maps to [Math.Exp](https://docs.microsoft.com/en-us/dotnet/api/system.math.exp) \
+Returns e raised to the power of the source double. [e](https://en.wikipedia.org/wiki/E_%28mathematical_constant%29) represents Euler's number. 
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double dou = 123.456;`
+`double e = dou.ExpExt();`
+
+***
+
+## FloorExt
+
+**Description**\
+Maps to [Math.Floor](https://docs.microsoft.com/en-us/dotnet/api/system.math.floor) \
+Returns a double or decimal that is the first integral value larger than the source double or decimal.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`decimal dec = 123.456M;`
+`decimal flr = dec.FloorExt();`
