@@ -63,7 +63,7 @@ _add (params int[])_
 ## AbsExt
 
 **Description**\
-Maps to Math.Abs (https://docs.microsoft.com/en-us/dotnet/api/system.math.abs)\
+Maps to Math.Abs (https://docs.microsoft.com/en-us/dotnet/api/system.math.abs) \
 Absolute Value.\
 Types available: decimal, double, short, int, long, sbyte, float
 
