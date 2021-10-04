@@ -519,8 +519,8 @@ Result: **This+%26+That**
 ## UrlDecodeExt
 
 **Description**\
-Maps to [System.Web.HttpUtility.UrlEncode](https://docs.microsoft.com/en-us/dotnet/api/system.web.httputility.urlencode)\
-Encodes a URL string.
+Maps to [System.Web.HttpUtility.UrlDecode](https://docs.microsoft.com/en-us/dotnet/api/system.web.httputility.urldecode)\
+Decodes a URL string.
 
 **Parameters**\
 _None_
@@ -530,3 +530,51 @@ _None_
 `string decodedString = s.UrlDecodeExt();`
 
 Result: **This & That**
+
+## HtmlEncodeExt
+
+**Description**\
+Maps to [System.Web.HttpUtility.htmlEncode](https://docs.microsoft.com/en-us/dotnet/api/system.web.httputility.htmlencode)\
+Converts a string to an html encoded string.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "This & That";`\
+`string htmlString = s.HtmlEncodeExt();`
+
+Result: **This &amp; That**
+
+***
+
+## HtmlDecodeExt
+
+**Description**\
+Maps to [System.Web.HttpUtility.Htmldecode](https://docs.microsoft.com/en-us/dotnet/api/system.web.httputility.htmldecode)\
+Converts a string from an html encoded string.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "This &amp; That";`\
+`string decodedString = s.HtmlDecodeExt();`
+
+Result: **This & That**
+
+***
+
+## HtmlAttributeEncodeExt
+
+**Description**\
+Maps to [System.Web.HttpUtility.HtmlAttributeEncode](https://docs.microsoft.com/en-us/dotnet/api/system.web.httputility.htmlattributeencode)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "This & That";`\
+`string encodedAttrString = s.HtmlAttributeEncodeExt();`
+
+Result: **This &amp; That**
