@@ -128,3 +128,17 @@ _count (int)_ - Optional
 **Usage**\
 `char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
 `byte[] bytes = arr.GetBytesBigEndianUnicodeExt();`
+
+***
+
+## GetStringExt
+
+**Description**\
+Maps to [System.Text.Encoding.GetString](https://docs.microsoft.com/en-us/dotnet/api/system.text.encoding.getstring)
+
+**Parameters**\
+_None_
+
+**Usage**\
+`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
+`string s = bytes.GetStringExt();`
