@@ -576,7 +576,7 @@ _length (int)_
 
 ***
 
-## ResizeExt _Coming Soon_
+## ResizeExt (Coming Soon)
 
 **Description**\
 Maps to [Array.Resize](https://docs.microsoft.com/en-us/dotnet/api/system.array.resize)\
