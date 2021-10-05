@@ -351,6 +351,8 @@ _mode (MidpointRounding)_ - Overload
 `decimal dec4 = dou.RoundExt(mr);`\
 `decimal dec5 = dou.RoundExt(decimals, mr);`
 
+***
+
 ## SignExt
 
 **Description**\
@@ -365,3 +367,93 @@ _None_
 `short sh = 100;`\
 `int sign = sh.SignExt();`
 
+***
+
+## SinExt
+
+**Description**\
+Maps to [Math.Sin](https://docs.microsoft.com/en-us/dotnet/api/system.math.sin)\
+Returns the sine of the source double (angle).
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double d = 123.456;`\
+`double sine = d.SinExt();`
+
+***
+
+## SinhExt
+
+**Description**\
+Maps to [Math.Sinh](https://docs.microsoft.com/en-us/dotnet/api/system.math.sinh)\
+Returns the hyperbolic sine of the source double (angle).
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double d = 123.456;`\
+`double sineH = d.SinhExt();`
+
+***
+
+## SqrtExt
+
+**Description**\
+Maps to [Math.Sqrt](https://docs.microsoft.com/en-us/dotnet/api/system.math.sqrt)\
+Returns the square root of the source double.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double d = 100;`\
+`if (d.SqrtExt() == 100) { ... }`
+
+***
+
+## TanExt
+
+**Description**\
+Maps to [Math.Tan](https://docs.microsoft.com/en-us/dotnet/api/system.math.tan)\
+Returns the tangent of the source double (angle).
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double d = 123.456;`\
+`double tangent = d.TanExt();`
+
+***
+
+## TanhExt
+
+**Description**\
+Maps to [Math.Tanh](https://docs.microsoft.com/en-us/dotnet/api/system.math.tanh)\
+Returns the hyperbolic tangent of the source double (angle).
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double d = 123.456;`\
+`double tangentH = d.TanhExt();`
+
+***
+
+## TruncateExt
+
+**Description**\
+Maps to [Math.Truncate](https://docs.microsoft.com/en-us/dotnet/api/system.math.truncate)\
+Returns the integer part of the source decimal (the part to the left of the decimal point).\
+Types available: double, decimal
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double d = 123.456;`\
+`double truncated = d.TruncateExt();`
