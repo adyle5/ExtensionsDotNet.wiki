@@ -573,3 +573,20 @@ _length (int)_
 **Usage**\
 `int[] arr = { 1, 2, 3, 4, 5, 6, 7 };`\
 `int[] arr2 = arr.SpliceExt(1, 3);`
+
+***
+
+## ResizeExt _Coming Soon_
+
+**Description**\
+Maps to [Array.Resize](https://docs.microsoft.com/en-us/dotnet/api/system.array.resize)\
+Changes the size of the array to the value passed in the newSize parameter.\
+Because of Type constrainsts in .NET must pass in the array as a parameter by reference.
+
+**Parameters**\
+_sameArray (ref T[])_\
+_newSize (int)_
+
+**Usage**\
+`int[] arr = { 1, 2, 3, 4, 5, 6, 7 };`\
+`arr.ResizeExt(ref arr, 8);`
