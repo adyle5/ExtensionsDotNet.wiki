@@ -600,8 +600,7 @@ Returns all the duplicate values in an array in a new array.\
 Uses Linq which may affect time complexity.
 
 **Parameters**\
-_sameArray (ref T[])_\
-_newSize (int)_
+_None_
 
 **Usage**\
 ` string[] arr = { "apples", "oranges", "bananas", "peaches", "apples", "pears", "bananas", "kiwis" };`\
