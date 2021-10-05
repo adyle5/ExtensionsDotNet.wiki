@@ -325,3 +325,28 @@ _y (double)_
 `double x = 9;`\
 `double y = 7;`\
 `double powxy = x.PowExt(y);'
+
+***
+
+## RoundExt
+
+**Description**\
+Maps to [Math.Round](https://docs.microsoft.com/en-us/dotnet/api/system.math.round)\
+Rounds to the nearest integral value.
+Two overloads available that allow you to pass in an integer that sets the number of decimal places to round and _MidPointRounding_ parameter that determines whether rounding up or down if the value is in the middle.
+Types available: double, decimal
+
+**Parameters**\
+_None_ - Base
+_decimals (int)_ - Overload
+_mode (MidpointRounding)_ - Overload
+
+**Usage**\
+`decimal dec = 12.345M;`\
+`MidpointRounding mr = MidpointRounding.AwayFromZero;`\
+`int decimals = 2;`
+
+`decimal dec2 = dou.RoundExt();`\
+`decimal dec3 = dou.RoundExt(decimals);`\
+`decimal dec4 = dou.RoundExt(mr);`\
+`decimal dec5 = dou.RoundExt(decimals, mr);`
