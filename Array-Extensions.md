@@ -581,7 +581,7 @@ _length (int)_
 **Description**\
 Maps to [Array.Resize](https://docs.microsoft.com/en-us/dotnet/api/system.array.resize)\
 Changes the size of the array to the value passed in the newSize parameter.\
-Because of Type constrainsts in .NET must pass in the array as a parameter by reference.
+Because of Type constraints in .NET must pass in the array as a parameter by reference.
 
 **Parameters**\
 _sameArray (ref T[])_\
@@ -590,3 +590,21 @@ _newSize (int)_
 **Usage**\
 `int[] arr = { 1, 2, 3, 4, 5, 6, 7 };`\
 `arr.ResizeExt(ref arr, 8);`
+
+***
+
+## DuplicatesExt (Coming Soon)
+
+**Description**\
+Returns all the duplicate values in an array in a new array.\
+Uses Linq which may affect time complexity.
+
+**Parameters**\
+_sameArray (ref T[])_\
+_newSize (int)_
+
+**Usage**\
+` string[] arr = { "apples", "oranges", "bananas", "peaches", "apples", "pears", "bananas", "kiwis" };`\
+`string[] arrOfDups = arr.DuplicatesExt()`
+
+arrOfDups will equal **{ "apples", "bananas" }**.
