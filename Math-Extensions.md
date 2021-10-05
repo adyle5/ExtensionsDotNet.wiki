@@ -350,3 +350,18 @@ _mode (MidpointRounding)_ - Overload
 `decimal dec3 = dou.RoundExt(decimals);`\
 `decimal dec4 = dou.RoundExt(mr);`\
 `decimal dec5 = dou.RoundExt(decimals, mr);`
+
+## SignExt
+
+**Description**\
+Maps to [Math.Sign](https://docs.microsoft.com/en-us/dotnet/api/system.math.sign)\
+Returns -1 if number is negative, 1 if the number is positive, or 0 if the number is 0.\
+Types available: int, float, long, double, decimal, sbyte, short
+
+**Parameters**\
+_None_
+
+**Usage**\
+`short sh = 100;`\
+`int sign = sh.SignExt();`
+
