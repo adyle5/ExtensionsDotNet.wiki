@@ -32,3 +32,5 @@ To Update:
 `dotnet update package ExtensionsDotNet`
 
 You can also use _Paket CLI_ or _Cake_ to install the package.
+
+To get started, visitng the [Setup](https://github.com/adyle5/ExtensionsDotNet/wiki/Setup) page.
