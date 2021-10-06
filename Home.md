@@ -27,5 +27,4 @@ Using the ExtensionsDoNet **IsNullOrEmptyExt** extension method, you could rewri
 
 No longer do you need to remember what helper methods are available and where they are located. Just hit the dot after your object instance and see a list of extensions available to you. Not all extension methods are maps to existing .NET helpers. All ExtensionsDotNet methods end in Ext. Some are original extensions that will make you more productive and your code cleaner.
 
-
-
+To get started, visit the [Setup](https://github.com/adyle5/ExtensionsDotNet/wiki/Setup) page.
