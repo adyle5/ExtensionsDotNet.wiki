@@ -116,3 +116,41 @@ _None_
 **Usage**\
 `double dou = 2.0;`\
 `if (dou.IsIntegralExt()) { ... }`
+
+***
+
+## ToCurrencyExt
+
+**Description**\
+Converts number to a currency string using "C2" formatter.\
+CultureInfo set to CurrentCulture.\
+Types available: double, decimal, float, int
+
+**Parameters**\
+_None_
+
+**Usage**\
+`double d = 1.99;`\
+`string currencyString = d.ToCurrencyExt();`
+
+Result equals "$1.99" (if in the USA)
+
+***
+
+## ToPercentExt
+
+**Description**\
+Converts number to a percent string.\
+Optional parameter specifies how many decimals out return. Default value is 2 decimal places.\
+Will round value up or down when necessary.\
+CultureInfo set to CurrentCulture.\
+Types available: double, decimal, float, int
+
+**Parameters**\
+_decimals (int)_
+
+**Usage**\
+`decimal dec = .23M;`\
+`string percentString = dec.ToPercentExt(0);`
+
+Result equals "23%" (if in the USA)

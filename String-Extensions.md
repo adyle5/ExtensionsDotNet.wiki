@@ -622,3 +622,167 @@ _e (Encoding)_ - Optional
 **Usage**\
 `string s = "This+%26+That";`\
 `byte[] bytes = s.UrlDecodeToBytesExt();`
+
+***
+
+## CapitalizeExt
+
+**Description**\
+Capitalizes the first character in every sentence of a string. A sentence is defined by a string fragment that terminates in a period or a string with no periods. If the string is null or empty, returns the original string.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string s = "this is a test string.";`\
+`string capitalized = s.CapitalizeExt();`
+
+capitalized equals "This is a test string."
+
+`string s2 = "this is a test string. this is another test string.";`\
+`string capitalized2 = s2.CapitalizeExt();`
+
+capitalized2 equals "This is a test string. This is another test string."
+
+***
+
+## DuplicateExt
+
+**Description**\
+Duplicates the value of a string the specified number of times.\
+String can be of any valid string value including a character, word, sentence, empty space, white space, or null.\
+Useful for adding padding.
+
+**Parameters**\
+_length (int)_
+
+**Usage**\
+`string s = "s";`\
+`string sDuplicated = s.DuplicateExt(5);`
+
+sDuplicated equals "sssss"
+
+***
+
+## CenterExt
+
+**Description**\
+Centers the string and adds leading and trailing characters.\
+Optional char parameter specifies the fill in the beginning and the end.\
+If the word is larger then the specified length, the original word is returned.
+
+**Parameters**\
+_length (int)_\
+_fill (char)_ - Optional
+
+**Usage**\
+`string test = "test";`\
+`string centered = test.CenterExt(14);`
+
+centered equals "     test     "
+
+`string centered2 = test.CenterExt(14, 'a');`
+
+centered2 equals "aaaaatestaaaaa"
+
+***
+
+## IsAlphaNumericExt
+
+**Description**\
+Returns true if all characters inside the string are either numbers or letters, otherwise returns false. All characters evaluated including blank spaces.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string text = "abc123";`\
+`if (text.IsAlphaNumericExt())`
+`{`
+`    // Do Something...`
+`}`
+
+***
+
+## IsAlphaExt
+
+**Description**\
+Returns true if all characters inside the string are letters, otherwise returns false. All characters evaluated including blank spaces.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string text = "abc";`\
+`if (text.IsAlphaExt())`
+`{`
+`    // Do Something...`
+`}`
+
+***
+
+## IsNumericExt
+
+**Description**\
+Returns true if all characters inside the string are numeric, otherwise returns false. All characters evaluated including blank spaces. A decimal number returns false since it contains a non-numeric character (period).
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string text = "123";`\
+`if (text.IsNumericExt())`
+`{`
+`    // Do Something...`
+`}`
+
+***
+
+## IsASCIIExt
+
+**Description**\
+Returns true if all characters in the string are within the ASCII number range (0-126), otherwise returns false.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`string text = "æ";`\
+`if (!text.IsASCIIExt())`
+`{`
+`    Console.WriteLine("Non-ASCII characters are not permitted.");`
+`}`
+
+***
+
+## IsLowerExt
+
+**Description**\
+Returns true if all characters in the string are letters and lower case, otherwise returns false. Null, empty string, and white space return false.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`text = "zzz";`\
+`if (text.IsLowerExt())`
+`{`
+`    Console.WriteLine("All characters are lowercase.");`
+`}`
+
+***
+
+## IsUpperExt
+
+**Description**\
+Returns true if all characters in the string are letters and upper case, otherwise returns false. Null, empty string, and white space return false.
+
+**Parameters**\
+_None_
+
+**Usage**\
+`text = "AAA";`\
+`if (text.IsUpperExt())`
+`{`
+`    Console.WriteLine("All characters are uppercase.");`
+`}`

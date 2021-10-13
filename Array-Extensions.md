@@ -576,7 +576,7 @@ _length (int)_
 
 ***
 
-## ResizeExt (Coming Soon)
+## ResizeExt
 
 **Description**\
 Maps to [Array.Resize](https://docs.microsoft.com/en-us/dotnet/api/system.array.resize)\
@@ -593,7 +593,7 @@ _newSize (int)_
 
 ***
 
-## DuplicatesExt (Coming Soon)
+## DuplicatesExt
 
 **Description**\
 Returns all the duplicate values in an array in a new array.\
