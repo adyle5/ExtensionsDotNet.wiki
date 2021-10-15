@@ -8,7 +8,7 @@ To Install:
 To Update:
 `PM> Update-Package ExtensionsDotNet`
 
-You can also specify a specific version of ExtensionsDotNet (but we recommend always using the latest version):
+You can also specify a specific version of ExtensionsDotNet (but we recommend always using the latest version):\
 `PM> Install-Package ExtensionsDotNet -Version 1.0.0.0`
 
 ## Using NUGET Package Manager UI:
