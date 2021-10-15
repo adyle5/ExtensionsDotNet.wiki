@@ -8,7 +8,7 @@ Array can be of any type.
 _None_
 
 **Usage**
-```
+```csharp
 int[] arr1 = { 2, 5, 3, 4, 1 };
 arr1.SortExt();
 ```
@@ -27,7 +27,7 @@ Uses binary search algorithm to search for value.
 _value (object)_
 
 **Usage**
-```
+```csharp
 int[] arr1 = { 2, 5, 3, 4, 1 };`
 int i = arr1.BinarySearchExt(3);
 ```
@@ -46,7 +46,7 @@ _length (int)_\
 _value (object)_
 
 **Usage**
-```
+```csharp
 int[] arr1 = { 2, 5, 3, 4, 1 };
 int i = arr1.BinarySearchExt(0, 3, 2);
 ```
