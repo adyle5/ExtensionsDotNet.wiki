@@ -3,7 +3,7 @@ ExtensionsDotNet makes working in .NET more productive by providing simple exten
 Here is a simple ExtensionsDotNet string extension example:
 
 In order to check whether a string is null or empty you may write code like this:
-```
+```csharp
 if (someString == null || someString == "")
 {
     // do something
