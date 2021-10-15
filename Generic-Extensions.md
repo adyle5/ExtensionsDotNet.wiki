@@ -7,12 +7,12 @@ Object must be a class and must be serializable.
 **Parameters**\
 _None_
 
-**Usage**\
-`string str1 = "test";`\
-`string str2 = str1.DeepCopyExt();`
-
+**Usage**
+```csharp
+string str1 = "test";
+string str2 = str1.DeepCopyExt();
+```
 Will str2 will be a deep copy of str1 that do not reference the same location in memory.
-
 
 ***
 
@@ -25,10 +25,11 @@ Converts value and returns new boolean.
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "true";`\
-`bool b = t.ToBooleanExt();`
-
+**Usage**
+```csharp
+string t = "true";
+bool b = t.ToBooleanExt();
+```
 ***
 
 ## ToByteExt
@@ -40,10 +41,11 @@ Converts value and returns a new 8-bit unsigned integer.
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "1";`\
-`byte b = t.ToByteExt();`
-
+**Usage**
+```csharp
+string t = "1";
+byte b = t.ToByteExt();
+```
 ***
 
 ## ToCharExt
@@ -55,10 +57,11 @@ Converts value and returns a new unicode character.
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "c";`\
-`char c = t.ToCharExt();`
-
+**Usage**
+```csharp
+string t = "c";
+char c = t.ToCharExt();
+```
 ***
 
 ## ToDecimalExt
@@ -70,10 +73,11 @@ Converts value and returns a new decimal number.
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "1.25";`\
-`decimal d = t.ToDecimalExt();`
-
+**Usage**
+```csharp
+string t = "1.25";
+decimal d = t.ToDecimalExt();
+```
 ***
 
 ## ToDoubleExt
@@ -85,10 +89,11 @@ Converts value and returns a new double-precision floating-point number.
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "1.25";`\
-`double d = t.ToDoubleExt();`
-
+**Usage**
+```csharp
+string t = "1.25";
+double d = t.ToDoubleExt();
+```
 ***
 
 ## ToFloatExt
@@ -99,10 +104,11 @@ Converts a string to a float or throws a format exception.
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "1.25";`\
-`float f = t.ToFloatExt();`
-
+**Usage**
+```csharp
+string t = "1.25";
+float f = t.ToFloatExt();
+```
 ***
 
 ## ToInt16Ext
@@ -114,10 +120,11 @@ Converts value and returns a new 16-bit signed integer
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "1";`\
-`short s = t.ToInt16Ext();`
-
+**Usage**
+```csharp
+string t = "1";
+short s = t.ToInt16Ext();
+```
 ***
 
 ## ToInt32Ext
@@ -129,10 +136,11 @@ Converts value and returns a new 32-bit signed integer
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "1";`\
-`int s = t.ToInt32Ext();`
-
+**Usage**
+```csharp
+string t = "1";
+int s = t.ToInt32Ext();
+```
 ***
 
 ## ToInt64Ext
@@ -144,10 +152,11 @@ Converts value and returns a new 64-bit signed integer
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "1";`\
-`long l = t.ToInt64Ext();`
-
+**Usage**
+```csharp
+string t = "1";
+long l = t.ToInt64Ext();
+```
 ***
 
 ## ToLongExt
@@ -158,10 +167,11 @@ Converts a string to a long or throws a Format Exception
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "100";`\
-`long l = t.ToLongExt();`
-
+**Usage**
+```csharp
+string t = "100";
+long l = t.ToLongExt();
+```
 ***
 
 ## ToSByteExt
@@ -173,10 +183,11 @@ Converts value and returns a new 8-bit signed integer
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "100";`\
-`sbyte sb = t.ToSByteExt();`
-
+**Usage**
+```csharp
+string t = "100";
+sbyte sb = t.ToSByteExt();
+```
 ***
 
 ## ToShortExt
@@ -187,10 +198,11 @@ Converts a string to a short or throws a format exception
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "100";`\
-`short s = t.ToShortExt();`
-
+**Usage**
+```csharp
+string t = "100";
+short s = t.ToShortExt();
+```
 ***
 
 ## ToSingleExt
@@ -202,10 +214,11 @@ Converts value and returns a new single-precision floating-point number
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "1.5";`\
-`float f = t.ToSingleExt();`
-
+**Usage**
+```csharp
+string t = "1.5";
+float f = t.ToSingleExt();
+```
 ***
 
 ## ToUInt16Ext
@@ -217,10 +230,11 @@ Converts value and returns a new 16-bit unsigned integer
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "1";`\
-`ushort s = t.ToUInt16Ext();`
-
+**Usage**
+```csharp
+string t = "1";
+ushort s = t.ToUInt16Ext();
+```
 ***
 
 ## ToUInt32Ext
@@ -232,10 +246,11 @@ Converts value and returns a new 32-bit unsigned integer
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "1";`\
-`uint i = t.ToUInt32Ext();`
-
+**Usage**
+```csharp
+string t = "1";
+uint i = t.ToUInt32Ext();
+```
 ***
 
 ## ToUInt64Ext
@@ -247,10 +262,11 @@ Converts value and returns a new 64-bit unsigned integer
 **Parameters**\
 _None_
 
-**Usage**\
-`string t = "1";`\
-`ulong l = t.ToUInt64Ext();`
-
+**Usage**
+```csharp
+string t = "1";
+ulong l = t.ToUInt64Ext();
+```
 ***
 
 ## ToStreamExt
@@ -262,16 +278,18 @@ Generated stream needs to be disposed or wrapped in using statement.
 **Parameters**\
 _None_
 
-**Usage**\
-`int[] arr = { 1, 2, 3, 4, 5 };`
+**Usage**
+```csharp
+int[] arr = { 1, 2, 3, 4, 5 };
 
-`using (Stream stream = arr.ToStreamExt())`\
-`{`\
-    `...`\
-`}`
-
+using (Stream stream = arr.ToStreamExt())
+{
+    ...
+}
+```
 or
-
-`Stream stream = arr.ToStreamExt();`\
-`...`\
-`stream.Dispose();`
+```csharp
+Stream stream = arr.ToStreamExt();
+...
+stream.Dispose();
+```

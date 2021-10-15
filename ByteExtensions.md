@@ -6,10 +6,11 @@ Maps to [Convert.ToBase64String](https://docs.microsoft.com/en-us/dotnet/api/sys
 **Parameters**\
 _None_
 
-**Usage**\
-`byte[] bytes = { 64, 23, 1, 77, 12, 65, 45 };`\
-`string str64 = bytes.ToBase64StringExt();`
-
+**Usage**
+```csharp
+byte[] bytes = { 64, 23, 1, 77, 12, 65, 45 };
+string str64 = bytes.ToBase64StringExt();
+```
 ***
 
 ## GetBytesExt
@@ -23,10 +24,11 @@ Optional index and count parameters
 _index (int)_ - Optional\
 _count (int)_ - Optional
 
-**Usage**\
-`char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
-`byte[] bytes = arr.GetBytesExt();`
-
+**Usage**
+```csharp
+char[] arr = { 'a', 'b', 'c', 'd', 'e' };
+byte[] bytes = arr.GetBytesExt();
+```
 ***
 
 ## GetBytesUtf8Ext
@@ -40,10 +42,11 @@ Optional index and count parameters
 _index (int)_ - Optional\
 _count (int)_ - Optional
 
-**Usage**\
-`char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
-`byte[] bytes = arr.GetBytesUtf8Ext();`
-
+**Usage**
+```csharp
+char[] arr = { 'a', 'b', 'c', 'd', 'e' };
+byte[] bytes = arr.GetBytesUtf8Ext();
+```
 ***
 
 ## GetBytesUtf7Ext
@@ -57,10 +60,11 @@ Optional index and count parameters
 _index (int)_ - Optional\
 _count (int)_ - Optional
 
-**Usage**\
-`char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
-`byte[] bytes = arr.GetBytesUtf7Ext();`
-
+**Usage**
+```csharp
+char[] arr = { 'a', 'b', 'c', 'd', 'e' };
+byte[] bytes = arr.GetBytesUtf7Ext();
+```
 ***
 
 ## GetBytesUtf32Ext
@@ -74,10 +78,11 @@ Optional index and count parameters
 _index (int)_ - Optional\
 _count (int)_ - Optional
 
-**Usage**\
-`char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
-`byte[] bytes = arr.GetBytesUtf32Ext();`
-
+**Usage**
+```csharp
+char[] arr = { 'a', 'b', 'c', 'd', 'e' };
+byte[] bytes = arr.GetBytesUtf32Ext();
+```
 ***
 
 ## GetBytesUnicodeExt
@@ -91,10 +96,11 @@ Optional index and count parameters
 _index (int)_ - Optional\
 _count (int)_ - Optional
 
-**Usage**\
-`char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
-`byte[] bytes = arr.GetBytesUnicodeExt();`
-
+**Usage**
+```csharp
+char[] arr = { 'a', 'b', 'c', 'd', 'e' };
+byte[] bytes = arr.GetBytesUnicodeExt();
+```
 ***
 
 ## GetBytesASCIIExt
@@ -108,10 +114,11 @@ Optional index and count parameters
 _index (int)_ - Optional\
 _count (int)_ - Optional
 
-**Usage**\
-`char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
-`byte[] bytes = arr.GetBytesASCIIExt();`
-
+**Usage**
+```csharp
+char[] arr = { 'a', 'b', 'c', 'd', 'e' };
+byte[] bytes = arr.GetBytesASCIIExt();
+```
 ***
 
 ## GetBytesBigEndianUnicodeExt
@@ -125,10 +132,11 @@ Optional index and count parameters
 _index (int)_ - Optional\
 _count (int)_ - Optional
 
-**Usage**\
-`char[] arr = { 'a', 'b', 'c', 'd', 'e' };`\
-`byte[] bytes = arr.GetBytesBigEndianUnicodeExt();`
-
+**Usage**
+```csharp
+char[] arr = { 'a', 'b', 'c', 'd', 'e' };
+byte[] bytes = arr.GetBytesBigEndianUnicodeExt();
+```
 ***
 
 ## GetStringExt
@@ -139,10 +147,11 @@ Maps to [System.Text.Encoding.GetString](https://docs.microsoft.com/en-us/dotnet
 **Parameters**\
 _None_
 
-**Usage**\
-`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
-`string s = bytes.GetStringExt();`
-
+**Usage**
+```csharp
+byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };
+string s = bytes.GetStringExt();
+```
 ***
 
 ## GetStringUTF8Ext
@@ -153,10 +162,11 @@ Maps to [System.Text.Encoding.UTF8.GetString](https://docs.microsoft.com/en-us/d
 **Parameters**\
 _None_
 
-**Usage**\
-`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
-`string s = bytes.GetStringUTF8Ext();`
-
+**Usage**
+```csharp
+byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };
+string s = bytes.GetStringUTF8Ext();
+```
 ***
 
 ## GetStringUTF7Ext
@@ -167,10 +177,11 @@ Maps to [System.Text.Encoding.UTF7.GetString](https://docs.microsoft.com/en-us/d
 **Parameters**\
 _None_
 
-**Usage**\
-`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
-`string s = bytes.GetStringUTF7Ext();`
-
+**Usage**
+```csharp
+byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };
+string s = bytes.GetStringUTF7Ext();
+```
 ***
 
 ## GetStringUTF32Ext
@@ -181,10 +192,11 @@ Maps to [System.Text.Encoding.UTF32.GetString](https://docs.microsoft.com/en-us/
 **Parameters**\
 _None_
 
-**Usage**\
-`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
-`string s = bytes.GetStringUTF32Ext();`
-
+**Usage**
+```csharp
+byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };
+string s = bytes.GetStringUTF32Ext();
+```
 ***
 
 ## GetStringUnicodeExt
@@ -195,10 +207,11 @@ Maps to [System.Text.Encoding.Unicode.GetString](https://docs.microsoft.com/en-u
 **Parameters**\
 _None_
 
-**Usage**\
-`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
-`string s = bytes.GetStringUnicodeExt();`
-
+**Usage**
+```csharp
+byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };
+string s = bytes.GetStringUnicodeExt();
+```
 ***
 
 ## GetStringASCIIExt
@@ -209,10 +222,11 @@ Maps to [System.Text.Encoding.ASCII.GetString](https://docs.microsoft.com/en-us/
 **Parameters**\
 _None_
 
-**Usage**\
-`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
-`string s = bytes.GetStringASCIIExt();`
-
+**Usage**
+```csharp
+byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };
+string s = bytes.GetStringASCIIExt();
+```
 ***
 
 ## GetStringBigEndianUnicodeExt
@@ -223,6 +237,8 @@ Maps to [System.Text.Encoding.BigEndianUnicode.GetString](https://docs.microsoft
 **Parameters**\
 _None_
 
-**Usage**\
-`byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };`\
-`string s = bytes.GetStringBigEndianUnicodeExt();`
+**Usage**
+```csharp
+byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };
+string s = bytes.GetStringBigEndianUnicodeExt();
+```

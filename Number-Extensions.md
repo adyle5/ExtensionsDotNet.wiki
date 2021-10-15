@@ -7,11 +7,12 @@ Depends on C# 7.2 or later
 **Parameters**\
 _input (string)_
 
-**Usage**\
-`string input = "1";`\
-`int output = 0;`\
-`output.TryParseExt(input);`
-
+**Usage**
+```csharp
+string input = "1";
+int output = 0;
+output.TryParseExt(input);
+```
 ***
 
 ## ParseExt
@@ -23,11 +24,12 @@ Depends on C# 7.2 or later
 **Parameters**\
 _input (string)_
 
-**Usage**\
-`string input = "1";`\
-`int output = 0;`\
-`output.ParseExt(input);`
-
+**Usage**
+```csharp
+string input = "1";
+int output = 0;
+output.ParseExt(input);
+```
 ***
 
 ## ToDateTimeExt
@@ -38,10 +40,11 @@ Returns a DateTime object from ticks.
 **Parameters**\
 _None_
 
-**Usage**\
-`long ticks = 123456789;`\
-`DateTime d = ticks.ToDateTimeExt();`
-
+**Usage**
+```csharp
+long ticks = 123456789;
+DateTime d = ticks.ToDateTimeExt();
+```
 ***
 
 ## IsNullOrLessThanOneExt
@@ -53,10 +56,11 @@ Types available: int, int16, int64, uint, uint16, uint64, double, single, decima
 **Parameters**\
 _None_
 
-**Usage**\
-`int? i = null;`\
-`bool b = i.IsNullOrLessThanOneExt();`
-
+**Usage**
+```csharp
+int? i = null;
+bool b = i.IsNullOrLessThanOneExt();
+```
 ***
 
 ## IsNullOrZeroExt
@@ -68,10 +72,11 @@ Types available: int, int16, int64, uint, uint16, uint64, double, single, decima
 **Parameters**\
 _None_
 
-**Usage**\
-`int? i = 0;`\
-`bool b = i.IsNullOrZeroExt();`
-
+**Usage**
+```csharp
+int? i = 0;
+bool b = i.IsNullOrZeroExt();
+```
 ***
 
 ## IsEvenExt
@@ -83,10 +88,11 @@ Types available: int, double
 **Parameters**\
 _None_
 
-**Usage**\
-`int i = 2;`\
-`if (i.IsEvenExt()) { ... }`
-
+**Usage**
+```csharp
+int i = 2;
+if (i.IsEvenExt()) { ... }
+```
 ***
 
 ## IsOddExt
@@ -98,10 +104,11 @@ Types available: int, double
 **Parameters**\
 _None_
 
-**Usage**\
-`int i = 3;`\
-`if (i.IsOddExt()) { ... }`
-
+**Usage**
+```csharp
+int i = 3;
+if (i.IsOddExt()) { ... }
+```
 ***
 
 ## IsIntegralExt
@@ -113,10 +120,11 @@ Types available: double, decimal
 **Parameters**\
 _None_
 
-**Usage**\
-`double dou = 2.0;`\
-`if (dou.IsIntegralExt()) { ... }`
-
+**Usage**
+```csharp
+double dou = 2.0;
+if (dou.IsIntegralExt()) { ... }
+```
 ***
 
 ## ToCurrencyExt
@@ -129,10 +137,11 @@ Types available: double, decimal, float, int
 **Parameters**\
 _None_
 
-**Usage**\
-`double d = 1.99;`\
-`string currencyString = d.ToCurrencyExt();`
-
+**Usage**
+```csharp
+double d = 1.99;
+string currencyString = d.ToCurrencyExt();
+```
 Result equals "$1.99" (if in the USA)
 
 ***
@@ -149,8 +158,9 @@ Types available: double, decimal, float, int
 **Parameters**\
 _decimals (int)_
 
-**Usage**\
-`decimal dec = .23M;`\
-`string percentString = dec.ToPercentExt(0);`
-
+**Usage**
+```csharp
+decimal dec = .23M;
+string percentString = dec.ToPercentExt(0);
+```
 Result equals "23%" (if in the USA)

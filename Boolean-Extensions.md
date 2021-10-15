@@ -6,11 +6,12 @@ Maps to [Boolean.TryParse](https://docs.microsoft.com/en-us/dotnet/api/system.bo
 **Parameters**\
 _input (string)_
 
-**Usage**\
-`string input = "true";`\
-`bool output = false;`\
-`output.TryParseExt(input);`
-
+**Usage**
+```csharp
+string input = "true";
+bool output = false;
+output.TryParseExt(input);
+```
 Will result in output equal to true;
 
 ***
@@ -23,11 +24,12 @@ Maps to [Boolean.Parse](https://docs.microsoft.com/en-us/dotnet/api/system.boole
 **Parameters**\
 _input (string)_
 
-**Usage**\
-`string input = "true";`\
-`bool output = false;`\
-`output.ParseExt(input);`
-
+**Usage**
+```csharp
+string input = "true";
+bool output = false;
+output.ParseExt(input);
+```
 Will result in output equal to true;
 
 ***
@@ -40,9 +42,10 @@ Maps to [Boolean.Equals](https://docs.microsoft.com/en-us/dotnet/api/system.bool
 **Parameters**\
 _input (bool)_
 
-**Usage**\
-`bool input = false;`\
-`bool output = false;`\
-`bool areEqual = output.EqualsExt(input);`
-
+**Usage**
+```csharp
+bool input = false;
+bool output = false;
+bool areEqual = output.EqualsExt(input);
+```
 Will result in areEqual equal to true;

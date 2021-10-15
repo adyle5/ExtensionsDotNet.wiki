@@ -6,10 +6,11 @@ Computes the SHA256 hash value for the string.
 **Parameters**\
 _None_
 
-**Usage**\
-`string x = "test";`\
-`byte[] hash = x.ComputeHash256Ext();`
-
+**Usage**
+```csharp
+string x = "test";
+byte[] hash = x.ComputeHash256Ext();
+```
 ***
 
 ## ComputeHash512Ext
@@ -20,10 +21,11 @@ Computes the SHA512 hash value for the string.
 **Parameters**\
 _None_
 
-**Usage**\
-`string x = "test";`\
-`byte[] hash = x.ComputeHash512Ext();`
-
+**Usage**
+```csharp
+string x = "test";
+byte[] hash = x.ComputeHash512Ext();
+```
 ***
 
 ## ComputeHash512Ext
@@ -34,6 +36,8 @@ Computes the MD5 hash value for the string.
 **Parameters**\
 _None_
 
-**Usage**\
-`string x = "test";`\
-`byte[] hash = x.ComputeHashMD5Ext();`
+**Usage**
+```csharp
+string x = "test";
+byte[] hash = x.ComputeHashMD5Ext();
+```

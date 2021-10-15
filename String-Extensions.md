@@ -7,10 +7,13 @@ returns true if string null or white space, false otherwise.
 **Parameters**\
 _None_
 
-**Usage**\
-`string someString = "this is a string";`\
-`if (someString.IsNullOrWhiteSpaceExt()) { // do something }`
-
+**Usage**
+```csharp
+string someString = "this is a string";
+if (someString.IsNullOrWhiteSpaceExt()) { 
+    // do something 
+}
+```
 ***
 
 ## IsNullOrEmptyExt
@@ -22,10 +25,14 @@ returns true if string null or white space, false otherwise.
 **Parameters**\
 _None_
 
-**Usage**\
-`string someString = "this is a string";`\
-`if (someString.IsNullOrEmptyExt()) { // do something }`
-
+**Usage**
+```csharp
+string someString = "this is a string";
+if (someString.IsNullOrEmptyExt())
+{ 
+    // do something 
+}
+```
 ***
 
 ## CompareExt
@@ -38,11 +45,15 @@ returns 0 if the values are the same (ignoring case) and -1 if they are differen
 **Parameters**\
 _compareTo (string)_ - The string to compare
 
-**Usage**\
-`string str1 = "Apples";`\
-`string str2 = "apples";`\
-`if (str1.CompareExt(str2) == 0) { ... }`
-
+**Usage**
+```csharp
+string str1 = "Apples";
+string str2 = "apples";
+if (str1.CompareExt(str2) == 0)
+{ 
+    ...
+}
+```
 ***
 
 ## CompareFirstExt
@@ -53,10 +64,12 @@ Returns the first element alphabetically. Of they are the same, returns an empty
 **Parameters**\
 _compareTo (string)_ - The string to compare
 
-**Usage**\
-`string str1 = "Apples";`\
-`string str2 = "Bananas";`\
-`str1.CompareFirstExt(str2)`\
+**Usage**
+```csharp
+string str1 = "Apples";
+string str2 = "Bananas";
+str1.CompareFirstExt(str2)
+```
 Returns Apples.
 
 ***
@@ -72,11 +85,12 @@ There is also a version where you can pass in an index for each string and a len
 **Parameters**\
 _compareTo (string)_ - The string to compare
 
-**Usage**\
-`string str1 = "Apples";`\
-`string str2 = "Bananas";`\
-`str1.CompareOrdinalExt(str2)`
-
+**Usage**
+```csharp
+string str1 = "Apples";
+string str2 = "Bananas";
+str1.CompareOrdinalExt(str2)
+```
 Returns -1.
 
 ***
@@ -91,12 +105,13 @@ Returns a concatenated string which includes the target and any additional strin
 **Parameters**\
 _toAdd (params string[])_ - one or more strings
 
-**Usage**\
-`string str1 = "fu";`\
-`string str2 = "bar";`\
-`string str3 = " star";`\
-`string str4 = str1.ConcatExt(str2, str3);`
-
+**Usage**
+```csharp
+string str1 = "fu";
+string str2 = "bar";
+string str3 = " star";
+string str4 = str1.ConcatExt(str2, str3);
+```
 str4 equals fubar star.
 
 ***
@@ -110,10 +125,11 @@ Deep copy.
 **Parameters**\
 _None_
 
-**Usage**\
-`string str1 = "fubar";`\
-`string str2 = str1.CopyExt();`
-
+**Usage**
+```csharp
+string str1 = "fubar";
+string str2 = str1.CopyExt();
+```
 str2 equals fubar.
 
 ***
@@ -127,12 +143,13 @@ Checks that paramaters not null. If null, returns original value.
 **Parameters**\
 _values (params object[])_
 
-**Usage**\
-`string str1 = "fu{0}{1}";`\
-`string str2 = "bar";`\
-`string str3 = " star";`\
-`string str4 = str1.FormatExt(str2, str3);`
-
+**Usage**
+```csharp
+string str1 = "fu{0}{1}";
+string str2 = "bar";
+string str3 = " star";
+string str4 = str1.FormatExt(str2, str3);
+```
 str4 equal fubar star.
 
 ***
@@ -146,10 +163,11 @@ Returns the Intern
 **Parameters**\
 _None_
 
-**Usage**\
-`string str1 = "test";`\
-`string str2 = str1.InternExt();`
-
+**Usage**
+```csharp
+string str1 = "test";
+string str2 = str1.InternExt();
+```
 ***
 
 ## IsInternExt
@@ -161,10 +179,11 @@ Returns the Intern
 **Parameters**\
 _None_
 
-**Usage**\
-`string str1 = "test";`\
-`string str2 = str1.IsInternExt();`
-
+**Usage**
+```csharp
+string str1 = "test";
+string str2 = str1.IsInternExt();
+```
 ***
 
 ## JoinExt
@@ -181,11 +200,13 @@ Overload:\
 _startIndex (int)_\
 _length (int)_\
 
-**Usage**\
-`string str1 = "fu";`\
-`string str2 = "bar";`\
-`string separator = " ";`\
-`string newString = str1.JoinExt(separator, str2);`\
+**Usage**
+```csharp
+string str1 = "fu";
+string str2 = "bar";
+string separator = " ";
+string newString = str1.JoinExt(separator, str2);
+```
 newString equals fu bar
 
 ***
@@ -199,11 +220,12 @@ Determines if two strings are the same instance.
 **Parameters**\
 _compareTo (string)_
 
-**Usage**\
-`string str1 = "test";`\
-`string str2 = str1;`\
-`bool sameRef = str1.ReferenceEqualsExt(str2);`
-
+**Usage**
+```csharp
+string str1 = "test";
+string str2 = str1;
+bool sameRef = str1.ReferenceEqualsExt(str2);
+```
 sameRef equals True.
 
 ***
@@ -217,10 +239,11 @@ Converts a string to a DateTime.
 **Parameters**\
 _None_
 
-**Usage**\
-`string dateString = "01/01/2018";`\
-`DateTime date = dateString.ToDateTimeExt();`
-
+**Usage**
+```csharp
+string dateString = "01/01/2018";
+DateTime date = dateString.ToDateTimeExt();
+```
 ***
 
 ## FromBase64StringExt
@@ -232,10 +255,11 @@ Converts a base64 string to a byte array.
 **Parameters**\
 _None_
 
-**Usage**\
-`string str1 = "AAEPISo=";`\
-`byte[] b64 = Convert.FromBase64String(str1);`
-
+**Usage**
+```csharp
+string str1 = "AAEPISo=";
+byte[] b64 = Convert.FromBase64String(str1);
+```
 ***
 
 ## ToTitleCaseExt
@@ -247,12 +271,13 @@ Converts string to title cased string.
 **Parameters**\
 _None_
 
-**Usage**\
-`string str1 = "AAEPISo=";`\
-`byte[] b64 = Convert.FromBase64String(str1);`
-`string str1 = "fubar";`\
-`string str2 = str1.ToTitleCaseExt();`
-
+**Usage**
+```csharp
+string str1 = "AAEPISo=";
+byte[] b64 = Convert.FromBase64String(str1);
+string str1 = "fubar";
+string str2 = str1.ToTitleCaseExt();
+```
 str2 equals Fubar.
 
 ***
@@ -265,10 +290,11 @@ Reverses a string
 **Parameters**\
 _None_
 
-**Usage**\
-`string str1 = "fubar";`\
-`string str2 = str1.ReverseExt();`
-
+**Usage**
+```csharp
+string str1 = "fubar";
+string str2 = str1.ReverseExt();
+```
 str2 equals rabuf.
 
 ***
@@ -281,10 +307,11 @@ Returns a bool indicating if the text is a palindrome
 **Parameters**\
 _None_
 
-**Usage**\
-`string str1 = "mom";`\
-`bool isPalindrome = str1.IsPalindromeExt();`
-
+**Usage**
+```csharp
+string str1 = "mom";
+bool isPalindrome = str1.IsPalindromeExt();
+```
 isPalindrome equals True.
 
 ***
@@ -297,10 +324,11 @@ Maps to [Console.Write](https://docs.microsoft.com/en-us/dotnet/api/system.conso
 **Parameters**\
 _None_
 
-**Usage**\
-`string str1 = "test";`\
-`str1.WriteToConsoleExt();`
-
+**Usage**
+```csharp
+string str1 = "test";
+str1.WriteToConsoleExt();
+```
 Will print **test** in the console.
 
 ***
@@ -313,10 +341,11 @@ Maps to [Console.WriteLine](https://docs.microsoft.com/en-us/dotnet/api/system.c
 **Parameters**\
 _None_
 
-**Usage**\
-`string str1 = "test";`\
-`str1.WriteLineToConsoleExt();`
-
+**Usage**
+```csharp
+string str1 = "test";
+str1.WriteLineToConsoleExt();
+```
 Will print **test** in the console.
 
 ***
@@ -329,10 +358,11 @@ Maps to [Debug.Write](https://docs.microsoft.com/en-us/dotnet/api/system.diagnos
 **Parameters**\
 _None_
 
-**Usage**\
-`string str1 = "test";`\
-`str1.WriteToDebugExt();`
-
+**Usage**
+```csharp
+string str1 = "test";
+str1.WriteToDebugExt();
+```
 Will print **test** in the debug window.
 
 ***
@@ -345,10 +375,11 @@ Maps to [Debug.WriteIf](https://docs.microsoft.com/en-us/dotnet/api/system.diagn
 **Parameters**\
 _None_
 
-**Usage**\
-`string str1 = "test";`\
-`str1.WriteIfToDebugExt();`
-
+**Usage**
+```csharp
+string str1 = "test";
+str1.WriteIfToDebugExt();
+```
 Will write **test** to the trace listeners in the Listeners collection if a condition is true.
 
 ***
@@ -361,10 +392,11 @@ Maps to [Debug.WriteLineIf](https://docs.microsoft.com/en-us/dotnet/api/system.d
 **Parameters**\
 _None_
 
-**Usage**\
-`string str1 = "test";`\
-`str1.WriteIfLineToDebugExt();`
-
+**Usage**
+```csharp
+string str1 = "test";
+str1.WriteIfLineToDebugExt();
+```
 Will write **test** to the trace listeners in the Listeners collection if a condition is true.
 
 ***
@@ -377,10 +409,11 @@ Write text to a file. If file exists it will overwrite.
 **Parameters**\
 _path (string)_
 
-**Usage**\
-`string lorem = "Lorem ipsum dolor sit amet, consectetur adipiscing elit.";`\
-`lorem.WriteToFileExt("c:\\temp\\lorem.txt");`
-
+**Usage**
+```csharp
+string lorem = "Lorem ipsum dolor sit amet, consectetur adipiscing elit.";
+lorem.WriteToFileExt("c:\\temp\\lorem.txt");
+```
 Will write **Lorem ipsum dolor sit amet, consectetur adipiscing elit.** to a file located at **c:\temp\lorem.txt**. If the file already exists, it will overwrite the existing content.
 
 ***
@@ -393,10 +426,11 @@ Append Text to a file or creates new file.
 **Parameters**\
 _path (string)_
 
-**Usage**\
-`string lorem = "Lorem ipsum dolor sit amet, consectetur adipiscing elit.";`\
-`lorem.AppendToFileExt("c:\\temp\\lorem.txt");`
-
+**Usage**
+```csharp
+string lorem = "Lorem ipsum dolor sit amet, consectetur adipiscing elit.";
+lorem.AppendToFileExt("c:\\temp\\lorem.txt");
+```
 Will write **Lorem ipsum dolor sit amet, consectetur adipiscing elit.** to a file located at **c:\temp\lorem.txt**. If the file already exists, it will add the new text to whatever is already in the file. If the file doesn't exist, it will create it and add the new text.
 
 ***
@@ -409,10 +443,11 @@ Maps to [Encoding.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.t
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "test";`\
-`byte[] bytes = s.GetBytesExt();`
-
+**Usage**
+```csharp
+string s = "test";
+byte[] bytes = s.GetBytesExt();
+```
 ***
 
 ## GetBytesUtf8Ext
@@ -423,10 +458,11 @@ Maps to [Encoding.UTF8.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/sys
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "test";`\
-`byte[] bytes = s.GetBytesUtf8Ext();`
-
+**Usage**
+```csharp
+string s = "test";
+byte[] bytes = s.GetBytesUtf8Ext();
+```
 ***
 
 ## GetBytesUtf7Ext
@@ -437,10 +473,11 @@ Maps to [Encoding.UTF7.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/sys
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "test";`\
-`byte[] bytes = s.GetBytesUtf7Ext();`
-
+**Usage**
+```csharp
+string s = "test";
+byte[] bytes = s.GetBytesUtf7Ext();
+```
 ***
 
 ## GetBytesUtf32Ext
@@ -451,10 +488,11 @@ Maps to [Encoding.UTF32.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/sy
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "test";`\
-`byte[] bytes = s.GetBytesUtf32Ext();`
-
+**Usage**
+```csharp
+string s = "test";
+byte[] bytes = s.GetBytesUtf32Ext();
+```
 ***
 
 ## GetBytesUnicodeExt
@@ -465,10 +503,11 @@ Maps to [Encoding.Unicode.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "test";`\
-`byte[] bytes = s.GetBytesUnicodeExt();`
-
+**Usage**
+```csharp
+string s = "test";
+byte[] bytes = s.GetBytesUnicodeExt();
+```
 ***
 
 ## GetBytesASCIIExt
@@ -479,10 +518,11 @@ Maps to [Encoding.ASCII.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/sy
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "test";`\
-`byte[] bytes = s.GetBytesASCIIExt();`
-
+**Usage**
+```csharp
+string s = "test";
+byte[] bytes = s.GetBytesASCIIExt();
+```
 ***
 
 ## GetBytesBigEndianUnicodeExt
@@ -493,10 +533,11 @@ Maps to [Encoding.BigEndianUnicode.GetBytes](https://docs.microsoft.com/en-us/do
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "test";`\
-`byte[] bytes = s.GetBytesBigEndianUnicodeExt();`
-
+**Usage**
+```csharp
+string s = "test";
+byte[] bytes = s.GetBytesBigEndianUnicodeExt();
+```
 ***
 
 ## UrlEncodeExt
@@ -508,10 +549,11 @@ Encodes a URL string.
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "This & That";`\
-`string encodedString = s.UrlEncodeExt();`
-
+**Usage**
+```csharp
+string s = "This & That";
+string encodedString = s.UrlEncodeExt();
+```
 Result: **This+%26+That**
 
 ***
@@ -525,10 +567,11 @@ Decodes a URL string.
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "This+%26+That";`\
-`string decodedString = s.UrlDecodeExt();`
-
+**Usage**
+```csharp
+string s = "This+%26+That";
+string decodedString = s.UrlDecodeExt();
+```
 Result: **This & That**
 
 ## HtmlEncodeExt
@@ -540,10 +583,11 @@ Converts a string to an html encoded string.
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "This & That";`\
-`string htmlString = s.HtmlEncodeExt();`
-
+**Usage**
+```csharp
+string s = "This & That";
+string htmlString = s.HtmlEncodeExt();
+```
 Result: **This \&amp; That**
 
 ***
@@ -557,10 +601,11 @@ Converts a string from an html encoded string.
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "This &amp; That";`\
-`string decodedString = s.HtmlDecodeExt();`
-
+**Usage**
+```csharp
+string s = "This &amp; That";
+string decodedString = s.HtmlDecodeExt();
+```
 Result: **This & That**
 
 ***
@@ -573,10 +618,11 @@ Maps to [System.Web.HttpUtility.HtmlAttributeEncode](https://docs.microsoft.com/
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "This & That";`\
-`string encodedAttrString = s.HtmlAttributeEncodeExt();`
-
+**Usage**
+```csharp
+string s = "This & That";
+string encodedAttrString = s.HtmlAttributeEncodeExt();
+```
 Result: **This \&amp; That**
 
 ***
@@ -589,10 +635,11 @@ Maps to [System.Web.HttpUtility.JavaScriptStringEncode](https://docs.microsoft.c
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "<script>function {};</script>";`\
-`string jsEncoded = s.JavaScriptStringEncodeExt();`
-
+**Usage**
+```csharp
+string s = "<script>function {};</script>";
+string jsEncoded = s.JavaScriptStringEncodeExt();
+```
 Result: **\u003cscript\u003efunction {};\u003c/script\u003e**
 
 ***
@@ -605,10 +652,11 @@ Maps to [System.Web.HttpUtility.UrlEncodeToBytes](https://docs.microsoft.com/en-
 **Parameters**\
 _e (Encoding)_ - Optional
 
-**Usage**\
-`string s = "This & That";`\
-`byte[] bytes = s.UrlEncodeToBytesExt();`
-
+**Usage**
+```csharp
+string s = "This & That";
+byte[] bytes = s.UrlEncodeToBytesExt();
+```
 ***
 
 ## UrlDecodeToBytesExt
@@ -619,10 +667,11 @@ Maps to [System.Web.HttpUtility.UrlDecodeToBytes](https://docs.microsoft.com/en-
 **Parameters**\
 _e (Encoding)_ - Optional
 
-**Usage**\
-`string s = "This+%26+That";`\
-`byte[] bytes = s.UrlDecodeToBytesExt();`
-
+**Usage**
+```csharp
+string s = "This+%26+That";
+byte[] bytes = s.UrlDecodeToBytesExt();
+```
 ***
 
 ## CapitalizeExt
@@ -633,15 +682,17 @@ Capitalizes the first character in every sentence of a string. A sentence is def
 **Parameters**\
 _None_
 
-**Usage**\
-`string s = "this is a test string.";`\
-`string capitalized = s.CapitalizeExt();`
-
+**Usage**
+```csharp
+string s = "this is a test string.";
+string capitalized = s.CapitalizeExt();
+```
 capitalized equals "This is a test string."
 
-`string s2 = "this is a test string. this is another test string.";`\
-`string capitalized2 = s2.CapitalizeExt();`
-
+```csharp
+string s2 = "this is a test string. this is another test string.";
+string capitalized2 = s2.CapitalizeExt();
+```
 capitalized2 equals "This is a test string. This is another test string."
 
 ***
@@ -656,10 +707,11 @@ Useful for adding padding.
 **Parameters**\
 _length (int)_
 
-**Usage**\
-`string s = "s";`\
-`string sDuplicated = s.DuplicateExt(5);`
-
+**Usage**
+```csharp
+string s = "s";
+string sDuplicated = s.DuplicateExt(5);
+```
 sDuplicated equals "sssss"
 
 ***
@@ -675,16 +727,17 @@ If the word is larger then the specified length, the original word is returned.
 _length (int)_\
 _fill (char)_ - Optional
 
-**Usage**\
-`string test = "test";`\
-`string centered = test.CenterExt(14);`
+**Usage**
+```csharp
+string test = "test";
+string centered = test.CenterExt(14);
 
 centered equals "     test     "
 
-`string centered2 = test.CenterExt(14, 'a');`
+string centered2 = test.CenterExt(14, 'a');
 
 centered2 equals "aaaaatestaaaaa"
-
+```
 ***
 
 ## IsAlphaNumericExt
@@ -695,13 +748,14 @@ Returns true if all characters inside the string are either numbers or letters, 
 **Parameters**\
 _None_
 
-**Usage**\
-`string text = "abc123";`\
-`if (text.IsAlphaNumericExt())`
-`{`
-`    // Do Something...`
-`}`
-
+**Usage**
+```csharp
+string text = "abc123";
+if (text.IsAlphaNumericExt())
+{
+    // Do Something...
+}
+```
 ***
 
 ## IsAlphaExt
@@ -712,13 +766,14 @@ Returns true if all characters inside the string are letters, otherwise returns 
 **Parameters**\
 _None_
 
-**Usage**\
-`string text = "abc";`\
-`if (text.IsAlphaExt())`
-`{`
-`    // Do Something...`
-`}`
-
+**Usage**
+```csharp
+string text = "abc";
+if (text.IsAlphaExt())
+{
+    // Do Something...
+}
+```
 ***
 
 ## IsNumericExt
@@ -729,13 +784,14 @@ Returns true if all characters inside the string are numeric, otherwise returns 
 **Parameters**\
 _None_
 
-**Usage**\
-`string text = "123";`\
-`if (text.IsNumericExt())`
-`{`
-`    // Do Something...`
-`}`
-
+**Usage**
+```csharp
+string text = "123";
+if (text.IsNumericExt())
+{
+    // Do Something...
+}
+```
 ***
 
 ## IsASCIIExt
@@ -746,13 +802,14 @@ Returns true if all characters in the string are within the ASCII number range (
 **Parameters**\
 _None_
 
-**Usage**\
-`string text = "æ";`\
-`if (!text.IsASCIIExt())`
-`{`
-`    Console.WriteLine("Non-ASCII characters are not permitted.");`
-`}`
-
+**Usage**
+```csharp
+string text = "æ";
+if (!text.IsASCIIExt())
+{
+    Console.WriteLine("Non-ASCII characters are not permitted.");
+}
+```
 ***
 
 ## IsLowerExt
@@ -763,13 +820,14 @@ Returns true if all characters in the string are letters and lower case, otherwi
 **Parameters**\
 _None_
 
-**Usage**\
-`text = "zzz";`\
-`if (text.IsLowerExt())`
-`{`
-`    Console.WriteLine("All characters are lowercase.");`
-`}`
-
+**Usage**
+```csharp
+text = "zzz";
+if (text.IsLowerExt())
+{
+    Console.WriteLine("All characters are lowercase.");
+}
+```
 ***
 
 ## IsUpperExt
@@ -780,9 +838,11 @@ Returns true if all characters in the string are letters and upper case, otherwi
 **Parameters**\
 _None_
 
-**Usage**\
-`text = "AAA";`\
-`if (text.IsUpperExt())`
-`{`
-`    Console.WriteLine("All characters are uppercase.");`
-`}`
+**Usage**
+```csharp
+text = "AAA";
+if (text.IsUpperExt())
+{
+    Console.WriteLine("All characters are uppercase.");
+}
+```

@@ -6,11 +6,12 @@ Adds n number of integers to the target integer.
 **Parameters**\
 _add (params int[])_
 
-**Usage**\
-`int a = 5;`\
-`int b = 3;`\
-`int c = a.AddExt(b);`
-
+**Usage**
+```csharp
+int a = 5;
+int b = 3;
+int c = a.AddExt(b);
+```
 ***
 
 ## SubtractExt
@@ -21,12 +22,13 @@ Subtracts n number of integers to the target integer.
 **Parameters**\
 _add (params int[])_
 
-**Usage**\
-`int a = 5;`\
-`int b = 3;`\
-`int c = 1;`\
-`int d = a.SubtractExt(b, c);`
-
+**Usage**
+```csharp
+int a = 5;
+int b = 3;
+int c = 1;
+int d = a.SubtractExt(b, c);
+```
 ***
 
 ## MultiplyExt
@@ -37,11 +39,12 @@ Multiplies n number of integers to the target integer.
 **Parameters**\
 _add (params int[])_
 
-**Usage**\
-`int a = 5;`\
-`int b = 3;`\
-`int d = a.MultiplyExt(b);`
-
+**Usage**
+```csharp
+int a = 5;
+int b = 3;
+int d = a.MultiplyExt(b);
+```
 ***
 
 ## MultiplyExt
@@ -53,11 +56,12 @@ Return is int representing the number of times can be divided into or the floor.
 **Parameters**\
 _add (params int[])_
 
-**Usage**\
-`int a = 5;`\
-`int b = 3;`\
-`int d = a.DivideExt(b);`
-
+**Usage**
+```csharp
+int a = 5;
+int b = 3;
+int d = a.DivideExt(b);
+```
 ***
 
 ## AbsExt
@@ -70,10 +74,11 @@ Types available: decimal, double, short, int, long, sbyte, float
 **Parameters**\
 _None_
 
-**Usage**\
-`float f = float.MinValue;`\
-`float absVal = f.AbsExt();`
-
+**Usage**
+```csharp
+float f = float.MinValue;
+float absVal = f.AbsExt();
+```
 ***
 
 ## AcosExt
@@ -85,10 +90,11 @@ MSDN: "Returns the angle whose cosine is the specified number."
 **Parameters**\
 _None_
 
-**Usage**\
-`double dou = double.MaxValue;`\
-`double angleCos = dou.AcosExt();`
-
+**Usage**
+```csharp
+double dou = double.MaxValue;
+double angleCos = dou.AcosExt();
+```
 ***
 
 ## AsinExt
@@ -100,10 +106,11 @@ MSDN: "Returns the angle whose sine is the specified number."
 **Parameters**\
 _None_
 
-**Usage**\
-`double dou = double.MaxValue;`\
-`double angleSine = dou.AsinExt();`
-
+**Usage**
+```csharp
+double dou = double.MaxValue;
+double angleSine = dou.AsinExt();
+```
 ***
 
 ## AtanExt
@@ -115,10 +122,11 @@ MSDN: "Returns the angle whose tangent is the specified number."
 **Parameters**\
 _None_
 
-**Usage**\
-`double dou = double.MaxValue;`\
-`double angleTan = dou.AtanExt();`
-
+**Usage**
+```csharp
+double dou = double.MaxValue;
+double angleTan = dou.AtanExt();
+```
 ***
 
 ## Atan2Ext
@@ -130,11 +138,12 @@ MSDN: "Returns the angle whose tangent is the quotient of two specified numbers.
 **Parameters**\
 _x (double)_
 
-**Usage**\
-`double x = double.MaxValue;`\
-`double y = double.MinValue;`\
-`double angleTan2 = x.Atan2Ext(y);
-
+**Usage**
+```csharp
+double x = double.MaxValue;
+double y = double.MinValue;
+double angleTan2 = x.Atan2Ext(y);
+```
 ***
 
 ## CeilingExt
@@ -146,10 +155,11 @@ Returns a double or decimal that is the smallest integral value larger than the 
 **Parameters**\
 _None_
 
-**Usage**\
-`double dou = 123.456;`
-`double ceiling = dou.CeilingExt();`
-
+**Usage**
+```csharp
+double dou = 123.456;
+double ceiling = dou.CeilingExt();
+```
 ***
 
 ## CosExt
@@ -161,10 +171,11 @@ Returns the cosine of the source angle.
 **Parameters**\
 _None_
 
-**Usage**\
-`double dou = 123.456;`
-`double cosine = dou.CosExt();`
-
+**Usage**
+```csharp
+double dou = 123.456;
+double cosine = dou.CosExt();
+```
 ***
 
 ## CoshExt
@@ -176,10 +187,11 @@ Returns the hyperbolic cosine of the source angle.
 **Parameters**\
 _None_
 
-**Usage**\
-`double dou = 123.456;`
-`double hyperbolicCosine = dou.CoshExt();`
-
+**Usage**
+```csharp
+double dou = 123.456;
+double hyperbolicCosine = dou.CoshExt();
+```
 ***
 
 ## ExpExt
@@ -191,10 +203,11 @@ Returns e raised to the power of the source double. [e](https://en.wikipedia.org
 **Parameters**\
 _None_
 
-**Usage**\
-`double dou = 123.456;`
-`double e = dou.ExpExt();`
-
+**Usage**
+```csharp
+double dou = 123.456;
+double e = dou.ExpExt();
+```
 ***
 
 ## FloorExt
@@ -206,10 +219,11 @@ Returns a double or decimal that is the first integral value larger than the sou
 **Parameters**\
 _None_
 
-**Usage**\
-`decimal dec = 123.456M;`
-`decimal flr = dec.FloorExt();`
-
+**Usage**
+```csharp
+decimal dec = 123.456M;
+decimal flr = dec.FloorExt();
+```
 ***
 
 ## IEEERemainderExt
@@ -222,11 +236,12 @@ Returns the remainder resulting from the division of x/y.
 **Parameters**\
 _y (double)_
 
-**Usage**\
-`double x = 9;`\
-`double y = 7;`\
-`double z ieeeRemainder = x.IEEERemainderExt(y);`
-
+**Usage**
+```csharp
+double x = 9;
+double y = 7;
+double z ieeeRemainder = x.IEEERemainderExt(y);
+```
 ***
 
 ## LogExt
@@ -239,10 +254,11 @@ Returns the natural logarithm of the source number.
 **Parameters**\
 _None_
 
-**Usage**\
-`double dou = 123.456;`\
-`double log = dou.LogExt();`
-
+**Usage**
+```csharp
+double dou = 123.456;
+double log = dou.LogExt();
+```
 ***
 
 ## LogExt (New Base)
@@ -255,11 +271,12 @@ Returns the logarithm of the source number in a new base.
 **Parameters**\
 _newBase (double)_
 
-**Usage**\
-`double dou = 123.456;`\
+**Usage**
+```csharp
+double dou = 123.456;
 double newBase = 5;
-`double log = dou.LogExt(newBase);`
-
+double log = dou.LogExt(newBase);
+```
 ***
 
 ## Log10Ext
@@ -272,10 +289,11 @@ Returns base 10 logarith of the source number.
 **Parameters**\
 _none_
 
-**Usage**\
-`double dou = 123.456;`\
-`double log10 = dou.Log10Ext();`
-
+**Usage**
+```csharp
+double dou = 123.456;
+double log10 = dou.Log10Ext();
+```
 ***
 
 ## MaxExt
@@ -288,11 +306,12 @@ Types available: int, double, decimal, byte, sbyte, uint, ushort, float, long, u
 **Parameters**\
 _val2 (see available types)_
 
-**Usage**\
-`long val1 = 100;`\
-`long val2 = 101;`\
-`long maxOfl1Orl2 = val1.MaxExt(val2);'
-
+**Usage**
+```csharp
+long val1 = 100;
+long val2 = 101;
+long maxOfl1Orl2 = val1.MaxExt(val2);'
+```
 ***
 
 ## MinExt
@@ -305,11 +324,12 @@ Types available: int, double, decimal, byte, sbyte, uint, ushort, float, long, u
 **Parameters**\
 _val2 (see available types)_
 
-**Usage**\
-`double val1 = 100.1;`\
-`double val2 = 50.2;`\
-`double minOfl1Orl2 = val1.MinExt(val2);'
-
+**Usage**
+```csharp
+double val1 = 100.1;
+double val2 = 50.2;
+double minOfl1Orl2 = val1.MinExt(val2);'
+```
 ***
 
 ## PowExt
@@ -321,11 +341,12 @@ Raises the source double to the power of the parameter double.
 **Parameters**\
 _y (double)_
 
-**Usage**\
-`double x = 9;`\
-`double y = 7;`\
-`double powxy = x.PowExt(y);'
-
+**Usage**
+```csharp
+double x = 9;
+double y = 7;
+double powxy = x.PowExt(y);'
+```
 ***
 
 ## RoundExt
@@ -341,16 +362,17 @@ _None_ - Base
 _decimals (int)_ - Overload
 _mode (MidpointRounding)_ - Overload
 
-**Usage**\
-`decimal dec = 12.345M;`\
-`MidpointRounding mr = MidpointRounding.AwayFromZero;`\
-`int decimals = 2;`
+**Usage**
+```csharp
+decimal dec = 12.345M;
+MidpointRounding mr = MidpointRounding.AwayFromZero;
+int decimals = 2;
 
-`decimal dec2 = dou.RoundExt();`\
-`decimal dec3 = dou.RoundExt(decimals);`\
-`decimal dec4 = dou.RoundExt(mr);`\
-`decimal dec5 = dou.RoundExt(decimals, mr);`
-
+decimal dec2 = dou.RoundExt();
+decimal dec3 = dou.RoundExt(decimals);
+decimal dec4 = dou.RoundExt(mr);
+decimal dec5 = dou.RoundExt(decimals, mr);
+```
 ***
 
 ## SignExt
@@ -363,10 +385,11 @@ Types available: int, float, long, double, decimal, sbyte, short
 **Parameters**\
 _None_
 
-**Usage**\
-`short sh = 100;`\
-`int sign = sh.SignExt();`
-
+**Usage**
+```csharp
+short sh = 100;
+int sign = sh.SignExt();
+```
 ***
 
 ## SinExt
@@ -378,10 +401,11 @@ Returns the sine of the source double (angle).
 **Parameters**\
 _None_
 
-**Usage**\
-`double d = 123.456;`\
-`double sine = d.SinExt();`
-
+**Usage**
+```csharp
+double d = 123.456;
+double sine = d.SinExt();
+```
 ***
 
 ## SinhExt
@@ -393,10 +417,11 @@ Returns the hyperbolic sine of the source double (angle).
 **Parameters**\
 _None_
 
-**Usage**\
-`double d = 123.456;`\
-`double sineH = d.SinhExt();`
-
+**Usage**
+```csharp
+double d = 123.456;
+double sineH = d.SinhExt();
+```
 ***
 
 ## SqrtExt
@@ -408,10 +433,11 @@ Returns the square root of the source double.
 **Parameters**\
 _None_
 
-**Usage**\
-`double d = 100;`\
-`if (d.SqrtExt() == 100) { ... }`
-
+**Usage**
+```csharp
+double d = 100;
+if (d.SqrtExt() == 100) { ... }
+```
 ***
 
 ## TanExt
@@ -423,10 +449,11 @@ Returns the tangent of the source double (angle).
 **Parameters**\
 _None_
 
-**Usage**\
-`double d = 123.456;`\
-`double tangent = d.TanExt();`
-
+**Usage**
+```csharp
+double d = 123.456;
+double tangent = d.TanExt();
+```
 ***
 
 ## TanhExt
@@ -438,10 +465,11 @@ Returns the hyperbolic tangent of the source double (angle).
 **Parameters**\
 _None_
 
-**Usage**\
-`double d = 123.456;`\
-`double tangentH = d.TanhExt();`
-
+**Usage**
+```csharp
+double d = 123.456;
+double tangentH = d.TanhExt();
+```
 ***
 
 ## TruncateExt
@@ -454,6 +482,8 @@ Types available: double, decimal
 **Parameters**\
 _None_
 
-**Usage**\
-`double d = 123.456;`\
-`double truncated = d.TruncateExt();`
+**Usage**
+```csharp
+double d = 123.456;
+double truncated = d.TruncateExt();
+```
