@@ -11,7 +11,7 @@ if (someString == null || someString == "")
 ```
 
 Did you know that .NET has a helper method to check if a string is null or empty?
-```
+```csharp
 if (string.IsNullOrEmpty(someString))
 {
     // do something
@@ -20,7 +20,7 @@ if (string.IsNullOrEmpty(someString))
 The problem is you have to remember that the helper method exists and that it is a static method of the string class. That's a lot to remember. Wouldn't it be easier if you took any instance of a string and these helper methods were available to you? That's were ExtensionsDotNet comes in.
 
 Using the ExtensionsDoNet **IsNullOrEmptyExt** extension method, you could rewrite the code above as follows:
-```
+```csharp
 if (someString.IsNullOrEmptyExt())
 {
     // do something
