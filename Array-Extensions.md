@@ -7,7 +7,7 @@ Array can be of any type.
 **Parameters**\
 _None_
 
-**Usage**\
+**Usage**
 ```
 int[] arr1 = { 2, 5, 3, 4, 1 };
 arr1.SortExt();
@@ -26,9 +26,11 @@ Uses binary search algorithm to search for value.
 **Parameters**\
 _value (object)_
 
-**Usage**\
-`int[] arr1 = { 2, 5, 3, 4, 1 };`\
-`int i = arr1.BinarySearchExt(3);`
+**Usage**
+```
+int[] arr1 = { 2, 5, 3, 4, 1 };`
+int i = arr1.BinarySearchExt(3);
+```
 
 ***
 
@@ -43,9 +45,11 @@ _index (int)_\
 _length (int)_\
 _value (object)_
 
-**Usage**\
-`int[] arr1 = { 2, 5, 3, 4, 1 };`\
-`int i = arr1.BinarySearchExt(0, 3, 2);`
+**Usage**
+```
+int[] arr1 = { 2, 5, 3, 4, 1 };
+int i = arr1.BinarySearchExt(0, 3, 2);
+```
 
 ***
 
