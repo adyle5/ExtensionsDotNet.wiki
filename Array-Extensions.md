@@ -31,7 +31,6 @@ _value (object)_
 int[] arr1 = { 2, 5, 3, 4, 1 };`
 int i = arr1.BinarySearchExt(3);
 ```
-
 ***
 
 ## BinarySearchExt
@@ -50,7 +49,6 @@ _value (object)_
 int[] arr1 = { 2, 5, 3, 4, 1 };
 int i = arr1.BinarySearchExt(0, 3, 2);
 ```
-
 ***
 
 ## AverageExt
@@ -61,10 +59,11 @@ Returns a decimal representing the average of a decimal array.
 **Parameters**\
 _None_
 
-**Usage**\
-`decimal[] arr = { 1.0M, 2.0M, 3.0M, 4.0M, 5.0M, 6.0M };`\
-`decimal avg = arr.AverageExt();`
-
+**Usage**
+```csharp
+decimal[] arr = { 1.0M, 2.0M, 3.0M, 4.0M, 5.0M, 6.0M };
+decimal avg = arr.AverageExt();
+```
 ***
 
 ## AverageExt
@@ -75,10 +74,11 @@ Returns a double representing the average of an integer array.
 **Parameters**\
 _None_
 
-**Usage**\
-`int[] arr = { 2, 5, 3, 4, 1 };`\
-`double avg = arr.AverageExt();`
-
+**Usage**
+```csharp
+int[] arr = { 2, 5, 3, 4, 1 };
+double avg = arr.AverageExt();
+```
 ***
 
 ## AverageExt
@@ -89,10 +89,11 @@ Returns a double representing the average of a double array.
 **Parameters**\
 _None_
 
-**Usage**\
-`double[] arr = { 1.0, 2.0, 3.0, 4.0, 5.0, 6.0 };`\
-`double avg = arr.AverageExt();`
-
+**Usage**
+```csharp
+double[] arr = { 1.0, 2.0, 3.0, 4.0, 5.0, 6.0 };
+double avg = arr.AverageExt();
+```
 ***
 
 ## ClearExt
@@ -105,10 +106,11 @@ Set a range of elements in an array to the default value of each element type.
 _index (int)_
 _length (int)_
 
-**Usage**\
-`double[] arr = { 1, 2, 3, 4, 5 };`\
-`arr.ClearExt();`
-
+**Usage**
+```csharp
+double[] arr = { 1, 2, 3, 4, 5 };
+arr.ClearExt();
+```
 ***
 
 ## CopyDeepExt
@@ -121,10 +123,11 @@ O(n) time complexity.
 _index (int)_ - Optional
 _length (int)_ - Optional
 
-**Usage**\
-`string[] arr1 = { "one", "two", "three", "four", "five" };`\
-`string[] arr2 = arr1.CopyDeepExt();`
-
+**Usage**
+```csharp
+string[] arr1 = { "one", "two", "three", "four", "five" };
+string[] arr2 = arr1.CopyDeepExt();
+```
 ***
 
 ## InsertDeepExt
@@ -138,12 +141,13 @@ This extension method may have time complexities that make it costly to run on a
 _value (T)_
 _position (int)_
 
-**Usage**\
-`string[] arr1 = { "one", "two", "four", "five" };`\
-`string valToInsert = "three";`\
-`int position = 2;`\
-`string[] arr2 = arr1.InsertDeepExt(valToInsert, position);`
-
+**Usage**
+```csharp
+string[] arr1 = { "one", "two", "four", "five" };
+string valToInsert = "three";
+int position = 2;
+string[] arr2 = arr1.InsertDeepExt(valToInsert, position);
+```
 ***
 
 ## InsertExt
@@ -157,12 +161,13 @@ This extension method may have time complexities that make it costly to run on a
 _value (T)_
 _position (int)_
 
-**Usage**\
-`string[] arr1 = { "one", "two", "four", "five" };`\
-`string valToInsert = "three";`\
-`int position = 2;`\
-`string[] arr2 = arr1.InsertExt(valToInsert, position);`
-
+**Usage**
+```csharp
+string[] arr1 = { "one", "two", "four", "five" };
+string valToInsert = "three";
+int position = 2;
+string[] arr2 = arr1.InsertExt(valToInsert, position);
+```
 ***
 
 ## ConcatenateExt
@@ -173,11 +178,12 @@ Concatenate two arrays. Shallow copy only. For deep copy (ref types) use Concate
 **Parameters**\
 _arr2 (T[])_
 
-**Usage**\
-`int[] arr1 = { 1, 2, 3 };`\
-`int[] arr2 = { 4, 5, 6 };`\
-`int[] newArr = arr1.ConcatenateExt(arr2);`
-
+**Usage**
+```csharp
+int[] arr1 = { 1, 2, 3 };
+int[] arr2 = { 4, 5, 6 };
+int[] newArr = arr1.ConcatenateExt(arr2);
+```
 ***
 
 ## ConcatenateDeepExt
@@ -190,11 +196,12 @@ Not recommended for large arrays.
 **Parameters**\
 _arr2 (T[])_
 
-**Usage**\
-`string[] arr1 = { "one", "two", "three" };`\
-`string[] arr2 = { "four", "five" };`\
-`string[] newArr = arr1.ConcatenateDeepExt(arr2);`
-
+**Usage**
+```csharp
+string[] arr1 = { "one", "two", "three" };
+string[] arr2 = { "four", "five" };
+string[] newArr = arr1.ConcatenateDeepExt(arr2);
+```
 ***
 
 ## NewNullArrayExt
@@ -205,10 +212,11 @@ Returns a new array with the same size as source array
 **Parameters**\
 _None_
 
-**Usage**\
-`string[] arr1 = { "one", "two", "three", "four", "five" };`\
-`string[] arr2 = arr1.NewNullArrayExt();`
-
+**Usage**
+```csharp
+string[] arr1 = { "one", "two", "three", "four", "five" };
+string[] arr2 = arr1.NewNullArrayExt();
+```
 ***
 
 ## JoinExt
@@ -220,10 +228,11 @@ Joins the values in an IConvertible array into a string separated by the separat
 **Parameters**\
 _separator (string)_
 
-**Usage**\
-`string[] arr1 = { "one", "two", "three", "four", "five" };`\
-`string str1 = arr1.JoinExt(" ");`
-
+**Usage**
+```csharp
+string[] arr1 = { "one", "two", "three", "four", "five" };
+string str1 = arr1.JoinExt(" ");
+```
 ***
 
 ## AverageExt
@@ -234,10 +243,11 @@ Returns a double representing the average of an integer, double or decimal array
 **Parameters**\
 _None_
 
-**Usage**\
-`int[] arr = { 1, 2, 3, 4, 5, 6 };`\
-`doubel avg = arr.AverageExt();`
-
+**Usage**
+```csharp
+int[] arr = { 1, 2, 3, 4, 5, 6 };
+double avg = arr.AverageExt();
+```
 ***
 
 ## MedianExt
@@ -248,10 +258,11 @@ Returns a double representing the median of an integer, double or decimal array.
 **Parameters**\
 _None_
 
-**Usage**\
-`int[] arr = { -6, 2, -3, 14, 5, 26 };`\
-`doubel median = arr.MedianExt();`
-
+**Usage**
+```csharp
+int[] arr = { -6, 2, -3, 14, 5, 26 };
+double median = arr.MedianExt();
+```
 ***
 
 ## ExistsExt
@@ -263,10 +274,11 @@ Takes an arrow function as a parameter.
 **Parameters**\
 _match (Predicate<T>)_
 
-**Usage**\
-`string[] arr1 = { "yellow", "green", "blue", "orange", "pink", "purple", "brown", "black", "white", "red", "mauve", "polka dot" };`\
-`bool exists = arr1.ExistsExt(x => x == "purple");`
-
+**Usage**
+```csharp
+string[] arr1 = { "yellow", "green", "blue", "orange", "pink", "purple", "brown", "black", "white", "red", "mauve", "polka dot" };
+bool exists = arr1.ExistsExt(x => x == "purple");
+```
 ***
 
 ## ContainsExt
@@ -279,10 +291,11 @@ Uses Linq which may affect time complexity.
 **Parameters**\
 _match (string)_
 
-**Usage**\
-`string[] arr1 = { "yellow", "green", "blue", "orange", "pink", "purple", "brown", "black", "white", "red", "mauve", "polka dot" };`\
-`bool contains = arr1.ContainsExt("purple");`
-
+**Usage**
+```csharp
+string[] arr1 = { "yellow", "green", "blue", "orange", "pink", "purple", "brown", "black", "white", "red", "mauve", "polka dot" };
+bool contains = arr1.ContainsExt("purple");
+```
 ***
 
 ## StartsWithExt
@@ -295,10 +308,11 @@ Uses Linq which may affect time complexity.
 **Parameters**\
 _match (string)_
 
-**Usage**\
-`string[] arr1 = { "yellow", "green", "blue", "orange", "pink", "purple", "brown", "black", "white", "red", "mauve", "polka dot" };`\
-`bool startsWith = arr1.StartsWithExt("ora");`
-
+**Usage**
+```csharp
+string[] arr1 = { "yellow", "green", "blue", "orange", "pink", "purple", "brown", "black", "white", "red", "mauve", "polka dot" };
+bool startsWith = arr1.StartsWithExt("ora");
+```
 _Will returns true since orange starts with ora._
 
 ***
@@ -312,10 +326,11 @@ Uses Linq which may affect time complexity.
 **Parameters**\
 _match (string)_
 
-**Usage**\
-`string[] arr1 = { "yellow", "green", "blue", "orange", "pink", "purple", "brown", "black", "white", "red", "mauve", "polka dot" };`\
-`bool endsWith = arr1.EndsWithExt("nge"));`
-
+**Usage**
+```csharp
+string[] arr1 = { "yellow", "green", "blue", "orange", "pink", "purple", "brown", "black", "white", "red", "mauve", "polka dot" };
+bool endsWith = arr1.EndsWithExt("nge"));
+```
 _Will returns true since orange ends with ngw._
 
 ***
@@ -331,10 +346,11 @@ Uses Linq which may affect time complexity.
 **Parameters**\
 _value (Predicate<T>)_
 
-**Usage**\
-`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10 };`\
-`int match = arr1.FindExt(x => x > 100);`
-
+**Usage**
+```csharp
+int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10 };
+int match = arr1.FindExt(x => x > 100);
+```
 ***
 
 ## FindAllExt
@@ -348,10 +364,11 @@ Uses Linq which may affect time complexity.
 **Parameters**\
 _match (Predicate<T>)_
 
-**Usage**\
-`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
-`int[] matches = arr1.FindAllExt(x => x > 30 && x <= 40);`
-
+**Usage**
+```csharp
+int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };
+int[] matches = arr1.FindAllExt(x => x > 30 && x <= 40);
+```
 ***
 
 ## FindIndexExt
@@ -365,10 +382,11 @@ Uses Linq which may affect time complexity.
 **Parameters**\
 _match (Predicate<T>)_
 
-**Usage**\
-`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
-`int match =  arr1.FindIndexExt(x => x == 45);`
-
+**Usage**
+```csharp
+int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };
+int match =  arr1.FindIndexExt(x => x == 45);
+```
 ***
 
 ## FindLastExt
@@ -382,10 +400,11 @@ Uses Linq which may affect time complexity.
 **Parameters**\
 _match (Predicate<T>)_
 
-**Usage**\
-`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
-`int match =  arr1.FindLastExt(x => x == 45);`
-
+**Usage**
+```csharp
+int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };
+int match =  arr1.FindLastExt(x => x == 45);
+```
 ***
 
 ## FindLastIndexExt
@@ -399,10 +418,11 @@ Uses Linq which may affect time complexity.
 **Parameters**\
 _match (Predicate<T>)_
 
-**Usage**\
-`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
-`int match =  arr1.FindLastIndexExt(x => x == 45);`
-
+**Usage**
+```csharp
+int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };
+int match =  arr1.FindLastIndexExt(x => x == 45);
+```
 ***
 
 ## FindBetweenExt
@@ -416,10 +436,11 @@ Array can be int, double or decimal.
 _lower (int)_
 _upper (int)_
 
-**Usage**\
-`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
-`int[] arr2 =  arr1.FindBetweenExt(30, 40);`
-
+**Usage**
+```csharp
+int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };
+int[] arr2 =  arr1.FindBetweenExt(30, 40);
+```
 ***
 
 ## FindBetweenInclusiveExt
@@ -433,10 +454,11 @@ Array can be int, double or decimal.
 _lower (int)_
 _upper (int)_
 
-**Usage**\
-`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
-`int[] arr2 =  arr1.FindBetweenInclusiveExt(30, 40);`
-
+**Usage**
+```csharp
+int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };
+int[] arr2 =  arr1.FindBetweenInclusiveExt(30, 40);
+```
 ***
 
 ## FindGreaterThanExt
@@ -449,10 +471,11 @@ Array can be int, double or decimal.
 **Parameters**\
 _target (int)_
 
-**Usage**\
-`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
-`int[] arr2 =  arr1.FindGreaterThanExt(30);`
-
+**Usage**
+```csharp
+int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };
+int[] arr2 =  arr1.FindGreaterThanExt(30);
+```
 ***
 
 ## FindGreaterThanInclusiveExt
@@ -465,10 +488,11 @@ Array can be int, double or decimal.
 **Parameters**\
 _target (int)_
 
-**Usage**\
-`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
-`int[] arr2 =  arr1.FindGreaterThanInclusiveExt(30);`
-
+**Usage**
+```csharp
+int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };
+int[] arr2 =  arr1.FindGreaterThanInclusiveExt(30);
+```
 ***
 
 ## FindLessThanExt
@@ -481,10 +505,11 @@ Array can be int, double or decimal.
 **Parameters**\
 _target (int)_
 
-**Usage**\
-`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
-`int[] arr2 =  arr1.FindLessThanExt(30);`
-
+**Usage**
+```csharp
+int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };
+int[] arr2 =  arr1.FindLessThanExt(30);
+```
 ***
 
 ## FindLessThanInclusiveExt
@@ -497,10 +522,11 @@ Array can be int, double or decimal.
 **Parameters**\
 _target (int)_
 
-**Usage**\
-`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
-`int[] arr2 =  arr1.FindLessThanInclusiveExt(30);`
-
+**Usage**
+```csharp
+int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };
+int[] arr2 =  arr1.FindLessThanInclusiveExt(30);
+```
 ***
 
 ## ForEachExt
@@ -512,10 +538,12 @@ Iterates through an array and performs the specified action.
 **Parameters**\
 _action (Action<T>)_
 
-**Usage**\
-`int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };`\
-`Action<int> action = new Action<int>((val) => Console.WriteLine("{0:d} squared = {1:d}", val, val * val));`\
-`arr1.ForEachExt(action);`
+**Usage**
+```csharp
+int[] arr1 = { 100, 45, 57, 85, 203, 125, 30, 10, 45, 155, 35, 45 };
+Action<int> action = new Action<int>((val) => Console.WriteLine("{0:d} squared = {1:d}", val, val * val));
+arr1.ForEachExt(action);
+```
 ***
 
 ## ReverseExt
@@ -527,10 +555,11 @@ Reverses the order on the array.
 **Parameters**\
 _None_
 
-**Usage**\
-`int[] arr = { 1, 2, 3, 4, 5, 6, 7 };`\
-`arr.ReverseExt(action);`
-
+**Usage**
+```csharp
+int[] arr = { 1, 2, 3, 4, 5, 6, 7 };
+arr.ReverseExt(action);
+```
 _arr will equal { 7, 6, 5, 4, 3, 2, 1 }._
 
 ***
@@ -544,10 +573,11 @@ Optional string parameter to set separator, otherwise a comma is used.
 **Parameters**\
 _separator (string) - Optional_
 
-**Usage**\
-`int[] arr = { 1, 2, 3, 4, 5, 6, 7 };`\
-`string arrString = arr.ToStringExt();`
-
+**Usage**
+```csharp
+int[] arr = { 1, 2, 3, 4, 5, 6, 7 };
+string arrString = arr.ToStringExt();
+```
 _arrString  will equal "1,2,3,4,5,6,7"._
 
 ***
@@ -561,10 +591,11 @@ Returns an ArraySegment from an Array.
 _offset (int)_\
 _length (int)_
 
-**Usage**\
-`int[] arr = { 1, 2, 3, 4, 5, 6, 7 };`\
-`ArraySegment<int> arrSegment = arr.ToArraySegmentExt(1, 3);`
-
+**Usage**
+```csharp
+int[] arr = { 1, 2, 3, 4, 5, 6, 7 };
+ArraySegment<int> arrSegment = arr.ToArraySegmentExt(1, 3);
+```
 ***
 
 ## SpliceExt
@@ -576,10 +607,11 @@ Returns a splice of an array into a new array.
 _offset (int)_\
 _length (int)_
 
-**Usage**\
-`int[] arr = { 1, 2, 3, 4, 5, 6, 7 };`\
-`int[] arr2 = arr.SpliceExt(1, 3);`
-
+**Usage**
+```csharp
+int[] arr = { 1, 2, 3, 4, 5, 6, 7 };
+int[] arr2 = arr.SpliceExt(1, 3);
+```
 ***
 
 ## ResizeExt
@@ -593,10 +625,11 @@ Because of Type constraints in .NET must pass in the array as a parameter by ref
 _sameArray (ref T[])_\
 _newSize (int)_
 
-**Usage**\
-`int[] arr = { 1, 2, 3, 4, 5, 6, 7 };`\
-`arr.ResizeExt(ref arr, 8);`
-
+**Usage**
+```csharp
+int[] arr = { 1, 2, 3, 4, 5, 6, 7 };
+arr.ResizeExt(ref arr, 8);
+```
 ***
 
 ## DuplicatesExt
@@ -608,8 +641,9 @@ Uses Linq which may affect time complexity.
 **Parameters**\
 _None_
 
-**Usage**\
-` string[] arr = { "apples", "oranges", "bananas", "peaches", "apples", "pears", "bananas", "kiwis" };`\
-`string[] arrOfDups = arr.DuplicatesExt()`
-
+**Usage**
+```csharp
+string[] arr = { "apples", "oranges", "bananas", "peaches", "apples", "pears", "bananas", "kiwis" };
+string[] arrOfDups = arr.DuplicatesExt()
+```
 arrOfDups will equal **{ "apples", "bananas" }**.
