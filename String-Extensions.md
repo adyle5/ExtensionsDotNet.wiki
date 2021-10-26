@@ -846,3 +846,63 @@ if (text.IsUpperExt())
     Console.WriteLine("All characters are uppercase.");
 }
 ```
+***
+
+## IsMatchExt
+
+**Description**\
+Returns true if the string matches the regular expression pattern parameter, otherwise returns false.\
+Maps to Regex.IsMatch
+
+**Parameters**\
+_pattern (string)_\
+_options (RegexOptions)_ - Overload\
+_matchTimeout (TimeSpan)_ - Overload
+
+**Usage**
+```csharp
+string text = "Lorem ipsum dolor sit amet consectetur adipiscing elit";
+string pattern = "^[a-zA-Z.\\s]+$";
+if (text.IsMatchExt())
+{
+    Console.WriteLine("text matches pattern.");
+}
+```
+***
+
+## ToUriExt
+
+**Description**\
+Converts a string to a Uri.\
+If the supplied string is not a valid uri, with throw a System.UriFormatException.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string url = "https://www.example.com";
+Uri uri = url.ToUriExt();
+```
+***
+
+## ToHttpWebRequest
+
+**Description**\
+Creates an HttpWebRequest from the string.
+
+**Parameters**\
+_method (string)_ - Optional\
+_contentType (string)_ - Optional\
+_accept (string)_ - Optional\
+_host (string)_ - Optional\
+_timeout (int)_ - Optional\
+_mediaType (string)_ - optional\
+_userAgent (string)_ - optional\
+_headers (Tuple<string,string>)_ - Optional
+
+**Usage**
+```csharp
+string url = "https://www.example.com";
+HttpWebRequest request = url.ToHttpWebRequest();
+```
