@@ -1,7 +1,5 @@
 ExtensionsDotNet makes working in .NET more productive by providing simple extension methods to perform common tasks. Often, these methods are mappings of existing .NET functionality to are available on other classes or namespaces.
 
-Here is a simple ExtensionsDotNet string extension example:
-
 In order to check whether a string is null or empty you may write code like this:
 ```csharp
 if (someString == null || someString == "")
