@@ -1,7 +1,7 @@
 ## IsNullOrWhiteSpaceExt
 
 **Description**\
-Maps to [string.IsNullOrWhiteSpace](https://docs.microsoft.com/en-us/dotnet/api/system.string.isnullorwhitespace)
+Maps to [string.IsNullOrWhiteSpace](https://docs.microsoft.com/en-us/dotnet/api/system.string.isnullorwhitespace)\
 returns true if string null or white space, false otherwise.
 
 **Parameters**\
@@ -19,7 +19,7 @@ if (someString.IsNullOrWhiteSpaceExt()) {
 ## IsNullOrEmptyExt
 
 **Description**\
-maps to [string.IsNullOrEmpty](https://docs.microsoft.com/en-us/dotnet/api/system.string.isnullorempty)
+maps to [string.IsNullOrEmpty](https://docs.microsoft.com/en-us/dotnet/api/system.string.isnullorempty)\
 returns true if string null or white space, false otherwise.
 
 **Parameters**\
@@ -398,40 +398,6 @@ string str1 = "test";
 str1.WriteIfLineToDebugExt();
 ```
 Will write **test** to the trace listeners in the Listeners collection if a condition is true.
-
-***
-
-## WriteToFileExt
-
-**Description**\
-Write text to a file. If file exists it will overwrite.
-
-**Parameters**\
-_path (string)_
-
-**Usage**
-```csharp
-string lorem = "Lorem ipsum dolor sit amet, consectetur adipiscing elit.";
-lorem.WriteToFileExt("c:\\temp\\lorem.txt");
-```
-Will write **Lorem ipsum dolor sit amet, consectetur adipiscing elit.** to a file located at **c:\temp\lorem.txt**. If the file already exists, it will overwrite the existing content.
-
-***
-
-## AppendToFileExt
-
-**Description**\
-Append Text to a file or creates new file.
-
-**Parameters**\
-_path (string)_
-
-**Usage**
-```csharp
-string lorem = "Lorem ipsum dolor sit amet, consectetur adipiscing elit.";
-lorem.AppendToFileExt("c:\\temp\\lorem.txt");
-```
-Will write **Lorem ipsum dolor sit amet, consectetur adipiscing elit.** to a file located at **c:\temp\lorem.txt**. If the file already exists, it will add the new text to whatever is already in the file. If the file doesn't exist, it will create it and add the new text.
 
 ***
 
@@ -905,4 +871,83 @@ _headers (Tuple<string,string>)_ - Optional
 ```csharp
 string url = "https://www.example.com";
 HttpWebRequest request = url.ToHttpWebRequest();
+```
+***
+
+## ToBase64StringExt
+
+**Description**\
+Converts a standard string into a base64 encoded string.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string text = "Lorem ipsum dolor amet";
+string text64 = text.ToBase64StringExt();
+```
+***
+
+## PrintExt
+
+**Description**\
+From MSDN: Writes a message followed by a line terminator to the trace listeners in the Listeners collection.\
+Maps to [Debug.Print](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debug.print)
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string text = "test";
+text.PrintExt();
+```
+***
+
+## TraceErrorExt
+
+**Description**\
+Writes an error message to the trace listener.\
+Maps to [Trace.TraceError](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace.traceerror)
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string message = "An error occurred.";
+message.TraceErrorExt();
+```
+***
+
+## TraceWarningExt
+
+**Description**\
+Writes a warning message to the tace listener.\
+Maps to [Trace.TraceWarning](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace.tracewarning)
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string message = "Warning!";
+message.TraceWarningExt();
+```
+***
+
+## TraceInformationExt
+
+**Description**\
+Write an information message to the trace listener.\
+Maps to [Trace.TraceInformation](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace.traceinformation)
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string message = "File opened...";
+message.TraceInformationExt();
 ```

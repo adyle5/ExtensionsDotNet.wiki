@@ -164,3 +164,22 @@ decimal dec = .23M;
 string percentString = dec.ToPercentExt(0);
 ```
 Result equals "23%" (if in the USA)
+
+***
+
+## ToRangeExt
+
+**Description**\
+Creates a range of integers starting with the extended type through the count parameter.\
+Maps to [Enumerable.Range](https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.range)
+
+**Parameters**\
+_count (int)_
+
+**Usage**
+```csharp
+int num = 0;
+int count = 100;
+IEnumerable<int> range = num.ToRangeExt(count);
+```
+Result equals "23%" (if in the USA)

@@ -272,7 +272,7 @@ ulong l = t.ToUInt64Ext();
 ## ToStreamExt
 
 **Description**\
-Converts a stream.
+Converts a stream.\
 Generated stream needs to be disposed or wrapped in using statement.
 
 **Parameters**\
@@ -292,4 +292,194 @@ or
 Stream stream = arr.ToStreamExt();
 ...
 stream.Dispose();
+```
+
+***
+
+## ToKeyValuePairExt
+
+**Description**\
+Converts to a KeyValuePair with the value of the extended type as the key and the parameter as the value.
+
+**Parameters**\
+_value (U)_
+
+**Usage**
+```csharp
+int key = 1;
+string value = "red";
+var kvp = key.ToKeyValuePairExt(value);
+```
+***
+
+## ToKeyValuePair2Ext
+
+**Description**\
+Converts to a KeyValuePair with the value of the extended type as the value and the parameter as the key.
+
+**Parameters**\
+_key (T)_
+
+**Usage**
+```csharp
+int key = 1;
+string value = "red";
+var kvp = value.ToKeyValuePair2Ext(key);
+```
+***
+
+## RepeatExt
+
+**Description**\
+Creates a new IEnumerable of the same type as the extended type and repeats the value of the extended times based on the integral parameter.\
+Maps to [Enumerable.Repeat](https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.repeat)
+
+**Parameters**\
+_numberOfTimes (int)_
+
+**Usage**
+```csharp
+int num = 3;
+int repeat = 5;
+IEnumerable<int> repeated = num.RepeatExt(repeat);
+```
+***
+
+## TraceExt
+
+**Description**\
+Write's the value of a string or the ToString method to the Trace Listener.\
+Map of [Trace.Write](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace.write)
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string text = "test";
+text.TraceExt();
+```
+Writes _test_ to the registered trace listener.
+
+***
+
+## TraceExt (with category)
+
+**Description**\
+Write's the value of a string or the ToString method and category specified to the Trace Listener.\
+Map of [Trace.Write](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace.write)
+
+**Parameters**\
+_category (string)_
+
+**Usage**
+```csharp
+string text = "test";
+string category = "debug";
+text.TraceExt(category);
+```
+Writes _test_ to the registered trace listener with category of _debug_.
+
+***
+
+## TraceIfExt
+
+**Description**\
+Write's the value of a string or the ToString method specified to the Trace Listener based on a condition.\
+Map of [Trace.WriteIf](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace.writeif)
+
+**Parameters**\
+_condition (bool)_
+
+**Usage**
+```csharp
+string text = "test";
+text.TraceIfExt(true);
+```
+***
+
+## TraceIfExt (with category)
+
+**Description**\
+Write's the value of a string or the ToString method and category specified to the Trace Listener based on a condition.\
+Map of [Trace.WriteIf](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace.writeif)
+
+**Parameters**\
+_condition (bool)_
+_category (string)_
+
+**Usage**
+```csharp
+string text = "test";
+text.TraceIfExt(true, category);
+```
+***
+
+## TraceLineExt
+
+**Description**\
+Write's the value of a string or the ToString method to a new line in the Trace Listener.\
+Map of [Trace.WriteLine](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace.writeline)
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string text = "test";
+text.TraceLineExt();
+```
+Writes _test_ to a new line the registered trace listener.
+
+***
+
+## TraceLineExt (with category)
+
+**Description**\
+Write's the value of a string or the ToString method and category specified to a new line in the Trace Listener.\
+Map of [Trace.WriteLine](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace.writeline)
+
+**Parameters**\
+_category (string)_
+
+**Usage**
+```csharp
+string text = "test";
+string category = "debug";
+text.TraceLineExt(category);
+```
+Writes _test_ to a new line the registered trace listener with category _debug_.
+
+***
+
+## TraceLineIfExt
+
+**Description**\
+Write's the value of a string or the ToString method specified to a new line in the Trace Listener based on a condition.\
+Map of [Trace.WriteLineIf](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace.writelineif)
+
+**Parameters**\
+_condition (bool)_
+
+**Usage**
+```csharp
+string text = "test";
+text.TraceLineIfExt(true);
+```
+***
+
+## TraceIfExt (with category)
+
+**Description**\
+Write's the value of a string or the ToString method and category specified to a new line in the Trace Listener based on a condition.\
+Map of [Trace.WriteLineIf](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.trace.writelineif)
+
+**Parameters**\
+_condition (bool)_
+_category (string)_
+
+**Usage**
+```csharp
+string text = "test";
+text.TraceLineIfExt(true, category);
 ```
