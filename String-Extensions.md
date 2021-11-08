@@ -116,7 +116,7 @@ str4 equals fubar star.
 
 ***
 
-## CopyExt
+## CopyExt [Deprecated]
 
 **Description**\
 Maps to string.Copy.\
@@ -431,7 +431,7 @@ byte[] bytes = s.GetBytesUtf8Ext();
 ```
 ***
 
-## GetBytesUtf7Ext
+## GetBytesUtf7Ext [Deprecated]
 
 **Description**\
 Maps to [Encoding.UTF7.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf7encoding.getbytes)
