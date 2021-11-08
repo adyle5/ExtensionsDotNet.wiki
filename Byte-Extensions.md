@@ -49,7 +49,7 @@ byte[] bytes = arr.GetBytesUtf8Ext();
 ```
 ***
 
-## GetBytesUtf7Ext
+## GetBytesUtf7Ext [Deprecated]
 
 **Description**\
 Maps to [Encoding.UTF7.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf7encoding.getbytes)\
@@ -169,7 +169,7 @@ string s = bytes.GetStringUTF8Ext();
 ```
 ***
 
-## GetStringUTF7Ext
+## GetStringUTF7Ext [Deprecated]
 
 **Description**\
 Maps to [System.Text.Encoding.UTF7.GetString](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf7encoding.getstring)
