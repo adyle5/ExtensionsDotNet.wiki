@@ -258,7 +258,22 @@ _None_
 **Usage**
 ```csharp
 string str1 = "AAEPISo=";
-byte[] b64 = Convert.FromBase64String(str1);
+byte[] bytes = Convert.FromBase64String(str1);
+```
+***
+
+## FromBase64String2Ext
+
+**Description**\
+Converts a base64 string into a standard string using default encoding.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string str1 = "AAEPISo=";
+string b64String = str1.FromBase64String2Ext();
 ```
 ***
 
@@ -950,4 +965,44 @@ _None_
 ```csharp
 string message = "File opened...";
 message.TraceInformationExt();
+```
+***
+
+## ToXmlExt
+
+**Description**\
+Returns a string as Xml from the extended string.\
+Root name is optional. If not supplied to the method, the root element will be Root.\
+Namespace is optional.
+
+**Parameters**\
+_root (string)_ Default value is "root"\
+_ns (string)_ Default value is ""
+
+**Usage**
+```csharp
+string text = "Some text to create XML.";
+string root = "Name";
+string nameSpace = "https://www.namespace.com";
+string xmlString = text.ToXmlExt(root, nameSpace);
+```
+***
+
+## ToXDoumentExt
+
+**Description**\
+Returns an XDocument from the extended string.\
+Root name is optional. If not supplied to the method, the root element will be Root.\
+Namespace is optional.
+
+**Parameters**\
+_root (string)_ Default value is "root"\
+_ns (string)_ Default value is ""
+
+**Usage**
+```csharp
+string text = "Some text to create XML.";
+string root = "Name";
+string nameSpace = "https://www.namespace.com";
+XDocument xDocument = text.ToXDoumentExt(root, nameSpace);
 ```

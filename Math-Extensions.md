@@ -14,13 +14,45 @@ int c = a.AddExt(b);
 ```
 ***
 
+## AddExt
+
+**Description**\
+Adds n number of doubles to the target double.
+
+**Parameters**\
+_add (params double[])_
+
+**Usage**
+```csharp
+double a = 5.1;
+double b = 3.8;
+double c = a.AddExt(b);
+```
+***
+
+## AddExt
+
+**Description**\
+Adds n number of decimals to the target double.
+
+**Parameters**\
+_add (params decimal[])_
+
+**Usage**
+```csharp
+decimal a = 5.1M;
+decimal b = 3.8M;
+decimal c = a.AddExt(b);
+```
+***
+
 ## SubtractExt
 
 **Description**\
 Subtracts n number of integers to the target integer. 
 
 **Parameters**\
-_add (params int[])_
+_sub (params int[])_
 
 **Usage**
 ```csharp
@@ -31,13 +63,47 @@ int d = a.SubtractExt(b, c);
 ```
 ***
 
+## SubtractExt
+
+**Description**\
+Subtracts n number of doubles to the target integer. 
+
+**Parameters**\
+_sub (params double[])_
+
+**Usage**
+```csharp
+double a = 5.1;
+double b = 3.8;
+double c = 1.9;
+double d = a.SubtractExt(b, c);
+```
+***
+
+## SubtractExt
+
+**Description**\
+Subtracts n number of decimals to the target integer. 
+
+**Parameters**\
+_sub (params decimal[])_
+
+**Usage**
+```csharp
+decimal a = 5.1M;
+decimal b = 3.8M;
+decimal c = 1.9M;
+decimal d = a.SubtractExt(b, c);
+```
+***
+
 ## MultiplyExt
 
 **Description**\
 Multiplies n number of integers to the target integer.
 
 **Parameters**\
-_add (params int[])_
+_mul (params int[])_
 
 **Usage**
 ```csharp
@@ -50,17 +116,83 @@ int d = a.MultiplyExt(b);
 ## MultiplyExt
 
 **Description**\
+Multiplies n number of doubles to the target integer.
+
+**Parameters**\
+_mul (params double[])_
+
+**Usage**
+```csharp
+double a = 5.1;
+double b = 3.8;
+double c = a.MultiplyExt(b);
+```
+***
+
+## MultiplyExt
+
+**Description**\
+Multiplies n number of decimals to the target integer.
+
+**Parameters**\
+_mul (params decimal[])_
+
+**Usage**
+```csharp
+decimal a = 5.1M;
+decimal b = 3.8M;
+decimal c = a.MultiplyExt(b);
+```
+***
+
+## DivideExt
+
+**Description**\
 Divides n number of integers to the target integer.\
 Return is int representing the number of times can be divided into or the floor.
 
 **Parameters**\
-_add (params int[])_
+_div (params int[])_
 
 **Usage**
 ```csharp
 int a = 5;
 int b = 3;
 int d = a.DivideExt(b);
+```
+***
+
+## DivideExt
+
+**Description**\
+Divides n number of doubles to the target integer.\
+Return is double representing the number of times can be divided into or the floor.
+
+**Parameters**\
+_div (params double[])_
+
+**Usage**
+```csharp
+double a = 5.1;
+double b = 3.8;
+double d = a.DivideExt(b);
+```
+***
+
+## DivideExt
+
+**Description**\
+Divides n number of decimals to the target integer.\
+Return is decimal representing the number of times can be divided into or the floor.
+
+**Parameters**\
+_div (params decimal[])_
+
+**Usage**
+```csharp
+decimal a = 5.1M;
+decimal b = 3.8M;
+decimal d = a.DivideExt(b);
 ```
 ***
 
@@ -486,4 +618,87 @@ _None_
 ```csharp
 double d = 123.456;
 double truncated = d.TruncateExt();
+```
+***
+
+## AreaOfCircleExt
+
+**Description**\
+Calculates the area of a circle when the extended number is the radius.\
+Types supported: int, double
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+double radius = 5.2;
+double areaOfCircle = AreaOfCircleExt();
+```
+***
+
+## AreaOfTriangleExt
+
+**Description**\
+Calculates the area of a triangle wher the extended double is the base, and the double parameter is the height.\
+Types supported: int, double
+
+**Parameters**\
+_height (int)_ OR _height (double)_
+
+**Usage**
+```csharp
+double theBase = 10;
+double height = 5;
+double areaOfTriangle = theBase.AreaOfTriangleExt(height);
+```
+***
+
+## CircumferenceOfCircleExt
+
+**Description**\
+Calculates the circumference of a circle when the extended number is the radius.\
+Types supported: int, double
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+double radius = 3.5;
+double circumference = radius.CircumferenceOfCircleExt();
+```
+***
+
+## ArcLengthExt
+
+**Description**\
+Calculates the length of a circle arc where the extended value is the radius and the paramater is the central angle.\
+Types supported: int, double
+
+**Parameters**\
+_centralAngle (int)_ OR _centralAngle (double)_
+
+**Usage**
+```csharp
+double radius = 5;
+double centralAngle = 75;
+double arc = radius.ArcLengthExt(centralAngle);
+```
+***
+
+## HypotenuseExt
+
+**Description**\
+Calculates the hypotenus of a triangle where leg1 is the extended value and leg2 is the parameter.\
+Types supported: int, double
+
+**Parameters**\
+_leg2 (int)_ OR _leg2 (double)_
+
+**Usage**
+```csharp
+double a = 5;
+double b = 4.5;
+double hypotenuse = a.HypotenuseExt(b);
 ```

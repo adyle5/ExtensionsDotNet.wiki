@@ -647,3 +647,103 @@ string[] arr = { "apples", "oranges", "bananas", "peaches", "apples", "pears", "
 string[] arrOfDups = arr.DuplicatesExt()
 ```
 arrOfDups will equal **{ "apples", "bananas" }**.
+
+***
+
+## RandomExt
+
+**Description**\
+Returns a random value from an array.\
+If the array is null or empty, will throw an ArgumentNullException.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string[] arr = { "apples", "oranges", "bananas", "peaches", "apples", "pears", "bananas", "kiwis" };
+string randomFruit = arr.RandomExt();
+```
+***
+
+## ToXmlExt
+
+**Description**\
+Returns a string as Xml from the extended array, were each item of the array is an element in the xml string.\
+First paramater is a required element name.\
+Root name is optional. If not supplied to the method, the root element will be Root.\
+Namespace is optional.
+
+**Parameters**\
+_elementName (string)_
+_root (string)_ Default value is "root"\
+_ns (string)_ Default value is ""
+
+**Usage**
+```csharp
+string[] arr = { "apples", "oranges", "bananas", "peaches", "apples", "pears", "bananas", "kiwis" };
+string root = "Colors";
+string elementName = "Color";
+string nameSpace = "https://www.namespace.com";
+string xmlString = arr.ToXmlExt(elementName, root, nameSpace);
+```
+***
+
+## ToXDocumentExt
+
+**Description**\
+Returns an XDocument from the extended array, were each item of the array is an element in the XDocument.\
+First paramater is a required element name.\
+Root name is optional. If not supplied to the method, the root element will be Root.\
+Namespace is optional.
+
+**Parameters**\
+_elementName (string)_
+_root (string)_ Default value is "root"\
+_ns (string)_ Default value is ""
+
+**Usage**
+```csharp
+string[] arr = { "apples", "oranges", "bananas", "peaches", "apples", "pears", "bananas", "kiwis" };
+string root = "Colors";
+string elementName = "Color";
+string nameSpace = "https://www.namespace.com";
+XDocument xDocument = arr.ToXDocumentExt(elementName, root, nameSpace);
+```
+***
+
+## ToJsonExt
+
+**Description**\
+Converts the extended array to a Json array string.\
+If the array is not string types, will write the ToString result of each item.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string[] arr = { "apples", "oranges", "bananas", "peaches", "apples", "pears", "bananas", "kiwis" };
+string json = arr.ToJsonExt();
+```
+***
+
+## ToJsonExt
+
+**Description**\
+Converts the extended array to a Json string with a property that holds an array.\
+If the array is not string types, will write the ToString result of each item.
+
+**Parameters**\
+_propertyName (string)_
+
+**Usage**
+```csharp
+string[] arr = { "apples", "oranges", "bananas", "peaches", "apples", "pears", "bananas", "kiwis" };
+string propertyName = "colors";
+string json = arr.ToJsonExt(propertyName);
+```
+returns:
+{
+    "colors":["apples","oranges","bananas","peaches","apples","pears","bananas","kiwis"]
+}

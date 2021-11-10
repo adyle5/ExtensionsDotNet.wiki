@@ -41,3 +41,35 @@ _None_
 string x = "test";
 byte[] hash = x.ComputeHashMD5Ext();
 ```
+***
+
+## GenerateRandomBytesExt
+
+**Description**\
+Fills the extended byte array with cryptographically strong random bytes.\
+Bytes filled can be zero.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+byte[] bytes = new byte[64];
+byte[] randomBytes = bytes.GenerateRandomBytesExt();
+```
+***
+
+## GenerateRandomNonZeroBytesExt
+
+**Description**\
+Fills the extended byte array with cryptographically strong random bytes.\
+Bytes will be non-zero.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+byte[] bytes = new byte[64];
+byte[] randomBytes = bytes.GenerateRandomNonZeroBytesExt();
+```
