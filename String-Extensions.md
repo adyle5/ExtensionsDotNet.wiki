@@ -988,7 +988,7 @@ string xmlString = text.ToXmlExt(root, nameSpace);
 ```
 ***
 
-## ToXDoumentExt
+## ToXDocumentExt
 
 **Description**\
 Returns an XDocument from the extended string.\
