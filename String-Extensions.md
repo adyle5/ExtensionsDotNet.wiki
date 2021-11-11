@@ -207,7 +207,7 @@ string str2 = "bar";
 string separator = " ";
 string newString = str1.JoinExt(separator, str2);
 ```
-newString equals _fu bar_
+newString equals fu bar
 
 ***
 
