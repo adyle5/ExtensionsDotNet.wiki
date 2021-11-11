@@ -173,7 +173,8 @@ string[] arr2 = arr1.InsertExt(valToInsert, position);
 ## ConcatenateExt
 
 **Description**\
-Concatenate two arrays. Shallow copy only. For deep copy (ref types) use ConcatenateDeepExt.\
+Concatenate two arrays. Shallow copy only.\
+For deep copy (ref types) use ConcatenateDeepExt.
 
 **Parameters**\
 _arr2 (T[])_
