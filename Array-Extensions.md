@@ -103,7 +103,7 @@ Maps to [Array.Clear](https://docs.microsoft.com/en-us/dotnet/api/system.array.c
 Set a range of elements in an array to the default value of each element type.
 
 **Parameters**\
-_index (int)_
+_index (int)_\
 _length (int)_
 
 **Usage**
@@ -120,7 +120,7 @@ Performs a deep copy of an array containing reference types.\
 O(n) time complexity.
 
 **Parameters**\
-_index (int)_ - Optional
+_index (int)_ - Optional\
 _length (int)_ - Optional
 
 **Usage**
@@ -138,7 +138,7 @@ This performs a deep copy of the first of array and of the value being inserted.
 This extension method may have time complexities that make it costly to run on a large array.
 
 **Parameters**\
-_value (T)_
+_value (T)_\
 _position (int)_
 
 **Usage**
@@ -158,7 +158,7 @@ This performs a shallow copy, so the generated array items will share the same m
 This extension method may have time complexities that make it costly to run on a large array.
 
 **Parameters**\
-_value (T)_
+_value (T)_\
 _position (int)_
 
 **Usage**
