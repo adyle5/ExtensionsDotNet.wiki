@@ -1,5 +1,7 @@
 ExtensionsDotNet makes working in .NET more productive by providing simple extension methods to perform common tasks. Many of these extension methods map to existing .NET functions hidden away in a namespace.
 
+The library is written against .NET Standard 2.0 and will work in your .NET 5/6, .NET Core, .NET Framework, and Xamarin apps.
+
 In order to check whether a string is null or empty you may write code like this:
 ```csharp
 if (someString == null || someString == "")
