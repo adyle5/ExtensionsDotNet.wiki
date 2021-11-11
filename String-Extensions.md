@@ -280,7 +280,7 @@ string b64String = str1.FromBase64String2Ext();
 ## ToTitleCaseExt
 
 **Description**\
-Maps to [TitleInfo.ToTitleCase](https://docs.microsoft.com/en-us/dotnet/api/system.globalization.textinfo.totitlecase).\
+Maps to [TitleInfo.ToTitleCase](https://docs.microsoft.com/en-us/dotnet/api/system.globalization.textinfo.totitlecase)\
 Converts string to title cased string.
 
 **Parameters**\
