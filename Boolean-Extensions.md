@@ -12,7 +12,7 @@ string input = "true";
 bool output = false;
 output.TryParseExt(input);
 ```
-Will result in output equal to true;
+Will result in output equal to true
 
 ***
 
@@ -30,7 +30,7 @@ string input = "true";
 bool output = false;
 output.ParseExt(input);
 ```
-Will result in output equal to true;
+Will result in output equal to true
 
 ***
 
@@ -48,7 +48,7 @@ bool input = false;
 bool output = false;
 bool areEqual = output.EqualsExt(input);
 ```
-Will result in areEqual equal to true;
+Will result in areEqual equal to true
 
 ***
 
