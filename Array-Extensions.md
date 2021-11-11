@@ -676,7 +676,7 @@ Root name is optional. If not supplied to the method, the root element will be R
 Namespace is optional.
 
 **Parameters**\
-_elementName (string)_
+_elementName (string)_\
 _root (string)_ Default value is "root"\
 _ns (string)_ Default value is ""
 
@@ -699,7 +699,7 @@ Root name is optional. If not supplied to the method, the root element will be R
 Namespace is optional.
 
 **Parameters**\
-_elementName (string)_
+_elementName (string)_\
 _root (string)_ Default value is "root"\
 _ns (string)_ Default value is ""
 
