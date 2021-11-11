@@ -99,7 +99,7 @@ double avg = arr.AverageExt();
 ## ClearExt
 
 **Description**\
-Maps to [Array.Clear](https://docs.microsoft.com/en-us/dotnet/api/system.array.clear)
+Maps to [Array.Clear](https://docs.microsoft.com/en-us/dotnet/api/system.array.clear)\
 Set a range of elements in an array to the default value of each element type.
 
 **Parameters**\
