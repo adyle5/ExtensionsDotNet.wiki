@@ -66,7 +66,7 @@ _None_
 bool condition = 2 > 3;
 condition.AssertExt();
 ```
-Will output:
+Will output:\
 ---- DEBUG ASSERTION FAILED ----\
 ---- Assert Short Message ----\
 \
@@ -89,7 +89,7 @@ bool condition = 2 > 3;
 string msg = "short message";
 condition.AssertExt(msg);
 ```
-Will output:
+Will output:\
 ---- DEBUG ASSERTION FAILED ----\
 ---- Assert Short Message ----\
 short message\
@@ -114,7 +114,7 @@ string msg = "short message";
 string details = "detailed message";
 condition.AssertExt(msg, details);
 ```
-Will output:
+Will output:\
 ---- DEBUG ASSERTION FAILED ----\
 ---- Assert Short Message ----\
 short message\
