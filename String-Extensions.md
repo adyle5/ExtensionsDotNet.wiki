@@ -38,7 +38,7 @@ if (someString.IsNullOrEmptyExt())
 ## CompareExt
 
 ****Description\
-maps to Maps to [string.compareTo](https://docs.microsoft.com/en-us/dotnet/api/system.string.compareto).\
+maps to Maps to [string.compareTo](https://docs.microsoft.com/en-us/dotnet/api/system.string.compareto)\
 In addition, sets the String comparison to Invariant Culture Ignore Case.
 returns 0 if the values are the same (ignoring case) and -1 if they are different.
 
@@ -77,7 +77,7 @@ Returns Apples.
 ## CompareOrdinalExt
 
 **Description**\
-Maps to [string.CompareOrdinal](https://docs.microsoft.com/en-us/dotnet/api/system.string.compareordinal)
+Maps to [string.CompareOrdinal](https://docs.microsoft.com/en-us/dotnet/api/system.string.compareordinal)\
 Returns integer indicating which comes first in the sort order. If the compareTo value comes first, returns 1. If the compareToValue doesn't come first returns -1. If they are equal, returns 0.
 
 There is also a version where you can pass in an index for each string and a length. For more information see Microsoft's documentation for string.CompareOrdinal.
@@ -119,7 +119,7 @@ str4 equals fubar star.
 ## CopyExt [Deprecated]
 
 **Description**\
-Maps to string.Copy.\
+Maps to string.Copy\
 Deep copy.
 
 **Parameters**\
@@ -137,7 +137,7 @@ str2 equals fubar.
 ## FormatExt
 
 **Description**\
-Maps to [string.Format](https://docs.microsoft.com/en-us/dotnet/api/system.string.format).\
+Maps to [string.Format](https://docs.microsoft.com/en-us/dotnet/api/system.string.format)\
 Checks that paramaters not null. If null, returns original value.
 
 **Parameters**\
@@ -157,7 +157,7 @@ str4 equal fubar star.
 ## InternExt
 
 **Description**\
-Maps to [string.Intern](https://docs.microsoft.com/en-us/dotnet/api/system.string.intern).\
+Maps to [string.Intern](https://docs.microsoft.com/en-us/dotnet/api/system.string.intern)\
 Returns the Intern
 
 **Parameters**\
@@ -173,8 +173,8 @@ string str2 = str1.InternExt();
 ## IsInternExt
 
 **Description**\
-Maps to [string.IsInterned](https://docs.microsoft.com/en-us/dotnet/api/system.string.isinterned).\
-Returns the Intern
+Maps to [string.IsInterned](https://docs.microsoft.com/en-us/dotnet/api/system.string.isinterned)\
+Returns the Intern.
 
 **Parameters**\
 _None_
@@ -189,12 +189,12 @@ string str2 = str1.IsInternExt();
 ## JoinExt
 
 **Description**\
-Maps to [string.Join](https://docs.microsoft.com/en-us/dotnet/api/system.string.join).\
-Returns the Intern
+Maps to [string.Join](https://docs.microsoft.com/en-us/dotnet/api/system.string.join)\
+Returns the Intern.
 
 **Parameters**\
 _separator (string)_\
-_value (string[])_\
+_value (string[])_
 
 Overload:\
 _startIndex (int)_\
@@ -207,14 +207,14 @@ string str2 = "bar";
 string separator = " ";
 string newString = str1.JoinExt(separator, str2);
 ```
-newString equals fu bar
+newString equals _fu bar_
 
 ***
 
 ## ReferenceEqualsExt
 
 **Description**\
-Maps to [string.ReferenceEquals](https://docs.microsoft.com/en-us/dotnet/api/system.object.referenceequals).\
+Maps to [string.ReferenceEquals](https://docs.microsoft.com/en-us/dotnet/api/system.object.referenceequals)\
 Determines if two strings are the same instance.
 
 **Parameters**\
@@ -233,7 +233,7 @@ sameRef equals True.
 ## ToDateTimeExt
 
 **Description**\
-Maps to [Convert.ToDateTime](https://docs.microsoft.com/en-us/dotnet/api/system.convert.todatetime).\
+Maps to [Convert.ToDateTime](https://docs.microsoft.com/en-us/dotnet/api/system.convert.todatetime)\
 Converts a string to a DateTime.
 
 **Parameters**\
@@ -249,7 +249,7 @@ DateTime date = dateString.ToDateTimeExt();
 ## FromBase64StringExt
 
 **Description**\
-Maps to [Convert.FromBase64StringExt](https://docs.microsoft.com/en-us/dotnet/api/system.convert.frombase64string).\
+Maps to [Convert.FromBase64StringExt](https://docs.microsoft.com/en-us/dotnet/api/system.convert.frombase64string)\
 Converts a base64 string to a byte array.
 
 **Parameters**\
@@ -334,7 +334,7 @@ isPalindrome equals True.
 ## WriteToConsoleExt
 
 **Description**\
-Maps to [Console.Write](https://docs.microsoft.com/en-us/dotnet/api/system.console.write).
+Maps to [Console.Write](https://docs.microsoft.com/en-us/dotnet/api/system.console.write)
 
 **Parameters**\
 _None_
@@ -351,7 +351,7 @@ Will print **test** in the console.
 ## WriteLineToConsoleExt
 
 **Description**\
-Maps to [Console.WriteLine](https://docs.microsoft.com/en-us/dotnet/api/system.console.writeline).
+Maps to [Console.WriteLine](https://docs.microsoft.com/en-us/dotnet/api/system.console.writeline)
 
 **Parameters**\
 _None_
@@ -368,7 +368,7 @@ Will print **test** in the console.
 ## WriteToDebugExt
 
 **Description**\
-Maps to [Debug.Write](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debug.write).
+Maps to [Debug.Write](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debug.write)
 
 **Parameters**\
 _None_
@@ -385,7 +385,7 @@ Will print **test** in the debug window.
 ## WriteIfToDebugExt
 
 **Description**\
-Maps to [Debug.WriteIf](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debug.writeif).
+Maps to [Debug.WriteIf](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debug.writeif)
 
 **Parameters**\
 _None_
@@ -712,13 +712,11 @@ _fill (char)_ - Optional
 ```csharp
 string test = "test";
 string centered = test.CenterExt(14);
-
-centered equals "     test     "
-
 string centered2 = test.CenterExt(14, 'a');
-
-centered2 equals "aaaaatestaaaaa"
 ```
+centered equals "     test     "
+centered2 equals "aaaaatestaaaaa"
+
 ***
 
 ## IsAlphaNumericExt
