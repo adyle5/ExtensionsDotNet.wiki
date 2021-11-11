@@ -67,9 +67,9 @@ bool condition = 2 > 3;
 condition.AssertExt();
 ```
 Will output:
----- DEBUG ASSERTION FAILED ----
----- Assert Short Message ----
-
+---- DEBUG ASSERTION FAILED ----\
+---- Assert Short Message ----\
+\
 ---- Assert Long Message ----
 
 ***
@@ -90,9 +90,9 @@ string msg = "short message";
 condition.AssertExt(msg);
 ```
 Will output:
----- DEBUG ASSERTION FAILED ----
----- Assert Short Message ----
-short message
+---- DEBUG ASSERTION FAILED ----\
+---- Assert Short Message ----\
+short message\
 ---- Assert Long Message ----
 
 ***
@@ -115,8 +115,8 @@ string details = "detailed message";
 condition.AssertExt(msg, details);
 ```
 Will output:
----- DEBUG ASSERTION FAILED ----
----- Assert Short Message ----
-short message
----- Assert Long Message ----
+---- DEBUG ASSERTION FAILED ----\
+---- Assert Short Message ----\
+short message\
+---- Assert Long Message ----\
 detailed message
