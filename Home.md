@@ -16,7 +16,7 @@ public IEnumerable<Bicycle> Get(string connectionString)
 public IEnumerable<Bicycle> Get(string connectionString)
 {
     if (string.IsNullOrEmpty(connectionString))
-        throw new ArgumentNullException(nameof(connectionString ));
+        throw new ArgumentNullException(nameof(connectionString));
 }
 ```
 The problem is you have to remember that the helper method exists and how to access it. That's a lot to remember. Wouldn't it be easier if you took any instance of a string and these helper methods were available to you by pressing the dot after your object? That's were ExtensionsDotNet comes in.
@@ -26,7 +26,7 @@ Using the ExtensionsDoNet **IsNullOrEmptyExt** extension method, you could rewri
 public IEnumerable<Bicycle> Get(string connectionString)
 {
     if (connectionString.IsNullOrEmptyExt())
-        throw new ArgumentNullException(nameof(connectionString ));
+        throw new ArgumentNullException(nameof(connectionString));
 }
 ```
 No longer do you need to remember what helper methods are available and where they are located. Just hit the dot after your object and see a list of extensions available to you. All ExtensionsDotNet methods end in Ext. Some are original methods that simplify a common task, and some are maps to existing .NET functions.
