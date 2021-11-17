@@ -31,4 +31,11 @@ public IEnumerable<Bicycle> Get(string connectionString)
 ```
 No longer do you need to remember what helper methods are available and where they are located. Just hit the dot after your object and see a list of extensions available to you. All ExtensionsDotNet methods end in Ext. Some are original methods that simplify a common task, and some are maps to existing .NET functions.
 
+One of the advantages of ExtensionsDotNet is fluency, the extensions can be changed together resulting in cleaner code in fewer lines. For example, if you wanted to take a plain text password, compute a SHA512 byte array of the password, convert it to a base 64 string, and output it to the console window, you can accomplish that with one line of code, like this:
+
+```csharp
+string pass = "Passw0rd###";
+pass.ComputeHash512Ext().ToBase64StringExt().WriteLineToConsoleExt();
+```
+
 To get started, visit the [Setup](https://github.com/adyle5/ExtensionsDotNet/wiki/Setup) page.
