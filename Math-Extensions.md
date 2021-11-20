@@ -653,6 +653,23 @@ double height = 5;
 double areaOfTriangle = theBase.AreaOfTriangleExt(height);
 ```
 ***
+## AreaOfRectangleExt
+
+**Description**\
+Calculates the area of a rectangle where the extended number is the length and the parameter is the width, or reversed.\
+Types supported: int, double
+
+**Parameters**\
+_length (int)_ OR _width (int)_
+
+**Usage**
+```csharp
+int length = 3; // (or double length = 3.5;)
+int width = 4; // (or double width = 4.3;)
+double areaOfRectangle = length.AreaOfRectangleExt(width);
+double areaOfRectangle = width.AreaOfRectangleExt(length);
+```
+***
 
 ## CircumferenceOfCircleExt
 
@@ -701,4 +718,169 @@ _leg2 (int)_ OR _leg2 (double)_
 double a = 5;
 double b = 4.5;
 double hypotenuse = a.HypotenuseExt(b);
+```
+***
+
+## VolumeOfCylinderExt
+
+**Description**\
+Calculates the volume of a cylinder.\
+Extended value is the radius of the base and parameter is the height of the cylinder.\
+Types supported: int, double
+
+**Parameters**\
+_height (int)_ OR _height (double)_
+
+**Usage**
+```csharp
+int radius = 2;
+int height = 6;
+double volumeCylinder = radius.VolumeOfCylinderExt(height);
+```
+OR 
+```csharp
+double radius = 2.5;
+double height = 6.3;
+double volumeCylinder = radius.VolumeOfCylinderExt(height);
+```
+***
+
+## VolumeOfSphereExt
+
+**Description**\
+Calculates the volume of a sphere where the extended value is the radius.\
+Types supported: int, double
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+int radius = 2;
+double volumeSphere = radius.VolumeOfSphereExt();
+```
+OR
+```csharp
+double radius = 2.5;
+double volumeSphere = radius.VolumeOfSphereExt();
+```
+***
+
+## VolumeOfConeExt
+
+**Description**\
+Calculates the volume of a cone where the entended number is the radius and the paramater is the height.\
+Types supported: int, double
+
+**Parameters**\
+_height (int)_ OR _height (double)_
+
+**Usage**
+```csharp
+int radius = 2;
+int height = 6;
+double volumeCone = radius.VolumeOfConeExt();
+```
+OR
+```csharp
+double radius = 2.5;
+double height = 6.3;
+double volumeCone = radius.VolumeOfConeExt();
+```
+***
+
+## AreaOfTrapezoidExt
+
+**Description**\
+Calculates the area of a trapezoid where the extended value is the height and paramaters a & b are the bases. \
+Types supported: int, double
+
+**Parameters**\
+_a (int)_ OR _a (double)_\
+_b (int)_ OR _b (double)_
+
+**Usage**
+```csharp
+int a = 3;
+int b = 4;
+int height = 5;
+double areaTrapezoid = height.AreaOfTrapezoidExt(a, b);
+```
+OR
+```csharp
+double a = 3.2;
+double b = 4.5;
+double height = 5.1;
+double areaTrapezoid = height.AreaOfTrapezoidExt(a, b);
+```
+***
+
+## VolumeOfPyramidExt
+
+**Description**\
+Returns the volume of a pyramid where the extended value is one side of the pyramid and the parameters are the other side and the height. \
+Also works when the width is the extended value and the length is the first parameter.\
+Types supported: int, double
+
+**Parameters**\
+_side2 (int)_ OR _side2 (double)_\
+_side3 (int)_ OR _side3 (double)_
+
+**Usage**
+```csharp
+int length = 3;
+int width = 4;
+int height = 5;
+double volPyramid = length.VolumeOfPyramidExt(width, height);
+```
+OR
+```csharp
+double length = 3.2;
+double width = 4.5;
+double height = 5.1;
+double volPyramid = length.VolumeOfPyramidExt(width, height);
+```
+***
+
+## VolumeOfCubeExt
+
+**Description**\
+Calculates the edge of a cube.\
+Types supported: int, double
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+int edge = 3;
+double volCube = edge.VolumeOfCubeExt();
+```
+OR
+```csharp
+double edge = 3.2;
+double volCube = edge.VolumeOfCubeExt();
+```
+***
+
+## AreaOfCylinderExt
+
+**Description**\
+Returns the area of a cylinder where the extended value is the radius and the parameter is the height.\
+Types supported: int, double
+
+**Parameters**\
+_height (int)_ OR _height (double)_
+
+**Usage**
+```csharp
+int radius = 5;
+int height = 7;
+double areaCylinder = radius.AreaOfCylinderExt(height);
+```
+OR
+```csharp
+double radius = 5.75;
+double height = 7.5;
+double areaCylinder = radius.AreaOfCylinderExt(height);
 ```

@@ -748,3 +748,24 @@ returns:
 {
     "colors":["apples","oranges","bananas","peaches","apples","pears","bananas","kiwis"]
 }
+***
+
+## IsNullOrEmptyExt
+
+**Description**\
+Returns true if the extended array is null or empty.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string[] arr1 = { "one", "two", "three" };
+bool isNull = arr1.IsNullOrEmptyExt()); // false
+
+string[] arr2 = null;
+if (arr2.IsNullOrEmptyExt()) // true
+{
+    // Do something...
+}
+```

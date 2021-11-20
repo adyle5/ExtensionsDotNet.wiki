@@ -1004,3 +1004,39 @@ string root = "Name";
 string nameSpace = "https://www.namespace.com";
 XDocument xDocument = text.ToXDoumentExt(root, nameSpace);
 ```
+***
+
+## ShuffleExt
+
+**Description**\
+Rearranges the letters in a string. Letters are shuffled within word groupings, so if a string has 3 word groupings it will remain 3 word groupings.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string text = "abcdefghijklmnop";
+string shuffled = text.ShuffleExt();
+```
+***
+
+## ScrubExt
+
+**Description**\
+Replaces text with a dummy character for storing sensitive data. \
+Contains two optional parameters. \
+The first parameter character is the char used to replace the text. If not provided, it will use an asterisk. \
+The second parameter length is an int that specifies how many characters you want to replace. \
+If left blank or a negative int is passed in will replace the entire string.
+
+**Parameters**\
+_length (int?)_
+
+**Usage**
+```csharp
+string text = "P@ssw0rd#";
+string scrubbed = text.ScrubExt(); // "*********";
+string scrubbed2 = text.ScrubExt(length: 5); // "P@ss*****";
+string scrubbed3 =  text.ScrubExt('#', 8); // "P########"; 
+```

@@ -183,3 +183,34 @@ int count = 100;
 IEnumerable<int> range = num.ToRangeExt(count);
 ```
 Result equals "23%" (if in the USA)
+
+***
+
+## ShuffleExt
+
+**Description**\
+Rearranges the individual numbers in an integer.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+int number = 123456789;
+int shuffled = number.ShuffleExt();
+```
+***
+
+## ToListExt
+
+**Description**\
+Creates a list of integers from the individual numbers in the extended int.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+int number = 123456789;
+List<int> numbers = number.ToListExt();
+```
