@@ -55,3 +55,22 @@ private enum ABC { A = 0, B = 1, C = 2 }
 string[] names = abc.GetNamesExt();
 ```
 Outputs { "A", "B", "C" }.
+
+***
+
+## ToStringExt
+
+**Description**\
+Joins all values in an enumeration into a comma delimited string.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+private enum ABC { A = 0, B = 1, C = 2 }
+
+ ABC abc = new ABC();
+string enumString = abc.ToStringExt();
+```
+Outputs "A, B, C".

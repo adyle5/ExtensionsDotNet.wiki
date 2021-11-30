@@ -34,6 +34,40 @@ if (someString.IsNullOrEmptyExt())
 }
 ```
 ***
+## IsNotNullOrWhiteSpaceExt
+
+**Description**\
+Returns false if string is null or white space, otherwise returns true.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string someString = " ";
+if (someString.IsNotNullOrWhiteSpaceExt()) { 
+    // This is true!
+}
+```
+***
+
+## IsNotNullOrEmptyExt
+
+**Description**\
+Returns false if string is null or empty, otherwise returns true.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string someString = string.Empty;
+if (someString.IsNotNullOrEmptyExt())
+{ 
+    // This is true!
+}
+```
+***
 
 ## CompareExt
 
@@ -1039,4 +1073,34 @@ string text = "P@ssw0rd#";
 string scrubbed = text.ScrubExt(); // "*********";
 string scrubbed2 = text.ScrubExt(length: 5); // "P@ss*****";
 string scrubbed3 =  text.ScrubExt('#', 8); // "P########"; 
+```
+***
+
+## TabExt
+
+**Description**\
+Tabs the extended string the number of times specified in the numTabs parameter.
+
+**Parameters**\
+_numOfTabs (int)_
+
+**Usage**
+```csharp
+string text = "Lorem ipsum dolor amet.";
+string tabbed = text.TabExt(5);
+```
+***
+
+## LineBreakExt
+
+**Description**\
+Added the number of line breaks specified in the paramater below the extended string.
+
+**Parameters**\
+_numOfLines (int)_
+
+**Usage**
+```csharp
+string text = "Lorem ipsum dolor amet.";
+string tabbed = text.LineBreakExt(3);
 ```

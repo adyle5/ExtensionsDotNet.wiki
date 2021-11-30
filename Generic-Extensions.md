@@ -127,7 +127,7 @@ short s = t.ToInt16Ext();
 ```
 ***
 
-## ToInt32Ext
+## ToIntExt
 
 **Description**\
 Maps to [Convert.ToInt32](https://docs.microsoft.com/en-us/dotnet/api/system.convert.toint32)
@@ -139,8 +139,15 @@ _None_
 **Usage**
 ```csharp
 string t = "1";
-int s = t.ToInt32Ext();
+int s = t.ToIntExt();
 ```
+***
+
+## ToInt32Ext [Deprecated]
+
+**Description**\
+Deprecated. Use ToIntExt.\
+This extension will be removed in a future release.
 ***
 
 ## ToInt64Ext
@@ -482,4 +489,49 @@ _category (string)_
 ```csharp
 string text = "test";
 text.TraceLineIfExt(true, category);
+```
+***
+
+## ToStringBuilderExt
+
+**Description**\
+Returns a StringBuilder where the extended object is the beginning of the StringBuilder and one or more objects parameters are appended to the StringBuilder.\
+All objects must be of type char, bool, ulong, uint, byte, string, float, ushort object, decimal, short, int, long, or double.
+
+**Parameters**\
+_appends (params object[])_
+
+**Usage**
+```csharp
+string hello = "Hello";
+string world = "World";
+string space = " ";
+string exclaim = "!";
+StringBuilder sb = hello.ToStringBuilderExt(space, world, exclaim);
+```
+sb.ToString() OUTPUTS: "Hello World!"
+
+***
+
+## IsDBNullExt
+
+**Description**\
+Returns true if the object returned from the database is of type DBNull, otherwise returns false.\
+Maps to [Convert.IsDBNull](https://docs.microsoft.com/en-us/dotnet/api/system.convert.isdbnull)
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+using var ctx = new TestModelContext();
+ctx.Database.OpenConnection();
+using var command = ctx.Database.GetDbConnection().CreateCommand();
+command.CommandText = @"SELECT Description FROM Table1 WHERE Id = 1;";
+object description = command.ExecuteScalar();
+if (description.IsDBNullExt())
+{
+    // This is true!
+}
+ctx.Database.CloseConnection();
 ```

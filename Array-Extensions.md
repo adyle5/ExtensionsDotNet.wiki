@@ -266,6 +266,50 @@ double median = arr.MedianExt();
 ```
 ***
 
+## ModeExt (Integer)
+
+**Description**\
+Returns the mode or modes of an int array as a generic list of integers.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+int[] arr1 = { -1, 1, 1, 2, 3, 3, 3, 4, 5, 6, 6, 7, 9, 11 };
+List<int> modes = arr1.ModeExt();
+```
+***
+
+## ModeExt (Double)
+
+**Description**\
+Returns the mode or modes of a double array as a generic list of doubles.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+double[] arr1 = { -1, 1, 1, 2, 3, 3, 3, 4, 5.8, 6, 6, 7, 9.5, 11 };
+List<double> modes = arr1.ModeExt();
+```
+***
+## ModeExt (Decimal)
+
+**Description**\
+Returns the mode or modes of a decimal array as a generic list of decimals.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+decimal[] arr1 = { -1M, 1M, 1M, 2M, 3M, 3M, 3M, 4M, 5M, 6M, 6M, 7M, 9M, 11M };
+List<decimal> modes = arr1.ModeExt();
+```
+***
+
 ## ExistsExt
 
 **Description**\
@@ -768,4 +812,23 @@ if (arr2.IsNullOrEmptyExt()) // true
 {
     // Do something...
 }
+```
+***
+
+## ToXmlSerializeExt
+
+**Description**\
+Uses System.Xml.Serialization.XmlSerializer to serialize an array and return an xml string.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string[] arr1 = { "one", "two", "four", "five" };
+string xmlString = arr1.ToXmlSerializeExt();
+```
+Output:
+```xml
+<?xml version="1.0" encoding="utf-16"?><ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><string>one</string><string>two</string><string>four</string><string>five</string></ArrayOfString>
 ```

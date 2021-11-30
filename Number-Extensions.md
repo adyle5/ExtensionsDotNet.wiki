@@ -214,3 +214,260 @@ _None_
 int number = 123456789;
 List<int> numbers = number.ToListExt();
 ```
+
+***
+
+## ToInt64BitsExt
+
+**Description**\
+Converts the extended double to a 64 bit signed integer (long).\
+Maps to [BitConverter.DoubleToInt64Bits](https://docs.microsoft.com/en-us/dotnet/api/system.bitconverter.doubletoint64bits)
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+double value = 123.456;
+double int64Bits = value.ToInt64BitsExt();
+```
+***
+
+## IsGreaterThanExt (Int)
+
+**Description**\
+Compares the extended integer to an array of integers.\
+Returns true if the extended integer is greater than all the integers in the array and false if the extended integer is less than or equal to all the integers in the array.
+
+**Parameters**\
+_comparer (int[])_
+
+**Usage**
+```csharp
+int i = 5;
+int[] arr1 = { 1, 2, 3, 4 };
+if (i.IsGreaterThanExt(arr1))
+{
+    // This is true!
+}
+```
+***
+
+## IsGreaterThanExt (Double)
+
+**Description**\
+Compares the extended double to an array of doubles.\
+Returns true if the extended double is greater than all the doubles in the array and false if the extended double is less than or equal to all the doubles in the array.
+
+**Parameters**\
+_comparer (double[])_
+
+**Usage**
+```csharp
+double d = 5.3;
+double[] arr1 = { 1.1, 2.5, 3.7, 4.9 };
+if (d.IsGreaterThanExt(arr1))
+{
+    // This is true!
+}
+```
+***
+
+## IsGreaterThanExt (Decimal)
+
+**Description**\
+Compares the extended decimal to an array of decimals.\
+Returns true if the extended decimal is greater than all the decimals in the array and false if the extended decimal is less than or equal to all the decimals in the array.
+
+**Parameters**\
+_comparer (decimal[])_
+
+**Usage**
+```csharp
+decimal dec = 5.3M;
+decimal[] arr1 = { 1.1M, 2.5M, 3.7M, 4.9M };
+if (dec.IsGreaterThanExt(arr1))
+{
+    // This is true!
+}
+```
+***
+
+## IsGreaterThanEqualToExt (Int)
+
+**Description**\
+Compares the extended integer to an array of integers.\
+Returns true if the extended integer is greater than or equal to all the integers in the array and false if the extended integer is less than all the integers in the array.
+
+**Parameters**\
+_comparer (int[])_
+
+**Usage**
+```csharp
+int i = 5;
+int[] arr1 = { 1, 2, 3, 4, 5 };
+if (i.IsGreaterThanEqualToExt(arr1))
+{
+    // This is true!
+}
+```
+***
+
+## IsGreaterThanEqualToExt (Double)
+
+**Description**\
+Compares the extended double to an array of doubles.\
+Returns true if the extended double is greater than or equal to all the doubles in the array and false if the extended double is less than all the doubles in the array.
+
+**Parameters**\
+_comparer (double[])_
+
+**Usage**
+```csharp
+double d = 5.3;
+double[] arr1 = { 1.1, 2.5, 3.7, 4.9, 5.3 };
+if (d.IsGreaterThanEqualToExt(arr1))
+{
+    // This is true!
+}
+```
+***
+
+## IsGreaterThanEqualToExt (Decimal)
+
+**Description**\
+Compares the extended decimal to an array of decimals.\
+Returns true if the extended decimal is greater than or equal to all the decimals in the array and false if the extended decimal is less than all the decimals in the array.
+
+**Parameters**\
+_comparer (decimal[])_
+
+**Usage**
+```csharp
+decimal dec = 5.3M;
+decimal[] arr1 = { 1.1M, 2.5M, 3.7M, 4.9M, 5.3M };
+if (dec.IsGreaterThanEqualToExt(arr1))
+{
+    // This is true!
+}
+```
+***
+
+## IsLessThanExt (Int)
+
+**Description**\
+Compares the extended integer to an array of integers.\
+Returns true if the extended integer is less than all the integers in the array and false if the extended integer is greater than or equal to all the integers in the array.
+
+**Parameters**\
+_comparer (int[])_
+
+**Usage**
+```csharp
+int i = 1;
+int[] arr1 = { 2, 3, 4, 5 };
+if (i.IsLessThanExt(arr1))
+{
+    // This is true!
+}
+```
+***
+
+## IsLessThanExt (Double)
+
+**Description**\
+Compares the extended double to an array of doubles.\
+Returns true if the extended double is less than all the doubles in the array and false if the extended double is greater than or equal to all the doubles in the array.
+
+**Parameters**\
+_comparer (double[])_
+
+**Usage**
+```csharp
+double d = 1.1;
+double[] arr1 = { 2.5, 3.7, 4.9, 5.3 };
+if (d.IsLessThanExt(arr1))
+{
+    // This is true!
+}
+```
+***
+
+## IsLessThanExt (Decimal)
+
+**Description**\
+Compares the extended decimal to an array of decimals.\
+Returns true if the extended decimal is less than all the decimals in the array and false if the extended decimal is greater than or equal to all the decimals in the array.
+
+**Parameters**\
+_comparer (decimal[])_
+
+**Usage**
+```csharp
+decimal dec = 1.1M;
+decimal[] arr1 = { 2.5M, 3.7M, 4.9M, 5.3M };
+if (dec.IsLessThanExt(arr1))
+{
+    // This is true!
+}
+```
+***
+
+## IsLessThanEqualToExt (Int)
+
+**Description**\
+Compares the extended integer to an array of integers.\
+Returns true if the extended integer is less than or equal to all the integers in the array and false if the extended integer is greater than all the integers in the array.
+
+**Parameters**\
+_comparer (int[])_
+
+**Usage**
+```csharp
+int i = 1;
+int[] arr1 = { 1, 2, 3, 4, 5 };
+if (i.IsLessThanEqualToExt(arr1))
+{
+    // This is true!
+}
+```
+***
+
+## IsLessThanEqualToExt (Double)
+
+**Description**\
+Compares the extended double to an array of doubles.\
+Returns true if the extended double is less than or equal to all the doubles in the array and false if the extended double is less than all the doubles in the array.
+
+**Parameters**\
+_comparer (double[])_
+
+**Usage**
+```csharp
+double d = 1.1;
+double[] arr1 = { 1.1, 2.5, 3.7, 4.9, 5.3 };
+if (d.IsLessThanExt(arr1))
+{
+    // This is true!
+}
+```
+***
+
+## IsLessThanEqualToExt (Decimal)
+
+**Description**\
+Compares the extended decimal to an array of decimals.\
+Returns true if the extended decimal is less than or equal to all the decimals in the array and false if the extended decimal is less than all the decimals in the array.
+
+**Parameters**\
+_comparer (decimal[])_
+
+**Usage**
+```csharp
+decimal dec = 1.1M;
+decimal[] arr1 = { 1.1M, 2.5M, 3.7M, 4.9M, 5.3M };
+if (dec.IsLessThanExt(arr1))
+{
+    // This is true!
+}
+```
