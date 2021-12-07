@@ -2,7 +2,7 @@
 
 **Description**\
 Maps to [string.IsNullOrWhiteSpace](https://docs.microsoft.com/en-us/dotnet/api/system.string.isnullorwhitespace)\
-returns true if string null or white space, false otherwise.
+returns true if string is null or white space, false otherwise.
 
 **Parameters**\
 _None_
@@ -20,7 +20,7 @@ if (someString.IsNullOrWhiteSpaceExt()) {
 
 **Description**\
 maps to [string.IsNullOrEmpty](https://docs.microsoft.com/en-us/dotnet/api/system.string.isnullorempty)\
-returns true if string null or white space, false otherwise.
+returns true if string is null or white space, false otherwise.
 
 **Parameters**\
 _None_
