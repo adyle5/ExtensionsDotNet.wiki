@@ -535,3 +535,55 @@ if (description.IsDBNullExt())
 }
 ctx.Database.CloseConnection();
 ```
+***
+
+## GetDescriptionExt
+
+**Description**\
+Get value from a description attribute.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+// [Description("First Name")]
+// public string FName { get; set; }
+
+string description = FName.GetDescriptionExt();
+```
+OUTPUT: "First Name"
+
+***
+
+## ToStringExt
+
+**Description**\
+Returns a string representation of the values in a generic list that implements IConvertible separated by a comma.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+var list = new List<string>() { "one", "two", "three" };
+var stringFromList = list.ToStringExt();
+```
+OUTPUT: "one,two,three"
+
+***
+
+## IsExt
+
+**Description**\
+ Returns true if the extended object is of type T, otherwise returns false.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+object o = "This is a string";
+bool isString = o.IsExt<string>();
+```
+OUTPUT: true
