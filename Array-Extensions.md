@@ -186,9 +186,9 @@ _arr2 (T[])_
 int[] arr1 = { 1, 2, 3 };
 int[] arr2 = { 4, 5, 6 };
 int[] newArr = arr1.ConcatenateExt(arr2);
-
-[![SortExt](https://img.youtube.com/vi/ugDiTk-pgbQ/0.jpg)](https://www.youtube.com/watch?v=ugDiTk-pgbQ)
 ```
+
+[![ConcatenateExt](https://img.youtube.com/vi/ugDiTk-pgbQ/0.jpg)](https://www.youtube.com/watch?v=ugDiTk-pgbQ)
 ***
 
 ## ConcatenateDeepExt
