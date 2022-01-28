@@ -15,6 +15,8 @@ arr1.SortExt();
 
 OUTPUT: {1, 2, 3, 4, 5 }
 
+[![SortExt](https://img.youtube.com/vi/WjseZNvhrQs/0.jpg)](https://www.youtube.com/watch?v=WjseZNvhrQs)
+
 ***
 
 ## BinarySearchExt
