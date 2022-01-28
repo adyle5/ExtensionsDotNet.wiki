@@ -9,7 +9,7 @@ _None_
 
 **Usage**
 ```csharp
-int[] arr1 = { 2, 5, 3, 4, 1 };
+int[] arr1 = { 5, 1, 2, 4, 3 };
 arr1.SortExt();
 ```
 
