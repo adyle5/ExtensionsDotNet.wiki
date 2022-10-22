@@ -240,21 +240,6 @@ string str1 = arr1.JoinExt(" ");
 ```
 ***
 
-## AverageExt
-
-**Description**\
-Returns a double representing the average of an integer, double or decimal array.
-
-**Parameters**\
-_None_
-
-**Usage**
-```csharp
-int[] arr = { 1, 2, 3, 4, 5, 6 };
-double avg = arr.AverageExt();
-```
-***
-
 ## MedianExt
 
 **Description**\
