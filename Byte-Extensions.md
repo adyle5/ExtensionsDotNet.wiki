@@ -49,24 +49,6 @@ byte[] bytes = arr.GetBytesUtf8Ext();
 ```
 ***
 
-## GetBytesUtf7Ext [Deprecated]
-
-**Description**\
-Maps to [Encoding.UTF7.GetBytes](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf7encoding.getbytes)\
-Converts a char array to a byte array.\
-Optional index and count parameters
-
-**Parameters**\
-_index (int)_ - Optional\
-_count (int)_ - Optional
-
-**Usage**
-```csharp
-char[] arr = { 'a', 'b', 'c', 'd', 'e' };
-byte[] bytes = arr.GetBytesUtf7Ext();
-```
-***
-
 ## GetBytesUtf32Ext
 
 **Description**\
@@ -166,21 +148,6 @@ _None_
 ```csharp
 byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };
 string s = bytes.GetStringUTF8Ext();
-```
-***
-
-## GetStringUTF7Ext [Deprecated]
-
-**Description**\
-Maps to [System.Text.Encoding.UTF7.GetString](https://docs.microsoft.com/en-us/dotnet/api/system.text.utf7encoding.getstring)
-
-**Parameters**\
-_None_
-
-**Usage**
-```csharp
-byte[] bytes = new byte[] { 100, 52, 3, 65, 76, 12 };
-string s = bytes.GetStringUTF7Ext();
 ```
 ***
 

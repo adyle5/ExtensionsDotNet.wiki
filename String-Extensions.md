@@ -1104,3 +1104,20 @@ _numOfLines (int)_
 string text = "Lorem ipsum dolor amet.";
 string tabbed = text.LineBreakExt(3);
 ```
+
+## IsJsonExt (.NET 6+ only)
+
+**Description**\
+Returns true if the string is valid JSON, otherwise returns false.
+
+**Parameters**\
+_None_
+
+**Usage**
+```csharp
+string text = "{\"name\": \"Bob\"}";
+if (text.IsJsonExt())
+{
+    var person = JsonSerializer.Deserialize<Person>(text)!;
+}
+```

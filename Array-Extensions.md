@@ -832,3 +832,21 @@ Output:
 ```xml
 <?xml version="1.0" encoding="utf-16"?><ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><string>one</string><string>two</string><string>four</string><string>five</string></ArrayOfString>
 ```
+
+## EveryExt
+
+**Description**\
+Returns every nth value of an array in a new IEnumberable collection.
+
+**Parameters**\
+_occurence (string)_
+
+**Usage**
+```csharp
+string[] arr1 = { "one", "two", "four", "five" };
+string[] newArr = arr1.EveryExt(2).ToArray().
+```
+Output:
+```csharp
+{"two", "four"}
+```
