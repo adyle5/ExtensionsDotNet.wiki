@@ -29,6 +29,8 @@ _count (int)_ - Optional
 char[] arr = { 'a', 'b', 'c', 'd', 'e' };
 byte[] bytes = arr.GetBytesExt();
 ```
+[![GetBytesExt](https://img.youtube.com/vi/vYQE9GZ0pV4/0.jpg)](https://www.youtube.com/watch?v=vYQE9GZ0pV4)
+
 ***
 
 ## GetBytesUtf8Ext

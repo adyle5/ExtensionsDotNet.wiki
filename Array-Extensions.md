@@ -9,11 +9,13 @@ _None_
 
 **Usage**
 ```csharp
-int[] arr1 = { 2, 5, 3, 4, 1 };
+int[] arr1 = { 5, 1, 2, 4, 3 };
 arr1.SortExt();
 ```
 
-Will result in arr1 equal {1, 2, 3, 4, 5 }
+OUTPUT: {1, 2, 3, 4, 5 }
+
+[![SortExt](https://img.youtube.com/vi/WjseZNvhrQs/0.jpg)](https://www.youtube.com/watch?v=WjseZNvhrQs)
 
 ***
 
@@ -185,6 +187,8 @@ int[] arr1 = { 1, 2, 3 };
 int[] arr2 = { 4, 5, 6 };
 int[] newArr = arr1.ConcatenateExt(arr2);
 ```
+
+[![ConcatenateExt](https://img.youtube.com/vi/ugDiTk-pgbQ/0.jpg)](https://www.youtube.com/watch?v=ugDiTk-pgbQ)
 ***
 
 ## ConcatenateDeepExt
@@ -233,21 +237,6 @@ _separator (string)_
 ```csharp
 string[] arr1 = { "one", "two", "three", "four", "five" };
 string str1 = arr1.JoinExt(" ");
-```
-***
-
-## AverageExt
-
-**Description**\
-Returns a double representing the average of an integer, double or decimal array.
-
-**Parameters**\
-_None_
-
-**Usage**
-```csharp
-int[] arr = { 1, 2, 3, 4, 5, 6 };
-double avg = arr.AverageExt();
 ```
 ***
 
