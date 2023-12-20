@@ -93,7 +93,7 @@ if (str1.CompareExt(str2) == 0)
 ## CompareFirstExt
 
 **Description**\
-Returns the first element alphabetically. Of they are the same, returns an empty string.
+Returns the first element alphabetically. If they are the same, returns an empty string.
 
 **Parameters**\
 _compareTo (string)_ - The string to compare
